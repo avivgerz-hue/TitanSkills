@@ -5,15 +5,15 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta http-equiv="Content-Security-Policy" content="default-src &#x27;self&#x27;; script-src &#x27;self&#x27;; style-src &#x27;self&#x27;; img-src &#x27;self&#x27; data:; font-src &#x27;self&#x27;; connect-src &#x27;none&#x27;; object-src &#x27;none&#x27;; base-uri &#x27;none&#x27;; form-action &#x27;none&#x27;">
 <meta name="referrer" content="no-referrer">
-<title>Security · GrokTitan</title>
-<meta name="description" content="GrokTitan&#x27;s security model: preview-first installs, managed files, read-only diagnostics and local tools, with the limits that remain (no sandbox, no signing, internal audit only).">
+<title>Security · TitanSkills</title>
+<meta name="description" content="TitanSkills&#x27;s security model: preview-first installs, managed files, read-only diagnostics and local tools, with the limits that remain (no sandbox, no signing, internal audit only).">
 <meta name="color-scheme" content="dark">
 <meta name="theme-color" content="#0E0F0C">
 <meta property="og:type" content="website">
-<meta property="og:title" content="Security · GrokTitan">
-<meta property="og:description" content="GrokTitan&#x27;s security model: preview-first installs, managed files, read-only diagnostics and local tools, with the limits that remain (no sandbox, no signing, internal audit only).">
+<meta property="og:title" content="Security · TitanSkills">
+<meta property="og:description" content="TitanSkills&#x27;s security model: preview-first installs, managed files, read-only diagnostics and local tools, with the limits that remain (no sandbox, no signing, internal audit only).">
 <meta property="og:image" content="assets/brand/social-preview.png">
-<meta property="og:image:alt" content="GrokTitan: Same model. Greater power. An independent open-source skill framework, technical preview.">
+<meta property="og:image:alt" content="TitanSkills: Same model. Greater power. An independent open-source skill framework, technical preview.">
 <meta name="twitter:card" content="summary_large_image">
 
 <link rel="icon" href="assets/brand/favicon.svg" type="image/svg+xml">
@@ -24,7 +24,7 @@
 <a class="skip" href="#main">Skip to content</a>
 <header class="masthead">
   <div class="wrap masthead-bar">
-    <a class="brand" href="index.html" aria-label="GrokTitan home"><svg class="mark" viewBox="0 0 32 32" width="32" height="32" aria-hidden="true" focusable="false"><rect x="4" y="4" width="24" height="6" rx="1" fill="currentColor"/><rect x="12" y="12" width="8" height="5" rx="1" fill="currentColor"/><rect x="12" y="19" width="8" height="5" rx="1" fill="currentColor"/><rect x="12" y="26" width="8" height="3" rx="1" class="mark-signal"/></svg><span class="brand-name">GrokTitan</span></a>
+    <a class="brand" href="index.html" aria-label="TitanSkills home"><svg class="mark" viewBox="0 0 32 32" width="32" height="32" aria-hidden="true" focusable="false"><rect x="4" y="4" width="24" height="6" rx="1" fill="currentColor"/><rect x="12" y="12" width="8" height="5" rx="1" fill="currentColor"/><rect x="12" y="19" width="8" height="5" rx="1" fill="currentColor"/><rect x="12" y="26" width="8" height="3" rx="1" class="mark-signal"/></svg><span class="brand-name">TitanSkills</span></a>
     <a class="build-tag" href="releases.html"><span class="build-version">0.12.0-preview.1</span> <span class="build-maturity">technical preview</span></a>
     <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
     <nav id="site-nav" class="site-nav" aria-label="Primary"><ul><li><a href="usage.html">How to use</a></li><li><a href="capabilities.html">Capabilities</a></li><li><a href="playground.html">Playground</a></li><li><a href="context.html">Context lab</a></li><li><a href="install.html">Install</a></li><li><a href="docs/index.html">Docs</a></li><li><a href="releases.html">Releases</a></li></ul></nav>
@@ -35,13 +35,13 @@
 <section class="page-intro"><div class="wrap">
   <p class="kicker">Security and trust</p>
   <h1>Trust boundaries, stated plainly</h1>
-  <p class="lede">GrokTitan's skills are instructions for an agent that already has your permissions. They must never tell it to
+  <p class="lede">TitanSkills's skills are instructions for an agent that already has your permissions. They must never tell it to
   override host instructions, permissions or approvals. Its tools are local and read before they write. Here is what that
   protects, and what it does not.</p>
 </div></section>
 <section class="band" aria-labelledby="boundaries"><div class="wrap">
   <header class="section-head"><p class="index-label"><span>01</span></p><h2 id="boundaries">Mechanisms and limits</h2></header>
-  <ul class="trust"><li><h3>Preview-first installation</h3><p>install.py writes nothing without --apply and shows every file it would create, replace or keep.</p></li><li><h3>Managed-file ownership</h3><p>An install manifest lists what GrokTitan wrote, with checksums. Update and uninstall touch only listed, unchanged files; files you edited are kept and named.</p></li><li><h3>Checksum verification</h3><p>Packages carry an inventory; release files carry SHA-256 checksums. Checksums detect change; they do not authenticate a publisher.</p></li><li><h3>Read-only diagnostics</h3><p>doctor.py reads the folder you name and changes nothing. It never searches your home folder or prints environment variables.</p></li><li><h3>Bounded repository inspection</h3><p>Repository helpers read files with size and count limits and never execute project code.</p></li><li><h3>Local deterministic utilities</h3><p>Standard-library Python with no network calls, telemetry or credential access. Only two files in the repository start processes, with fixed argument lists.</p></li><li><h3>Candidate execution is not sandboxed</h3><p>When acceptance tests run candidate code, it runs as you with your files and network. Use a disposable environment you control; GrokTitan does not provide isolation.</p></li><li><h3>Heuristic secret detection</h3><p>The importer&#x27;s secret scan is a screen: encoded, split or novel secrets can pass, and ordinary text can be flagged.</p></li><li><h3>Unsigned artifacts</h3><p>No signatures or build attestations exist.</p></li><li><h3>Remaining race windows</h3><p>Between re-hashing and writing a file, a concurrent change is still possible; the standard library offers no portable race-free operations.</p></li><li><h3>Internal audit only</h3><p>The audit in docs/security-audit.md was done inside the project. No independent audit or certification exists.</p></li></ul>
+  <ul class="trust"><li><h3>Preview-first installation</h3><p>install.py writes nothing without --apply and shows every file it would create, replace or keep.</p></li><li><h3>Managed-file ownership</h3><p>An install manifest lists what TitanSkills wrote, with checksums. Update and uninstall touch only listed, unchanged files; files you edited are kept and named.</p></li><li><h3>Checksum verification</h3><p>Packages carry an inventory; release files carry SHA-256 checksums. Checksums detect change; they do not authenticate a publisher.</p></li><li><h3>Read-only diagnostics</h3><p>doctor.py reads the folder you name and changes nothing. It never searches your home folder or prints environment variables.</p></li><li><h3>Bounded repository inspection</h3><p>Repository helpers read files with size and count limits and never execute project code.</p></li><li><h3>Local deterministic utilities</h3><p>Standard-library Python with no network calls, telemetry or credential access. Only two files in the repository start processes, with fixed argument lists.</p></li><li><h3>Candidate execution is not sandboxed</h3><p>When acceptance tests run candidate code, it runs as you with your files and network. Use a disposable environment you control; TitanSkills does not provide isolation.</p></li><li><h3>Heuristic secret detection</h3><p>The importer&#x27;s secret scan is a screen: encoded, split or novel secrets can pass, and ordinary text can be flagged.</p></li><li><h3>Unsigned artifacts</h3><p>No signatures or build attestations exist.</p></li><li><h3>Remaining race windows</h3><p>Between re-hashing and writing a file, a concurrent change is still possible; the standard library offers no portable race-free operations.</p></li><li><h3>Internal audit only</h3><p>The audit in docs/security-audit.md was done inside the project. No independent audit or certification exists.</p></li></ul>
 </div></section>
 <section class="band" aria-labelledby="site-privacy"><div class="wrap split">
   <header class="section-head"><p class="index-label"><span>02</span></p><h2 id="site-privacy">This website</h2></header>
@@ -57,7 +57,7 @@
 <footer class="colophon">
   <div class="wrap colophon-grid">
     <div class="colophon-brand">
-      <p class="brand brand-static"><svg class="mark" viewBox="0 0 32 32" width="32" height="32" aria-hidden="true" focusable="false"><rect x="4" y="4" width="24" height="6" rx="1" fill="currentColor"/><rect x="12" y="12" width="8" height="5" rx="1" fill="currentColor"/><rect x="12" y="19" width="8" height="5" rx="1" fill="currentColor"/><rect x="12" y="26" width="8" height="3" rx="1" class="mark-signal"/></svg><span class="brand-name">GrokTitan</span></p>
+      <p class="brand brand-static"><svg class="mark" viewBox="0 0 32 32" width="32" height="32" aria-hidden="true" focusable="false"><rect x="4" y="4" width="24" height="6" rx="1" fill="currentColor"/><rect x="12" y="12" width="8" height="5" rx="1" fill="currentColor"/><rect x="12" y="19" width="8" height="5" rx="1" fill="currentColor"/><rect x="12" y="26" width="8" height="3" rx="1" class="mark-signal"/></svg><span class="brand-name">TitanSkills</span></p>
       <p class="colophon-line">Same model. Greater power. A brand line, not a measurement.</p>
       <p class="independence">Independent community project. Not affiliated with, endorsed by or supported by xAI or SpaceXSI. Grok is a trademark of its owner and is named here only to describe compatibility.</p>
     </div>
@@ -73,7 +73,7 @@
       <li><a href="docs/changelog.html">Changelog</a></li></ul></nav>
   </div>
   <div class="wrap colophon-meta">
-    <p>MIT licence. Built by <code>tools/titan_site.py</code> from <code>6347ffca5a22</code> (clean source). No analytics, cookies or third-party requests.</p>
+    <p>MIT licence. Built by <code>tools/titan_site.py</code> from <code>59f89be2eef9</code> (clean source). No analytics, cookies or third-party requests.</p>
   </div>
 </footer>
 
