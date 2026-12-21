@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Titan Doctor: inspect a GrokTitan installation or package, and say what is known.
+"""Titan Doctor: inspect a TitanSkills installation or package, and say what is known.
 
     doctor.py check --scope agents-project --project DIR
     doctor.py check --dest SKILLS_DIR [--also OTHER_SKILLS_DIR ...]
@@ -12,7 +12,7 @@ environment variables, never runs a command from package content and makes no
 network requests. Exit codes: 0 no errors, 3 errors found, 1 usage/IO error.
 
 Evidence levels it reports (they are separate on purpose):
-  STATICALLY_VALID        files and structure satisfy GrokTitan's rules (checked here)
+  STATICALLY_VALID        files and structure satisfy TitanSkills's rules (checked here)
   DOCUMENTATION_SUPPORTED the layout matches official documentation (from distribution/compat.json)
   HOST_DISCOVERED         a host reported discovering the skills (only via --evidence)
   LIVE_VERIFIED           an authorized runtime test showed the behaviour (only via --evidence)
@@ -45,7 +45,7 @@ IMPACT = {
     "name-mismatch": ("A host may refuse the skill because its name and folder differ.", True),
     "skill-invalid": ("The skill may be skipped or misread by a host.", True),
     "duplicate-skill": ("A host may list the skill twice or choose either copy. Nothing is deleted.", False),
-    "broken-reference": ("Routing between GrokTitan skills fails for that link; each skill still loads on its own.", False),
+    "broken-reference": ("Routing between TitanSkills skills fails for that link; each skill still loads on its own.", False),
     "broken-link": ("A documentation link inside a skill points nowhere; the skill still loads.", False),
     "absolute-path": ("The skill mentions a path that only exists on one machine.", False),
     "optional-helper-absent": ("Only the deterministic helper scripts of the missing skill are unavailable.", False),
@@ -56,7 +56,7 @@ IMPACT = {
     "managed-modified": ("Your edit is kept. update will report a conflict and will not overwrite it.", False),
     "managed-missing": ("A skill file is absent, so that skill may not work fully.", True),
     "managed-interrupted": ("The previous install did not finish.", True),
-    "unmanaged-skill": ("GrokTitan will not touch that folder.", False),
+    "unmanaged-skill": ("TitanSkills will not touch that folder.", False),
     "package-invalid": ("This package should not be installed.", True),
     "python-old": ("Helper scripts are untested on this Python version.", False),
     "python-not-on-path": ("An agent shell cannot run the helper scripts; the skills still load.", False),
@@ -136,10 +136,10 @@ def check_skills_dir(dest: Path, also: list[Path], managed: bool) -> list[Findin
         except cl.ConnectError as exc:
             return f + [Finding("error", "manifest-corrupt", str(exc))]
         if manifest is None:
-            f.append(Finding("info", "unmanaged", "no GrokTitan manifest: these files were not installed by tools/install.py",
+            f.append(Finding("info", "unmanaged", "no TitanSkills manifest: these files were not installed by tools/install.py",
                              "Uninstall and update through the installer only work on managed installs."))
         else:
-            f.append(Finding("info", "installed", f"GrokTitan {manifest.get('version', '?')}: {len(manifest['skills'])} skill(s), "
+            f.append(Finding("info", "installed", f"TitanSkills {manifest.get('version', '?')}: {len(manifest['skills'])} skill(s), "
                              f"{len(manifest['files'])} managed files; packaged version here is {cl.load_config()['version']}"))
             for p in problems:
                 kind = p.split(":")[0]
@@ -149,7 +149,7 @@ def check_skills_dir(dest: Path, also: list[Path], managed: bool) -> list[Findin
                                        "(saves a .groktitan-bak copy first).") if kind in ("missing", "modified")
                                  else "Re-run install.py install --apply to finish."))
             extra = sorted(set(skills) - set(manifest["skills"]))
-            f += [Finding("info", "unmanaged-skill", f"{n} is in this folder but not managed by GrokTitan") for n in extra]
+            f += [Finding("info", "unmanaged-skill", f"{n} is in this folder but not managed by TitanSkills") for n in extra]
     return f
 
 

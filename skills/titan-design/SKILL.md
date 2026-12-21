@@ -2,7 +2,7 @@
 name: titan-design
 description: Art direction, UI/UX design and evidence-based visual review. Use it whenever you create, redesign, restyle or critique a web page, app screen, component, dashboard or design system, or fix a visual, layout, responsive or accessibility defect, even if the user doesn't say "design". It sets a concrete direction from the brief, builds on the project's system and refines against rendered evidence. Skip it for work with no interface.
 license: MIT
-compatibility: Companion to the groktitan skill (Titan Core); works alone. Written for Grok Build; other Agent Skills clients untested. Optional scripts need Python 3; browser diagnostics need Node with Playwright.
+compatibility: Companion to the groktitan skill (Titan Core); works alone. Works with any agent that reads Agent Skills. Optional scripts need Python 3; browser diagnostics need Node with Playwright.
 metadata:
   project: groktitan
   version: "0.3.0-draft"

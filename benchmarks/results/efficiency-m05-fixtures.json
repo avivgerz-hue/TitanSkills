@@ -1,74 +1,74 @@
 {
-  "note": "deterministic fixture results; not live-agent or provider measurements M10: F3 inventory_chars is measured with a fixed root placeholder so the figure no longer depends on the checkout path (it was 722 at one particular checkout path with the previous, path-dependent method).",
+  "note": "deterministic fixture results; not live-agent or provider measurements",
   "F1": {
     "rows": [
       {
         "route": "eco-small-correction",
-        "eager_est_tokens": 28091,
-        "planned_initial_est_tokens": 3106,
-        "planned_expanded_est_tokens": 14187,
+        "eager_est_tokens": 28089,
+        "planned_initial_est_tokens": 3104,
+        "planned_expanded_est_tokens": 14185,
         "initial_files": 1,
         "duplicates_removed": 0
       },
       {
         "route": "eco-small-bugfix",
-        "eager_est_tokens": 28091,
-        "planned_initial_est_tokens": 3106,
-        "planned_expanded_est_tokens": 14187,
+        "eager_est_tokens": 28089,
+        "planned_initial_est_tokens": 3104,
+        "planned_expanded_est_tokens": 14185,
         "initial_files": 1,
         "duplicates_removed": 0
       },
       {
         "route": "balanced-feature",
-        "eager_est_tokens": 28091,
-        "planned_initial_est_tokens": 5671,
-        "planned_expanded_est_tokens": 17976,
+        "eager_est_tokens": 28089,
+        "planned_initial_est_tokens": 5669,
+        "planned_expanded_est_tokens": 17974,
         "initial_files": 3,
         "duplicates_removed": 0
       },
       {
         "route": "balanced-bugfix",
-        "eager_est_tokens": 28091,
-        "planned_initial_est_tokens": 5990,
-        "planned_expanded_est_tokens": 17277,
+        "eager_est_tokens": 28089,
+        "planned_initial_est_tokens": 5988,
+        "planned_expanded_est_tokens": 17275,
         "initial_files": 3,
         "duplicates_removed": 0
       },
       {
         "route": "balanced-research",
-        "eager_est_tokens": 23312,
-        "planned_initial_est_tokens": 6694,
-        "planned_expanded_est_tokens": 17291,
+        "eager_est_tokens": 23310,
+        "planned_initial_est_tokens": 6692,
+        "planned_expanded_est_tokens": 17289,
         "initial_files": 5,
         "duplicates_removed": 0
       },
       {
         "route": "balanced-document",
-        "eager_est_tokens": 19964,
-        "planned_initial_est_tokens": 4757,
-        "planned_expanded_est_tokens": 14073,
+        "eager_est_tokens": 19962,
+        "planned_initial_est_tokens": 4755,
+        "planned_expanded_est_tokens": 14071,
         "initial_files": 3,
         "duplicates_removed": 0
       },
       {
         "route": "apex-premium-website",
-        "eager_est_tokens": 43322,
-        "planned_initial_est_tokens": 17758,
-        "planned_expanded_est_tokens": 35811,
+        "eager_est_tokens": 43371,
+        "planned_initial_est_tokens": 17756,
+        "planned_expanded_est_tokens": 35860,
         "initial_files": 14,
         "duplicates_removed": 0
       },
       {
         "route": "apex-complete-app",
-        "eager_est_tokens": 43322,
-        "planned_initial_est_tokens": 18710,
-        "planned_expanded_est_tokens": 37441,
+        "eager_est_tokens": 43371,
+        "planned_initial_est_tokens": 18708,
+        "planned_expanded_est_tokens": 37490,
         "initial_files": 15,
         "duplicates_removed": 0
       }
     ],
     "checks": 8,
-    "duration_s": 0.06,
+    "duration_s": 0.047,
     "passed": 8,
     "failed": []
   },
@@ -166,7 +166,7 @@
       }
     ],
     "checks": 29,
-    "duration_s": 0.031,
+    "duration_s": 0.029,
     "passed": 29,
     "failed": []
   },
@@ -179,7 +179,7 @@
       }
     ],
     "checks": 10,
-    "duration_s": 0.008,
+    "duration_s": 0.005,
     "passed": 10,
     "failed": []
   },
@@ -212,7 +212,7 @@
       }
     ],
     "checks": 5,
-    "duration_s": 0.001,
+    "duration_s": 0.0,
     "passed": 5,
     "failed": []
   },
@@ -253,7 +253,7 @@
       }
     ],
     "checks": 19,
-    "duration_s": 0.002,
+    "duration_s": 0.001,
     "passed": 19,
     "failed": []
   }

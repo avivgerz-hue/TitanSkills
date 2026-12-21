@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Local release preparation for GrokTitan. Nothing is published, uploaded, tagged or pushed.
+"""Local release preparation for TitanSkills. Nothing is published, uploaded, tagged or pushed.
 
     release.py plan                    show the version, source revision and what a build would produce
     release.py check [--json]          run the local release gates that need no build output
@@ -100,7 +100,7 @@ def sha256_file_bytes(data: bytes) -> str:
 def manifest_for(artifacts: list[dict], ver: str, src: dict) -> dict:
     cfg = cl.load_config()
     return {
-        "schema": SCHEMA, "project": "GrokTitan", "version": ver, "maturity": cfg.get("maturity", "unspecified"),
+        "schema": SCHEMA, "project": "TitanSkills", "version": ver, "maturity": cfg.get("maturity", "unspecified"),
         "independent_project": "Community project. Not affiliated with or endorsed by xAI or SpaceXSI.",
         "license": cfg["license"],
         "source": src,
@@ -431,7 +431,7 @@ def main(argv: list[str] | None = None) -> int:
     try:
         if a.cmd == "plan":
             ver, src = version(), source_state()
-            print(f"GrokTitan {ver} ({cl.load_config().get('maturity', 'unspecified')})")
+            print(f"TitanSkills {ver} ({cl.load_config().get('maturity', 'unspecified')})")
             print(f"Source: {src['revision']} ({src['state']})")
             print("Would write to --out DIR:")
             for d in sorted(package.DISTRIBUTIONS):

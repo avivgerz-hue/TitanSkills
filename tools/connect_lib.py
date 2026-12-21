@@ -121,7 +121,7 @@ def read_skill_name(skill_md: str) -> str | None:
 def sibling_uses(files_by_skill: dict[str, dict[str, bytes]]) -> dict[str, dict[str, list[str]]]:
     """Find `../<sibling>/<path>` mentions: {skill: {sibling: [paths]}}.
 
-    The convention in GrokTitan text is that these paths are relative to the
+    The convention in TitanSkills text is that these paths are relative to the
     skill folder, so `../titan-verify/scripts/x.py` names a sibling skill.
     """
     uses: dict[str, dict[str, list[str]]] = {}

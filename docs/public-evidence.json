@@ -743,36 +743,36 @@
  "context_routes": {
   "routes": {
    "apex-complete-app": {
-    "expanded": 37492,
-    "initial": 18710
+    "expanded": 37490,
+    "initial": 18708
    },
    "apex-premium-website": {
-    "expanded": 35862,
-    "initial": 17758
+    "expanded": 35860,
+    "initial": 17756
    },
    "balanced-bugfix": {
-    "expanded": 17277,
-    "initial": 5990
+    "expanded": 17275,
+    "initial": 5988
    },
    "balanced-document": {
-    "expanded": 14073,
-    "initial": 4757
+    "expanded": 14071,
+    "initial": 4755
    },
    "balanced-feature": {
-    "expanded": 17976,
-    "initial": 5671
+    "expanded": 17974,
+    "initial": 5669
    },
    "balanced-research": {
-    "expanded": 17291,
-    "initial": 6694
+    "expanded": 17289,
+    "initial": 6692
    },
    "eco-small-bugfix": {
-    "expanded": 14187,
-    "initial": 3106
+    "expanded": 14185,
+    "initial": 3104
    },
    "eco-small-correction": {
-    "expanded": 14187,
-    "initial": 3106
+    "expanded": 14185,
+    "initial": 3104
    }
   },
   "unit": "estimated tokens (characters/4); not provider usage; no saving is claimed"

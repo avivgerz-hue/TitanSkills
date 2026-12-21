@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Build and validate GrokTitan distributions from the canonical `skills/` tree.
+"""Build and validate TitanSkills distributions from the canonical `skills/` tree.
 
     package.py list
     package.py build DIST --out DIR [--skills a,b] [--with-uses] [--zip FILE]
@@ -68,14 +68,14 @@ def _readme(kind: str, cfg: dict, skills: list[str]) -> bytes:
         "agent-plugin": "Install through a host's Agent Plugins support, or copy `skills/*` into a skills folder.",
         "native-plugin": "Install through the Grok Build Customize page (Agents Window) as a plugin or marketplace entry.",
     }[kind]
-    text = f"""# GrokTitan {cfg['version']} ({kind})
+    text = f"""# TitanSkills {cfg['version']} ({kind})
 
 Independent community project; not affiliated with or endorsed by xAI or SpaceXSI.
 Same model. Greater power.
 
 Skills: {', '.join(skills)}.
 
-{where} Load **one** GrokTitan distribution at a time: installing this and the
+{where} Load **one** TitanSkills distribution at a time: installing this and the
 same skills from another folder can list each skill twice.
 
 Status: static validation only. This package has not been installed into a live
@@ -231,7 +231,7 @@ def build_bot_kit(cfg: dict) -> dict[str, bytes]:
                       "limitations": m["limitations"]})
     tree["handoff-template.md"] = BOT_HANDOFF.read_bytes()
     tree["INDEX.json"] = dumps({"version": cfg["version"], "modules": index})
-    tree["README.md"] = f"""# GrokTitan Bot kit {cfg['version']}
+    tree["README.md"] = f"""# TitanSkills Bot kit {cfg['version']}
 
 Independent community project; not affiliated with or endorsed by xAI or SpaceXSI.
 
@@ -246,7 +246,7 @@ paste into a chat**. Nothing here installs anything.
 4. Ask the Bot for the skill by name when you need it.
 
 `handoff-template.md` is a structure for passing build requirements to a Grok
-Build Cloud Agent. Whether a Cloud Agent has GrokTitan depends on whether the
+Build Cloud Agent. Whether a Cloud Agent has TitanSkills depends on whether the
 target repository contains it; Bot skills are not documented to transfer.
 
 Status: not tested in a live Grok Bot by this project.
@@ -308,7 +308,7 @@ def validate_package(root: Path) -> tuple[list[str], list[str]]:
     cfg = cl.load_config()
     inv_path = root / cl.INVENTORY_NAME
     if not inv_path.is_file():
-        return [f"{cl.INVENTORY_NAME} not found: not a GrokTitan package"], warns
+        return [f"{cl.INVENTORY_NAME} not found: not a TitanSkills package"], warns
     try:
         inv = json.loads(inv_path.read_text(encoding="utf-8"))
     except ValueError as exc:

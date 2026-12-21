@@ -29,7 +29,7 @@
       {
         "file": "groktitan/SKILL.md",
         "reason": "Core entry point (always loaded on activation)",
-        "est_tokens": 2000
+        "est_tokens": 1998
       }
     ],
     "deferred": [
@@ -84,7 +84,7 @@
     "largest": [
       {
         "file": "groktitan/SKILL.md",
-        "est_tokens": 2000
+        "est_tokens": 1998
       }
     ],
     "context": {
@@ -95,22 +95,22 @@
         "est_tokens": 1106
       },
       "activation": {
-        "chars": 8001,
-        "bytes": 8041,
-        "words": 1205,
-        "est_tokens": 2000
+        "chars": 7990,
+        "bytes": 8030,
+        "words": 1204,
+        "est_tokens": 1998
       },
       "initial": {
-        "chars": 12423,
-        "bytes": 12463,
-        "words": 1891,
-        "est_tokens": 3106
+        "chars": 12412,
+        "bytes": 12452,
+        "words": 1890,
+        "est_tokens": 3104
       },
       "expanded": {
-        "chars": 56741,
-        "bytes": 56845,
-        "words": 8850,
-        "est_tokens": 14187
+        "chars": 56730,
+        "bytes": 56834,
+        "words": 8849,
+        "est_tokens": 14185
       },
       "unique_files_initial": 1,
       "unique_files_expanded": 10
@@ -118,23 +118,23 @@
     "attribution": {
       "initial": {
         "unique_files": 1,
-        "chars": 8001,
-        "bytes": 8041,
-        "words": 1205,
-        "est_tokens": 2000,
+        "chars": 7990,
+        "bytes": 8030,
+        "words": 1204,
+        "est_tokens": 1998,
         "by_capability": {
           "core": {
             "files": 1,
-            "est_tokens": 2000,
-            "words": 1205,
-            "chars": 8001,
-            "bytes": 8041
+            "est_tokens": 1998,
+            "words": 1204,
+            "chars": 7990,
+            "bytes": 8030
           }
         },
         "largest": [
           {
             "file": "groktitan/SKILL.md",
-            "est_tokens": 2000
+            "est_tokens": 1998
           }
         ]
       },
@@ -189,19 +189,19 @@
             "required": [],
             "required_est_tokens": 0,
             "conditional_est_tokens": 1765,
-            "cumulative_required_est_tokens": 2000
+            "cumulative_required_est_tokens": 1998
           },
           {
             "phase": "verification",
             "required": [],
             "required_est_tokens": 0,
             "conditional_est_tokens": 1636,
-            "cumulative_required_est_tokens": 2000
+            "cumulative_required_est_tokens": 1998
           }
         ],
-        "core_est_tokens": 2000,
+        "core_est_tokens": 1998,
         "first_phase": null,
-        "first_phase_initial_est_tokens": 3106,
+        "first_phase_initial_est_tokens": 3104,
         "note": "Framework planning only. Hosts do not unload earlier phases; the cumulative total is the real footprint."
       },
       "repeated_load_exposure": {
@@ -248,7 +248,7 @@
       {
         "file": "groktitan/SKILL.md",
         "reason": "Core entry point (always loaded on activation)",
-        "est_tokens": 2000
+        "est_tokens": 1998
       }
     ],
     "deferred": [
@@ -303,7 +303,7 @@
     "largest": [
       {
         "file": "groktitan/SKILL.md",
-        "est_tokens": 2000
+        "est_tokens": 1998
       }
     ],
     "context": {
@@ -314,22 +314,22 @@
         "est_tokens": 1106
       },
       "activation": {
-        "chars": 8001,
-        "bytes": 8041,
-        "words": 1205,
-        "est_tokens": 2000
+        "chars": 7990,
+        "bytes": 8030,
+        "words": 1204,
+        "est_tokens": 1998
       },
       "initial": {
-        "chars": 12423,
-        "bytes": 12463,
-        "words": 1891,
-        "est_tokens": 3106
+        "chars": 12412,
+        "bytes": 12452,
+        "words": 1890,
+        "est_tokens": 3104
       },
       "expanded": {
-        "chars": 56741,
-        "bytes": 56845,
-        "words": 8850,
-        "est_tokens": 14187
+        "chars": 56730,
+        "bytes": 56834,
+        "words": 8849,
+        "est_tokens": 14185
       },
       "unique_files_initial": 1,
       "unique_files_expanded": 10
@@ -337,23 +337,23 @@
     "attribution": {
       "initial": {
         "unique_files": 1,
-        "chars": 8001,
-        "bytes": 8041,
-        "words": 1205,
-        "est_tokens": 2000,
+        "chars": 7990,
+        "bytes": 8030,
+        "words": 1204,
+        "est_tokens": 1998,
         "by_capability": {
           "core": {
             "files": 1,
-            "est_tokens": 2000,
-            "words": 1205,
-            "chars": 8001,
-            "bytes": 8041
+            "est_tokens": 1998,
+            "words": 1204,
+            "chars": 7990,
+            "bytes": 8030
           }
         },
         "largest": [
           {
             "file": "groktitan/SKILL.md",
-            "est_tokens": 2000
+            "est_tokens": 1998
           }
         ]
       },
@@ -408,19 +408,19 @@
             "required": [],
             "required_est_tokens": 0,
             "conditional_est_tokens": 1765,
-            "cumulative_required_est_tokens": 2000
+            "cumulative_required_est_tokens": 1998
           },
           {
             "phase": "verification",
             "required": [],
             "required_est_tokens": 0,
             "conditional_est_tokens": 1636,
-            "cumulative_required_est_tokens": 2000
+            "cumulative_required_est_tokens": 1998
           }
         ],
-        "core_est_tokens": 2000,
+        "core_est_tokens": 1998,
         "first_phase": null,
-        "first_phase_initial_est_tokens": 3106,
+        "first_phase_initial_est_tokens": 3104,
         "note": "Framework planning only. Hosts do not unload earlier phases; the cumulative total is the real footprint."
       },
       "repeated_load_exposure": {
@@ -467,7 +467,7 @@
       {
         "file": "groktitan/SKILL.md",
         "reason": "Core entry point (always loaded on activation)",
-        "est_tokens": 2000
+        "est_tokens": 1998
       },
       {
         "file": "titan-engineering/SKILL.md",
@@ -542,7 +542,7 @@
     "largest": [
       {
         "file": "groktitan/SKILL.md",
-        "est_tokens": 2000
+        "est_tokens": 1998
       },
       {
         "file": "titan-engineering/SKILL.md",
@@ -561,22 +561,22 @@
         "est_tokens": 1106
       },
       "activation": {
-        "chars": 18259,
-        "bytes": 18349,
-        "words": 2813,
-        "est_tokens": 4565
+        "chars": 18248,
+        "bytes": 18338,
+        "words": 2812,
+        "est_tokens": 4563
       },
       "initial": {
-        "chars": 22681,
-        "bytes": 22771,
-        "words": 3499,
-        "est_tokens": 5671
+        "chars": 22670,
+        "bytes": 22760,
+        "words": 3498,
+        "est_tokens": 5669
       },
       "expanded": {
-        "chars": 71898,
-        "bytes": 72024,
-        "words": 11228,
-        "est_tokens": 17976
+        "chars": 71887,
+        "bytes": 72013,
+        "words": 11227,
+        "est_tokens": 17974
       },
       "unique_files_initial": 3,
       "unique_files_expanded": 14
@@ -584,17 +584,17 @@
     "attribution": {
       "initial": {
         "unique_files": 3,
-        "chars": 18259,
-        "bytes": 18349,
-        "words": 2813,
-        "est_tokens": 4565,
+        "chars": 18248,
+        "bytes": 18338,
+        "words": 2812,
+        "est_tokens": 4563,
         "by_capability": {
           "core": {
             "files": 1,
-            "est_tokens": 2000,
-            "words": 1205,
-            "chars": 8001,
-            "bytes": 8041
+            "est_tokens": 1998,
+            "words": 1204,
+            "chars": 7990,
+            "bytes": 8030
           },
           "engineering": {
             "files": 2,
@@ -607,7 +607,7 @@
         "largest": [
           {
             "file": "groktitan/SKILL.md",
-            "est_tokens": 2000
+            "est_tokens": 1998
           },
           {
             "file": "titan-engineering/SKILL.md",
@@ -673,19 +673,19 @@
             ],
             "required_est_tokens": 2565,
             "conditional_est_tokens": 2989,
-            "cumulative_required_est_tokens": 4565
+            "cumulative_required_est_tokens": 4563
           },
           {
             "phase": "verification",
             "required": [],
             "required_est_tokens": 0,
             "conditional_est_tokens": 1636,
-            "cumulative_required_est_tokens": 4565
+            "cumulative_required_est_tokens": 4563
           }
         ],
-        "core_est_tokens": 2000,
+        "core_est_tokens": 1998,
         "first_phase": "implementation",
-        "first_phase_initial_est_tokens": 5671,
+        "first_phase_initial_est_tokens": 5669,
         "note": "Framework planning only. Hosts do not unload earlier phases; the cumulative total is the real footprint."
       },
       "repeated_load_exposure": {
@@ -731,7 +731,7 @@
       {
         "file": "groktitan/SKILL.md",
         "reason": "Core entry point (always loaded on activation)",
-        "est_tokens": 2000
+        "est_tokens": 1998
       },
       {
         "file": "titan-engineering/SKILL.md",
@@ -801,7 +801,7 @@
     "largest": [
       {
         "file": "groktitan/SKILL.md",
-        "est_tokens": 2000
+        "est_tokens": 1998
       },
       {
         "file": "titan-engineering/SKILL.md",
@@ -820,22 +820,22 @@
         "est_tokens": 1106
       },
       "activation": {
-        "chars": 19536,
-        "bytes": 19626,
-        "words": 2963,
-        "est_tokens": 4884
+        "chars": 19525,
+        "bytes": 19615,
+        "words": 2962,
+        "est_tokens": 4882
       },
       "initial": {
-        "chars": 23958,
-        "bytes": 24048,
-        "words": 3649,
-        "est_tokens": 5990
+        "chars": 23947,
+        "bytes": 24037,
+        "words": 3648,
+        "est_tokens": 5988
       },
       "expanded": {
-        "chars": 69101,
-        "bytes": 69205,
-        "words": 10805,
-        "est_tokens": 17277
+        "chars": 69090,
+        "bytes": 69194,
+        "words": 10804,
+        "est_tokens": 17275
       },
       "unique_files_initial": 3,
       "unique_files_expanded": 13
@@ -843,17 +843,17 @@
     "attribution": {
       "initial": {
         "unique_files": 3,
-        "chars": 19536,
-        "bytes": 19626,
-        "words": 2963,
-        "est_tokens": 4884,
+        "chars": 19525,
+        "bytes": 19615,
+        "words": 2962,
+        "est_tokens": 4882,
         "by_capability": {
           "core": {
             "files": 1,
-            "est_tokens": 2000,
-            "words": 1205,
-            "chars": 8001,
-            "bytes": 8041
+            "est_tokens": 1998,
+            "words": 1204,
+            "chars": 7990,
+            "bytes": 8030
           },
           "engineering": {
             "files": 2,
@@ -866,7 +866,7 @@
         "largest": [
           {
             "file": "groktitan/SKILL.md",
-            "est_tokens": 2000
+            "est_tokens": 1998
           },
           {
             "file": "titan-engineering/SKILL.md",
@@ -932,19 +932,19 @@
             ],
             "required_est_tokens": 2884,
             "conditional_est_tokens": 1971,
-            "cumulative_required_est_tokens": 4884
+            "cumulative_required_est_tokens": 4882
           },
           {
             "phase": "verification",
             "required": [],
             "required_est_tokens": 0,
             "conditional_est_tokens": 1636,
-            "cumulative_required_est_tokens": 4884
+            "cumulative_required_est_tokens": 4882
           }
         ],
-        "core_est_tokens": 2000,
+        "core_est_tokens": 1998,
         "first_phase": "implementation",
-        "first_phase_initial_est_tokens": 5990,
+        "first_phase_initial_est_tokens": 5988,
         "note": "Framework planning only. Hosts do not unload earlier phases; the cumulative total is the real footprint."
       },
       "repeated_load_exposure": {
@@ -991,7 +991,7 @@
       {
         "file": "groktitan/SKILL.md",
         "reason": "Core entry point (always loaded on activation)",
-        "est_tokens": 2000
+        "est_tokens": 1998
       },
       {
         "file": "titan-research/SKILL.md",
@@ -1071,7 +1071,7 @@
     "largest": [
       {
         "file": "groktitan/SKILL.md",
-        "est_tokens": 2000
+        "est_tokens": 1998
       },
       {
         "file": "titan-research/SKILL.md",
@@ -1098,22 +1098,22 @@
         "est_tokens": 1106
       },
       "activation": {
-        "chars": 22355,
-        "bytes": 22413,
-        "words": 3525,
-        "est_tokens": 5588
+        "chars": 22344,
+        "bytes": 22402,
+        "words": 3524,
+        "est_tokens": 5586
       },
       "initial": {
-        "chars": 26777,
-        "bytes": 26835,
-        "words": 4211,
-        "est_tokens": 6694
+        "chars": 26766,
+        "bytes": 26824,
+        "words": 4210,
+        "est_tokens": 6692
       },
       "expanded": {
-        "chars": 69159,
-        "bytes": 69231,
-        "words": 10857,
-        "est_tokens": 17291
+        "chars": 69148,
+        "bytes": 69220,
+        "words": 10856,
+        "est_tokens": 17289
       },
       "unique_files_initial": 5,
       "unique_files_expanded": 15
@@ -1121,17 +1121,17 @@
     "attribution": {
       "initial": {
         "unique_files": 5,
-        "chars": 22355,
-        "bytes": 22413,
-        "words": 3525,
-        "est_tokens": 5588,
+        "chars": 22344,
+        "bytes": 22402,
+        "words": 3524,
+        "est_tokens": 5586,
         "by_capability": {
           "core": {
             "files": 1,
-            "est_tokens": 2000,
-            "words": 1205,
-            "chars": 8001,
-            "bytes": 8041
+            "est_tokens": 1998,
+            "words": 1204,
+            "chars": 7990,
+            "bytes": 8030
           },
           "research": {
             "files": 2,
@@ -1151,7 +1151,7 @@
         "largest": [
           {
             "file": "groktitan/SKILL.md",
-            "est_tokens": 2000
+            "est_tokens": 1998
           },
           {
             "file": "titan-research/SKILL.md",
@@ -1224,7 +1224,7 @@
             ],
             "required_est_tokens": 1937,
             "conditional_est_tokens": 698,
-            "cumulative_required_est_tokens": 3937
+            "cumulative_required_est_tokens": 3935
           },
           {
             "phase": "implementation",
@@ -1234,19 +1234,19 @@
             ],
             "required_est_tokens": 1651,
             "conditional_est_tokens": 583,
-            "cumulative_required_est_tokens": 5588
+            "cumulative_required_est_tokens": 5586
           },
           {
             "phase": "verification",
             "required": [],
             "required_est_tokens": 0,
             "conditional_est_tokens": 1636,
-            "cumulative_required_est_tokens": 5588
+            "cumulative_required_est_tokens": 5586
           }
         ],
-        "core_est_tokens": 2000,
+        "core_est_tokens": 1998,
         "first_phase": "discovery",
-        "first_phase_initial_est_tokens": 5043,
+        "first_phase_initial_est_tokens": 5041,
         "note": "Framework planning only. Hosts do not unload earlier phases; the cumulative total is the real footprint."
       },
       "repeated_load_exposure": {
@@ -1292,7 +1292,7 @@
       {
         "file": "groktitan/SKILL.md",
         "reason": "Core entry point (always loaded on activation)",
-        "est_tokens": 2000
+        "est_tokens": 1998
       },
       {
         "file": "titan-workflow/SKILL.md",
@@ -1352,7 +1352,7 @@
     "largest": [
       {
         "file": "groktitan/SKILL.md",
-        "est_tokens": 2000
+        "est_tokens": 1998
       },
       {
         "file": "titan-workflow/SKILL.md",
@@ -1371,22 +1371,22 @@
         "est_tokens": 1106
       },
       "activation": {
-        "chars": 14607,
-        "bytes": 14665,
-        "words": 2283,
-        "est_tokens": 3651
+        "chars": 14596,
+        "bytes": 14654,
+        "words": 2282,
+        "est_tokens": 3649
       },
       "initial": {
-        "chars": 19029,
-        "bytes": 19087,
-        "words": 2969,
-        "est_tokens": 4757
+        "chars": 19018,
+        "bytes": 19076,
+        "words": 2968,
+        "est_tokens": 4755
       },
       "expanded": {
-        "chars": 56288,
-        "bytes": 56360,
-        "words": 8838,
-        "est_tokens": 14073
+        "chars": 56277,
+        "bytes": 56349,
+        "words": 8837,
+        "est_tokens": 14071
       },
       "unique_files_initial": 3,
       "unique_files_expanded": 11
@@ -1394,17 +1394,17 @@
     "attribution": {
       "initial": {
         "unique_files": 3,
-        "chars": 14607,
-        "bytes": 14665,
-        "words": 2283,
-        "est_tokens": 3651,
+        "chars": 14596,
+        "bytes": 14654,
+        "words": 2282,
+        "est_tokens": 3649,
         "by_capability": {
           "core": {
             "files": 1,
-            "est_tokens": 2000,
-            "words": 1205,
-            "chars": 8001,
-            "bytes": 8041
+            "est_tokens": 1998,
+            "words": 1204,
+            "chars": 7990,
+            "bytes": 8030
           },
           "workflow": {
             "files": 2,
@@ -1417,7 +1417,7 @@
         "largest": [
           {
             "file": "groktitan/SKILL.md",
-            "est_tokens": 2000
+            "est_tokens": 1998
           },
           {
             "file": "titan-workflow/SKILL.md",
@@ -1476,19 +1476,19 @@
             ],
             "required_est_tokens": 1651,
             "conditional_est_tokens": 0,
-            "cumulative_required_est_tokens": 3651
+            "cumulative_required_est_tokens": 3649
           },
           {
             "phase": "verification",
             "required": [],
             "required_est_tokens": 0,
             "conditional_est_tokens": 1636,
-            "cumulative_required_est_tokens": 3651
+            "cumulative_required_est_tokens": 3649
           }
         ],
-        "core_est_tokens": 2000,
+        "core_est_tokens": 1998,
         "first_phase": "implementation",
-        "first_phase_initial_est_tokens": 4757,
+        "first_phase_initial_est_tokens": 4755,
         "note": "Framework planning only. Hosts do not unload earlier phases; the cumulative total is the real footprint."
       },
       "repeated_load_exposure": {
@@ -1536,7 +1536,7 @@
       {
         "file": "groktitan/SKILL.md",
         "reason": "Core entry point (always loaded on activation)",
-        "est_tokens": 2000
+        "est_tokens": 1998
       },
       {
         "file": "titan-design/SKILL.md",
@@ -1701,7 +1701,7 @@
     "largest": [
       {
         "file": "groktitan/SKILL.md",
-        "est_tokens": 2000
+        "est_tokens": 1998
       },
       {
         "file": "titan-design/SKILL.md",
@@ -1728,22 +1728,22 @@
         "est_tokens": 1106
       },
       "activation": {
-        "chars": 66607,
-        "bytes": 66765,
-        "words": 10372,
-        "est_tokens": 16652
+        "chars": 66596,
+        "bytes": 66754,
+        "words": 10371,
+        "est_tokens": 16650
       },
       "initial": {
-        "chars": 71029,
-        "bytes": 71187,
-        "words": 11058,
-        "est_tokens": 17758
+        "chars": 71018,
+        "bytes": 71176,
+        "words": 11057,
+        "est_tokens": 17756
       },
       "expanded": {
-        "chars": 143442,
-        "bytes": 143643,
-        "words": 22368,
-        "est_tokens": 35862
+        "chars": 143431,
+        "bytes": 143632,
+        "words": 22367,
+        "est_tokens": 35860
       },
       "unique_files_initial": 14,
       "unique_files_expanded": 32
@@ -1751,17 +1751,17 @@
     "attribution": {
       "initial": {
         "unique_files": 14,
-        "chars": 66607,
-        "bytes": 66765,
-        "words": 10372,
-        "est_tokens": 16652,
+        "chars": 66596,
+        "bytes": 66754,
+        "words": 10371,
+        "est_tokens": 16650,
         "by_capability": {
           "core": {
             "files": 1,
-            "est_tokens": 2000,
-            "words": 1205,
-            "chars": 8001,
-            "bytes": 8041
+            "est_tokens": 1998,
+            "words": 1204,
+            "chars": 7990,
+            "bytes": 8030
           },
           "design": {
             "files": 6,
@@ -1795,7 +1795,7 @@
         "largest": [
           {
             "file": "groktitan/SKILL.md",
-            "est_tokens": 2000
+            "est_tokens": 1998
           },
           {
             "file": "titan-design/SKILL.md",
@@ -1869,7 +1869,7 @@
             ],
             "required_est_tokens": 2936,
             "conditional_est_tokens": 0,
-            "cumulative_required_est_tokens": 4936
+            "cumulative_required_est_tokens": 4934
           },
           {
             "phase": "design",
@@ -1883,7 +1883,7 @@
             ],
             "required_est_tokens": 6575,
             "conditional_est_tokens": 3835,
-            "cumulative_required_est_tokens": 11511
+            "cumulative_required_est_tokens": 11509
           },
           {
             "phase": "implementation",
@@ -1893,7 +1893,7 @@
             ],
             "required_est_tokens": 2565,
             "conditional_est_tokens": 2989,
-            "cumulative_required_est_tokens": 14076
+            "cumulative_required_est_tokens": 14074
           },
           {
             "phase": "verification",
@@ -1903,12 +1903,12 @@
             ],
             "required_est_tokens": 2576,
             "conditional_est_tokens": 3600,
-            "cumulative_required_est_tokens": 16652
+            "cumulative_required_est_tokens": 16650
           }
         ],
-        "core_est_tokens": 2000,
+        "core_est_tokens": 1998,
         "first_phase": "discovery",
-        "first_phase_initial_est_tokens": 6042,
+        "first_phase_initial_est_tokens": 6040,
         "note": "Framework planning only. Hosts do not unload earlier phases; the cumulative total is the real footprint."
       },
       "repeated_load_exposure": {
@@ -1954,7 +1954,7 @@
       {
         "file": "groktitan/SKILL.md",
         "reason": "Core entry point (always loaded on activation)",
-        "est_tokens": 2000
+        "est_tokens": 1998
       },
       {
         "file": "titan-engineering/SKILL.md",
@@ -2129,7 +2129,7 @@
     "largest": [
       {
         "file": "groktitan/SKILL.md",
-        "est_tokens": 2000
+        "est_tokens": 1998
       },
       {
         "file": "titan-design/SKILL.md",
@@ -2156,22 +2156,22 @@
         "est_tokens": 1106
       },
       "activation": {
-        "chars": 70414,
-        "bytes": 70590,
-        "words": 10951,
-        "est_tokens": 17604
+        "chars": 70403,
+        "bytes": 70579,
+        "words": 10950,
+        "est_tokens": 17602
       },
       "initial": {
-        "chars": 74836,
-        "bytes": 75012,
-        "words": 11637,
-        "est_tokens": 18710
+        "chars": 74825,
+        "bytes": 75001,
+        "words": 11636,
+        "est_tokens": 18708
       },
       "expanded": {
-        "chars": 149961,
-        "bytes": 150180,
-        "words": 23416,
-        "est_tokens": 37492
+        "chars": 149950,
+        "bytes": 150169,
+        "words": 23415,
+        "est_tokens": 37490
       },
       "unique_files_initial": 15,
       "unique_files_expanded": 34
@@ -2179,17 +2179,17 @@
     "attribution": {
       "initial": {
         "unique_files": 15,
-        "chars": 70414,
-        "bytes": 70590,
-        "words": 10951,
-        "est_tokens": 17604,
+        "chars": 70403,
+        "bytes": 70579,
+        "words": 10950,
+        "est_tokens": 17602,
         "by_capability": {
           "core": {
             "files": 1,
-            "est_tokens": 2000,
-            "words": 1205,
-            "chars": 8001,
-            "bytes": 8041
+            "est_tokens": 1998,
+            "words": 1204,
+            "chars": 7990,
+            "bytes": 8030
           },
           "design": {
             "files": 6,
@@ -2223,7 +2223,7 @@
         "largest": [
           {
             "file": "groktitan/SKILL.md",
-            "est_tokens": 2000
+            "est_tokens": 1998
           },
           {
             "file": "titan-design/SKILL.md",
@@ -2297,7 +2297,7 @@
             ],
             "required_est_tokens": 2936,
             "conditional_est_tokens": 0,
-            "cumulative_required_est_tokens": 4936
+            "cumulative_required_est_tokens": 4934
           },
           {
             "phase": "design",
@@ -2311,7 +2311,7 @@
             ],
             "required_est_tokens": 6575,
             "conditional_est_tokens": 3835,
-            "cumulative_required_est_tokens": 11511
+            "cumulative_required_est_tokens": 11509
           },
           {
             "phase": "implementation",
@@ -2322,7 +2322,7 @@
             ],
             "required_est_tokens": 3517,
             "conditional_est_tokens": 3667,
-            "cumulative_required_est_tokens": 15028
+            "cumulative_required_est_tokens": 15026
           },
           {
             "phase": "verification",
@@ -2332,12 +2332,12 @@
             ],
             "required_est_tokens": 2576,
             "conditional_est_tokens": 3600,
-            "cumulative_required_est_tokens": 17604
+            "cumulative_required_est_tokens": 17602
           }
         ],
-        "core_est_tokens": 2000,
+        "core_est_tokens": 1998,
         "first_phase": "discovery",
-        "first_phase_initial_est_tokens": 6042,
+        "first_phase_initial_est_tokens": 6040,
         "note": "Framework planning only. Hosts do not unload earlier phases; the cumulative total is the real footprint."
       },
       "repeated_load_exposure": {

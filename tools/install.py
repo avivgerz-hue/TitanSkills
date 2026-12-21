@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Install GrokTitan skills into a skills folder, safely and reversibly.
+"""Install TitanSkills skills into a skills folder, safely and reversibly.
 
     install.py plan      DEST [--action install|update|uninstall]
     install.py install   DEST [--apply]      (also updates an existing managed install)
@@ -163,8 +163,8 @@ LOCK_NAME = ".groktitan-lock"
 
 
 class _Lock:
-    """A lightweight guard against two GrokTitan operations on one folder. Not a distributed lock: it only notices
-    another GrokTitan run that created the file first, and a crash can leave a stale file (the message says how to clear it)."""
+    """A lightweight guard against two TitanSkills operations on one folder. Not a distributed lock: it only notices
+    another TitanSkills run that created the file first, and a crash can leave a stale file (the message says how to clear it)."""
 
     def __init__(self, dest: Path) -> None:
         self.path = dest / LOCK_NAME
@@ -175,7 +175,7 @@ class _Lock:
             with open(self.path, "x", encoding="utf-8") as fh:
                 fh.write(f"pid {os.getpid()}\n")
         except FileExistsError as exc:
-            raise cl.ConnectError(f"{LOCK_NAME} exists in {self.path.parent.name}: another GrokTitan operation may be running here. "
+            raise cl.ConnectError(f"{LOCK_NAME} exists in {self.path.parent.name}: another TitanSkills operation may be running here. "
                                   "If none is (for example after a crash), delete that file and re-run; nothing was changed") from exc
         return self
 
@@ -290,10 +290,10 @@ def plan_install(action: str, dest: Path, source: dict[str, bytes], version: str
         elif old is not None:
             plan.items.append(Item("conflict", rel, "managed file was modified locally", new_sha))
         else:
-            kind = "identical to the package but not managed by GrokTitan" if local == new_sha else "exists and is not managed by GrokTitan"
+            kind = "identical to the package but not managed by TitanSkills" if local == new_sha else "exists and is not managed by TitanSkills"
             plan.items.append(Item("conflict", rel, kind, new_sha))
             if rel.endswith("/SKILL.md"):
-                plan.notes.append(f"a skill named {rel.split('/')[0]} is already present and not managed by GrokTitan")
+                plan.notes.append(f"a skill named {rel.split('/')[0]} is already present and not managed by TitanSkills")
     for rel in sorted(set(managed) - set(source)):
         state, local = _local_state(dest, rel)
         if state == "absent":
@@ -323,9 +323,9 @@ def plan_uninstall(dest: Path, manifest: dict, remove_modified: bool, scope: str
 
 
 CONFLICT_EXPLAIN = {
-    "managed file was modified locally": "GrokTitan installed this file and it has changed since",
-    "exists and is not managed by GrokTitan": "not in the GrokTitan manifest, so it is yours",
-    "identical to the package but not managed by GrokTitan": "not in the GrokTitan manifest; content equals the package",
+    "managed file was modified locally": "TitanSkills installed this file and it has changed since",
+    "exists and is not managed by TitanSkills": "not in the TitanSkills manifest, so it is yours",
+    "identical to the package but not managed by TitanSkills": "not in the TitanSkills manifest; content equals the package",
     "exists and is not a regular file": "a link or folder is where a file should be",
 }
 
@@ -556,7 +556,7 @@ def _json(doc: object) -> bytes:
 def verify_install(dest: Path) -> tuple[dict | None, list[str]]:
     manifest = load_manifest(dest)
     if manifest is None:
-        return None, ["no GrokTitan manifest here; nothing is managed by GrokTitan"]
+        return None, ["no TitanSkills manifest here; nothing is managed by TitanSkills"]
     problems: list[str] = []
     for rel, sha in sorted(manifest["files"].items()):
         state, local = _local_state(dest, rel)
@@ -601,7 +601,7 @@ def main(argv: list[str] | None = None) -> int:
                 print(json.dumps({"destination": str(dest), "installed": manifest is not None, "problems": problems,
                                   "version": manifest and manifest.get("version"), "skills": manifest and manifest.get("skills")}, indent=2))
             elif manifest:
-                print(f"{dest}: GrokTitan {manifest['version']}, skills: {', '.join(manifest['skills'])}, {len(manifest['files'])} managed files")
+                print(f"{dest}: TitanSkills {manifest['version']}, skills: {', '.join(manifest['skills'])}, {len(manifest['files'])} managed files")
                 for p in problems:
                     print(f"  problem: {p}")
                 if a.cmd == "verify" and not problems:
@@ -614,7 +614,7 @@ def main(argv: list[str] | None = None) -> int:
         manifest = load_manifest(dest)
         if action == "uninstall":
             if manifest is None:
-                raise cl.ConnectError("nothing to uninstall: no GrokTitan manifest in this folder")
+                raise cl.ConnectError("nothing to uninstall: no TitanSkills manifest in this folder")
             plan = plan_uninstall(dest, manifest, a.remove_modified if hasattr(a, "remove_modified") else False, scope)
             if not a.json:
                 print(render_plan(plan, apply, a.on_conflict, apply_command(a, "uninstall")))
@@ -625,7 +625,7 @@ def main(argv: list[str] | None = None) -> int:
                 if not a.json:
                     print("Remaining files: " + (", ".join(left) if left else "none"))
                     print("Files you changed were kept on purpose; delete them yourself if you no longer want them."
-                          if left else "Everything GrokTitan installed here has been removed.")
+                          if left else "Everything TitanSkills installed here has been removed.")
             if a.json:
                 print(json.dumps(plan_to_json(plan, apply, {"remaining": left}), indent=2))
             return 0
@@ -633,7 +633,7 @@ def main(argv: list[str] | None = None) -> int:
         source, version, names, notes = load_source(a.from_dir, wanted, a.with_uses)
         journal = load_journal(dest)
         if action == "update" and manifest is None:
-            raise cl.ConnectError("no GrokTitan install here to update; use install")
+            raise cl.ConnectError("no TitanSkills install here to update; use install")
         if manifest and not a.allow_downgrade and cl.version_key(manifest.get("version", "0")) > cl.version_key(version):
             raise cl.ConnectError(f"installed version {manifest['version']} is newer than {version}; use --allow-downgrade")
         plan = plan_install(action, dest, source, version, names, manifest, journal, a.on_conflict, scope)

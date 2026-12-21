@@ -2,14 +2,14 @@
 name: groktitan
 description: Proportionate, evidence-verified execution for software, UI/UX, research, document and data work. Use it whenever you build or change an app, site, UI, feature or script, fix a bug, refactor, research a technical question, or produce a document or dataset where correctness matters, even if GrokTitan is not mentioned. It picks a light or deep workflow (ECO, BALANCED, APEX), loads only the guidance that applies, verifies with real checks and reports an honest status. Skip it for chit-chat or one-line answers.
 license: MIT
-compatibility: Written for Grok Build (Terminal UI, Agents Window, Cloud Agents); spec-only format, other Agent Skills clients untested. Uses only the host agent's normal tools.
+compatibility: Works with any agent that reads Agent Skills (spec-only format). Uses only the host agent's normal tools.
 metadata:
   project: groktitan
   version: "0.3.0-draft"
   status: experimental
 ---
 
-# GrokTitan: Titan Core
+# Titan Core
 
 Titan Core does not make the model smarter. It changes how work is run: classify
 the task, apply just enough process, check with evidence that can fail, and

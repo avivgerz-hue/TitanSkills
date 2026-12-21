@@ -102,7 +102,7 @@ class BuiltSite(unittest.TestCase):
         for r in apex:
             self.assertIn(f'{r["initial"]:,}', page)
             self.assertIn(f'over by {r["initial"] - r["target"]:,}', page)
-        self.assertIn("17,758", page)
+        self.assertIn("17,756", page)
 
     def test_pattern_selection_equals_patterns_py(self):
         data = script_json(self.html["playground.html"], "pattern-data")

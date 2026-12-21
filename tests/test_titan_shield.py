@@ -163,7 +163,7 @@ class InstallerHardening(unittest.TestCase):
         for argv in (["update", *self.args, "--apply"], ["uninstall", "--dest", str(self.dest), "--apply"]):
             rc, _, err = cli(install.main, argv)
             self.assertEqual(rc, 1)
-            self.assertIn("another GrokTitan operation", err)
+            self.assertIn("another TitanSkills operation", err)
         self.assertEqual(sorted(p.name for p in self.dest.rglob("*")), before)
         (self.dest / install.LOCK_NAME).unlink()
         rc, _, err = cli(install.main, ["update", *self.args, "--apply"])

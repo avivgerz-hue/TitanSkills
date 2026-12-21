@@ -26,7 +26,7 @@ TitanSkills is an independent, open-source skill pack for AI agents: **Grok Buil
 | `titan-memory` | Opt-in, local, reviewable project memory and hand-offs |
 | `titan-workflow` | Documents, reports, data and procedures, with approval before consequential steps |
 
-Each specialist works alone. Details and statuses: [docs/components.md](docs/components.md). The profiles are **workflow policies for the agent**: they do not change Grok's model, reasoning settings or usage limits, and none promises savings or better output ([profiles](docs/execution-profiles.md)).
+Each specialist works alone. Details and statuses: [docs/components.md](docs/components.md). The profiles are **workflow policies for the agent**: they do not change the agent's model, reasoning settings or usage limits, and none promises savings or better output ([profiles](docs/execution-profiles.md)).
 
 ## Install
 
@@ -38,10 +38,19 @@ python3 tools/install.py install --scope agents-project --project ~/my-project -
 python3 tools/doctor.py check --scope agents-project --project ~/my-project
 ```
 
+On Windows PowerShell use `python` and a Windows path:
+
+```powershell
+python tools/install.py install --scope agents-project --project "$HOME\my-project" --apply
+```
+
+Use `--scope claude-project`, `cursor-project` or `terminal-project` instead of `agents-project` if your agent reads that folder, or `--dest "<folder>"` for any other.
+
 Nothing is written without `--apply`; your own files are never overwritten silently; `uninstall` removes only what the installer put there and you did not edit.
 
 | You use | Page |
 |---|---|
+| Any AI agent that reads Agent Skills (Claude Code, Cursor, OpenCode and more) | [installation/other-agents.md](docs/installation/other-agents.md) |
 | Grok Build Terminal UI | [installation/grok-build-terminal.md](docs/installation/grok-build-terminal.md) |
 | Grok Build Agents Window (skills or native plugin) | [installation/grok-build-agents-window.md](docs/installation/grok-build-agents-window.md) |
 | Grok Build Cloud Agents | [installation/grok-build-cloud.md](docs/installation/grok-build-cloud.md) |
@@ -67,7 +76,7 @@ Core classifies and routes; specialists load references on demand (progressive d
 
 ## Compatibility
 
-Skill folder locations come from official documentation (inspected 2026-12-16) and are **documented, not live-verified**: [COMPATIBILITY.md](COMPATIBILITY.md), [matrix](docs/compatibility-matrix.md).
+TitanSkills uses the standard Agent Skills format, so it installs wherever an agent reads skill folders: `.agents/skills/` (the shared cross-tool folder), `.claude/skills/`, `.cursor/skills/`, `.grok/skills/` or any folder you pass with `--dest`. Agents with no skills folder can use the pasted-text kit. Folder locations and sources: [use with any agent](docs/installation/other-agents.md), [COMPATIBILITY.md](COMPATIBILITY.md), [matrix](docs/compatibility-matrix.md).
 
 ## Security and privacy
 
