@@ -38,8 +38,20 @@
     <nav aria-label="Breadcrumb" class="crumbs"><ol><li><a href="index.html">Docs</a></li><li>Installation</li><li aria-current="page">Use TitanSkills with any AI agent</li></ol></nav>
     <h1>Use TitanSkills with any AI agent</h1>
     <p class="doc-source">Source: <a href="https://github.com/avivgerz-hue/TitanSkills/blob/main/docs/installation/other-agents.md" rel="noopener">docs/installation/other-agents.md</a></p>
-    <details class="doc-toc" open><summary>On this page</summary><ol><li class="toc-h2"><a href="#pick-the-folder-your-agent-reads">Pick the folder your agent reads</a></li><li class="toc-h2"><a href="#agents-without-a-skills-folder">Agents without a skills folder</a></li><li class="toc-h2"><a href="#what-this-page-does-not-do">What this page does not do</a></li></ol></details>
+    <details class="doc-toc" open><summary>On this page</summary><ol><li class="toc-h2"><a href="#quick-start-in-any-folder">Quick start in any folder</a></li><li class="toc-h2"><a href="#pick-the-folder-your-agent-reads">Pick the folder your agent reads</a></li><li class="toc-h2"><a href="#agents-without-a-skills-folder">Agents without a skills folder</a></li><li class="toc-h2"><a href="#what-this-page-does-not-do">What this page does not do</a></li></ol></details>
     <div class="prose"><p>TitanSkills is a set of standard Agent Skills (specification at <code>agentskills.io/specification</code>): folders with a <code>SKILL.md</code> plus references and small helper scripts. Any agent that reads Agent Skills can use them. Only the install folder differs between tools.</p>
+<h2 id="quick-start-in-any-folder"><a class="anchor" href="#quick-start-in-any-folder" aria-hidden="true" tabindex="-1">§</a>Quick start in any folder</h2>
+<p>This works for every agent, because only the folder changes:</p>
+<ol><li>Find the folder your agent loads skills from in its own documentation. Examples: <code>.agents/skills</code>, <code>.claude/skills</code>, <code>.cursor/skills</code>, <code>.grok/skills</code>.</li><li>Preview the install into that folder. Nothing is written yet:</li></ol>
+<div class="code" data-lang="bash"><pre tabindex="0"><code>python3 tools/install.py plan --dest ~/my-project/.agents/skills</code></pre></div>
+<ol><li>Apply it, then check the files:</li></ol>
+<div class="code" data-lang="bash"><pre tabindex="0"><code>python3 tools/install.py install --dest ~/my-project/.agents/skills --apply
+python3 tools/doctor.py check --dest ~/my-project/.agents/skills</code></pre></div>
+<p>Windows PowerShell uses <code>python</code> and a Windows path:</p>
+<div class="code" data-lang="powershell"><pre tabindex="0"><code>python tools/install.py plan --dest "$HOME\my-project\.agents\skills"
+python tools/install.py install --dest "$HOME\my-project\.agents\skills" --apply</code></pre></div>
+<ol><li>Start your agent from inside <code>~/my-project</code> and ask for work as usual. If your agent supports slash commands for skills, type <code>/titan-core</code> to use the core skill by name.</li></ol>
+<p>Replace <code>~/my-project/.agents/skills</code> with the folder from step 1. To remove everything the installer wrote, run the same command with <code>uninstall --apply</code>.</p>
 <h2 id="pick-the-folder-your-agent-reads"><a class="anchor" href="#pick-the-folder-your-agent-reads" aria-hidden="true" tabindex="-1">§</a>Pick the folder your agent reads</h2>
 <p>Look in your agent's documentation for where it loads skills from, then use the matching scope. Preview first (nothing is written without <code>--apply</code>):</p>
 <div class="table-wrap" tabindex="0" role="region" aria-label="Table"><table><thead><tr><th scope="col">Your agent reads</th><th scope="col">Scope</th><th scope="col">Folder</th></tr></thead><tbody><tr><td><code>.agents/skills/</code> (the shared cross-tool convention described in the Agent Skills client guide at <code>agentskills.io</code>)</td><td><code>agents-project</code>, <code>agents-user</code></td><td><code>&lt;project&gt;/.agents/skills</code>, <code>~/.agents/skills</code></td></tr><tr><td><code>.claude/skills/</code></td><td><code>claude-project</code>, <code>claude-user</code></td><td><code>&lt;project&gt;/.claude/skills</code>, <code>~/.claude/skills</code></td></tr><tr><td><code>.cursor/skills/</code></td><td><code>cursor-project</code>, <code>cursor-user</code></td><td><code>&lt;project&gt;/.cursor/skills</code>, <code>~/.cursor/skills</code></td></tr><tr><td><code>.grok/skills/</code></td><td><code>terminal-project</code>, <code>terminal-user</code></td><td><code>&lt;project&gt;/.grok/skills</code>, <code>~/.grok/skills</code></td></tr><tr><td>Any other folder</td><td><code>--dest PATH</code></td><td>the folder your agent's documentation names</td></tr></tbody></table></div>
@@ -79,7 +91,7 @@ python tools/doctor.py check --scope claude-project --project "$HOME\my-project"
       <li><a href="../docs/changelog.html">Changelog</a></li></ul></nav>
   </div>
   <div class="wrap colophon-meta">
-    <p>MIT licence. Built by <code>tools/titan_site.py</code> from <code>2847b9ba649c</code> (clean source). No analytics, cookies or third-party requests.</p>
+    <p>MIT licence. Built by <code>tools/titan_site.py</code> from <code>8871a15cbf3c</code> (clean source). No analytics, cookies or third-party requests.</p>
   </div>
 </footer>
 
