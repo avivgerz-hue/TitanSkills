@@ -67,7 +67,7 @@ Status values: CONFIRMED (reproduced), MITIGATED (a verified fix exists), ACCEPT
 | AL-06 | Case-insensitive filesystems, Windows reserved names and macOS Unicode normalisation are handled by validation rules. Process-group cleanup is POSIX only. | No other platform available |
 | AL-07 | The browser probes permit `file:`, `data:` and `blob:` requests so local pages work; a local page can therefore load other local files into the browser (it cannot send them anywhere: every other request is aborted). Local rendering is not a security boundary for untrusted pages. | Local fixtures only; documented |
 | AL-08 | `interaction_probe` checks only expectations someone wrote. A dead control with no written expectation is still invisible; `design/dead-button` remains a recorded blind spot. | Generic detection would need guessing intent |
-| AL-09 | Actions in CI are referenced by tag, not commit digest. | Digests were not looked up from the network; a maintainer should pin them (M12) |
+| AL-09 | Actions in CI were referenced by tag, not commit digest. | Fixed 2026-12-19: both actions are pinned to commit digests with the tag in a comment |
 
 ## 7. Privacy review
 

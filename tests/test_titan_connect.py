@@ -15,6 +15,8 @@ import subprocess
 import sys
 import tempfile
 import unittest
+import sys as _sys, pathlib as _pl; _sys.path.insert(0, str(_pl.Path(__file__).resolve().parent))  # noqa: E702
+from symlink_support import skip_without_symlinks  # noqa: E402
 from pathlib import Path
 from unittest import mock
 
@@ -171,6 +173,8 @@ class Packaging(unittest.TestCase):
         (out / cl.INVENTORY_NAME).write_text(json.dumps(inv), encoding="utf-8")
         errs, _ = package.validate_package(out)
         self.assertTrue(any("load the plugin twice" in e for e in errs), errs)
+
+    @skip_without_symlinks
 
     def test_symlink_in_a_skill_is_refused(self):
         with tempfile.TemporaryDirectory() as t:
@@ -451,6 +455,8 @@ class Installer(unittest.TestCase):
         rc, _, err = self.inst("uninstall", "--apply")
         self.assertEqual(rc, 1)
         self.assertEqual(outside.read_text(), "do not delete")
+
+    @skip_without_symlinks
 
     def test_symlink_inside_destination_is_not_followed(self):
         self.dest.mkdir(parents=True)

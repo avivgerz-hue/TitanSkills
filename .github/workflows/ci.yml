@@ -1,8 +1,10 @@
 # Offline checks only: unit tests and validators on three Python versions.
 # No secrets, no model or API calls, no publishing, no deployment, no changes to user installations.
-# This file was added in Milestone 07 and has NOT been executed on GitHub as of that milestone: no remote run
-# has produced evidence. `python3 tools/clean_clone.py` reproduces these commands locally from a fresh clone
-# (a local reproduction, not a CI result). Actions are referenced by tag, not by commit digest (see docs/security-audit.md).
+# The workflow runs on Linux only. The suite also runs on Windows, but some tests assume Linux behaviour there
+# (see docs/release-readiness.md), so it is not part of the matrix until those are fixed.
+# Remote run evidence: see the Actions tab; do not claim a pass without a green run.
+# `python3 tools/clean_clone.py` reproduces these commands locally from a fresh clone
+# (a local reproduction, not a CI result). Actions are pinned to commit digests (looked up with git ls-remote on 2026-12-19; the tag is in the trailing comment).
 name: ci
 
 on:
@@ -21,8 +23,8 @@ jobs:
       matrix:
         python-version: ["3.11", "3.12", "3.13"]
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-python@v5
+      - uses: actions/checkout@34e114876b0b11c390a56381ad16ebd13914f8d5 # v4.3.1
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065 # v5.6.0
         with:
           python-version: ${{ matrix.python-version }}
       - name: Unit tests

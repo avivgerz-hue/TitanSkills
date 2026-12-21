@@ -16,6 +16,8 @@ import sys
 import tempfile
 import time
 import unittest
+import sys as _sys, pathlib as _pl; _sys.path.insert(0, str(_pl.Path(__file__).resolve().parent))  # noqa: E702
+from symlink_support import skip_without_symlinks  # noqa: E402
 from pathlib import Path
 from unittest import mock
 
@@ -57,6 +59,8 @@ class InstallerHardening(unittest.TestCase):
     def manifest(self) -> dict:
         return json.loads((self.dest / cl.MANIFEST_NAME).read_text(encoding="utf-8"))
 
+    @skip_without_symlinks
+
     def test_a_planted_temporary_link_is_not_followed(self):
         outside = self.base / "outside.txt"
         outside.write_text("ORIGINAL", encoding="utf-8")
@@ -75,6 +79,8 @@ class InstallerHardening(unittest.TestCase):
                     rc, _, err = cli(install.main, [cmd, "--dest", str(self.dest)])
                     self.assertEqual(rc, 1)
                     self.assertIn("wrong type", err)
+
+    @skip_without_symlinks
 
     def test_a_symlinked_journal_is_refused(self):
         real = self.base / "j.json"
@@ -132,6 +138,8 @@ class InstallerHardening(unittest.TestCase):
         rc, _, err = cli(install.main, ["uninstall", "--dest", str(self.dest), "--apply"])
         self.assertEqual(rc, 0, err)
         self.assertFalse((self.dest / cl.MANIFEST_NAME).exists())
+
+    @skip_without_symlinks
 
     def test_unrelated_files_and_links_survive_an_install_update_uninstall_cycle(self):
         keep = self.dest / "my-own-skill" / "SKILL.md"
@@ -255,6 +263,8 @@ class AcceptanceRunnerBoundary(unittest.TestCase):
         res = json.loads(out)
         self.assertEqual((res["mode"], res["isolation"]), ("candidate", "unverified"))
         self.assertIn(rc, (0, 1))
+
+    @skip_without_symlinks
 
     def test_a_symlink_makes_a_tree_unequal_to_the_fixture(self):
         wd = self.base / "cand"
@@ -402,6 +412,7 @@ class SecretScan(unittest.TestCase):
 
 
 class LockSymlinks(unittest.TestCase):
+    @skip_without_symlinks
     def test_adding_a_link_changes_the_tree_digest_and_fails_the_lock(self):
         with tempfile.TemporaryDirectory() as d:
             tasks = Path(d) / "tasks"

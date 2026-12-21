@@ -79,3 +79,7 @@ To run the checks on your own machine: `python3 -m unittest discover -s tests` a
 ## Remaining work before a stronger label
 
 Live Grok discovery evidence (IR-24 and the runtime plan); one real remote CI run (needs the account condition resolved by the repository owner); digest-pinned CI actions (digests could not be obtained from an authorised source, so tags remain); Windows and macOS runs; a signing and provenance decision ([provenance](provenance.md)); private vulnerability reporting enabled (a repository setting, not changed here).
+
+## Windows test status (checked 2026-12-19)
+
+The development environment for this milestone was Linux-style. On a Windows machine with default settings, `python -m unittest discover -s tests` still fails or errors in roughly two dozen tests after `.gitattributes` forced LF checkouts. The causes seen: tests that write fixture text with the platform line ending, tests that expect `python3` in printed commands, case-insensitive file system behaviour, optional Playwright not being installed, and a recorded fixture hash that does not match on Windows. Tests that need symbolic links now skip when the platform will not create them. These are test portability gaps, not known defects in the shipped skills. CI therefore runs Linux only until they are fixed. The skillcost tests (`tests/test_skillcost.py`) pass on Windows.

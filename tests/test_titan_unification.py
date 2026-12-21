@@ -11,6 +11,8 @@ import subprocess
 import sys
 import tempfile
 import unittest
+import sys as _sys, pathlib as _pl; _sys.path.insert(0, str(_pl.Path(__file__).resolve().parent))  # noqa: E702
+from symlink_support import skip_without_symlinks  # noqa: E402
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -153,6 +155,8 @@ class Freshness(unittest.TestCase):
     def test_unchanged_is_advice_not_proof(self):
         r = freshness.classify(self.doc(), self.root)[0]
         self.assertIn("confirm", " ".join(r["reasons"]))
+
+    @skip_without_symlinks
 
     def test_boundaries(self):
         with self.assertRaises(freshness.FreshnessError):

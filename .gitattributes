@@ -1,0 +1,10 @@
+# Text files are checked out with LF on every platform: tests, hashes and checksums in this repo depend on exact bytes.
+* text=auto eol=lf
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.gif binary
+*.ico binary
+*.woff binary
+*.woff2 binary
+*.zip binary

@@ -13,6 +13,8 @@ import subprocess
 import sys
 import tempfile
 import unittest
+import sys as _sys, pathlib as _pl; _sys.path.insert(0, str(_pl.Path(__file__).resolve().parent))  # noqa: E702
+from symlink_support import skip_without_symlinks  # noqa: E402
 from contextlib import redirect_stderr, redirect_stdout
 from pathlib import Path
 
@@ -345,6 +347,8 @@ class Import(unittest.TestCase):
             with self.subTest(name):
                 self.assertFalse(res["ok"])
                 self.assertTrue(has(res["errors"], frag), res["errors"])
+
+    @skip_without_symlinks
 
     def test_artifact_problems(self):
         d = self.make("traversal", r=live_result(artifacts=["../outside.txt"]))
