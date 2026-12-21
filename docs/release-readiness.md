@@ -1,6 +1,6 @@
 # Release readiness
 
-Version **0.12.0-preview.1**, a **technical preview**. This page says what is finished, what was only validated locally, what nobody has verified, and what blocks a stronger label. The version is set in one place, `distribution/connect.json`.
+Version **0.12.1-preview.1**, a **technical preview**. This page says what is finished, what was only validated locally, what nobody has verified, and what blocks a stronger label. The version is set in one place, `distribution/connect.json`.
 
 ## Status words (not interchangeable)
 

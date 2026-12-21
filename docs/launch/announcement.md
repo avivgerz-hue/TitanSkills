@@ -2,7 +2,7 @@
 
 > Draft. Replace `<website address>` only after a deployment exists; otherwise link the repository. Re-check every number on the day.
 
-## TitanSkills 0.12.0-preview.1: a technical preview of nine Agent Skills for Grok Build and Grok Bot
+## TitanSkills 0.12.1-preview.1: a technical preview of nine Agent Skills for Grok Build and Grok Bot
 
 TitanSkills is an independent, MIT-licensed set of nine Agent Skills: a Core router and eight specialists for design, engineering, verification, research, product, context, memory and workflow. It gives the agent you already use structured methods, deterministic local checks and an honest way to report what it verified. It does not change the model.
 

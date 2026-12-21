@@ -10,7 +10,7 @@ From `https://grok.com/builders`, without signing in: the programme is "for deve
 
 **Project:** TitanSkills, https://github.com/avivgerz-hue/TitanSkills (MIT).
 
-**What it is (short):** An independent set of nine Agent Skills for Grok Build and Grok Bot, plus local standard-library tools that route tasks, plan context, check contrast, validate artifacts and install or remove skills reversibly. Technical preview 0.12.0-preview.1.
+**What it is (short):** An independent set of nine Agent Skills for Grok Build and Grok Bot, plus local standard-library tools that route tasks, plan context, check contrast, validate artifacts and install or remove skills reversibly. Technical preview 0.12.1-preview.1.
 
 **What exists today:** nine skills in the documented SKILL.md format; a preview-first installer, read-only doctor and five reproducible, unsigned distributions; 23 benchmark definitions with frozen materials; a claims registry where every claim carries its evidence category and limits; a generated static website.
 

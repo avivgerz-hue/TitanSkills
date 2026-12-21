@@ -8,7 +8,7 @@
 
 TitanSkills is an independent, open-source skill pack for AI agents: **Grok Build**, **Grok Bot** and any other agent that reads [Agent Skills](https://agentskills.io/specification) (Claude Code, Cursor and more; see [use with any agent](docs/installation/other-agents.md)). It changes *how the agent works*, not the model: nine Agent Skills (Markdown plus small local Python tools) for design, engineering, verification, research, product thinking, context efficiency, project memory and workflows.
 
-> **Status: technical preview, version 0.12.0-preview.1 (unreleased, unsigned).**
+> **Status: technical preview, version 0.12.1-preview.1 (unsigned).**
 >
 > TitanSkills is a community project. It is not affiliated with, endorsed by or supported by xAI / SpaceXSI.
 
@@ -167,7 +167,7 @@ Python standard library only, with no third-party dependencies. The tests pass o
 ## Documentation
 
 - Start: [getting started](docs/getting-started.md) · [skillcost](docs/skillcost.md) · [configuration](docs/configuration.md) · [examples](docs/examples.md) · [FAQ](docs/faq.md) · [troubleshooting](docs/installation/troubleshooting.md)
-- Release: [release process](docs/release-process.md) · [provenance](docs/provenance.md) · [release notes (draft)](docs/release-notes-0.12.0-preview.1.md)
+- Release: [release process](docs/release-process.md) · [provenance](docs/provenance.md) · [release notes](docs/release-notes-0.12.1-preview.1.md)
 - Website (built locally, not deployed): [how it is built](docs/website.md) · [deployment](docs/website-deployment.md) · [brand](docs/brand-guidelines.md) · [website handoff](docs/website-handoff.md)
 - [Architecture](docs/architecture.md) · [Decisions](docs/architecture-decisions.md)
 - Titan Core: [overview](docs/titan-core.md) · [profiles](docs/execution-profiles.md) ·

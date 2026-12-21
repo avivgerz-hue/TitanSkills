@@ -125,7 +125,7 @@ Security and reliability audit with fixes (`docs/security-audit.md`): installer 
 
 ## M12: Titan Experience (done, local technical preview)
 
-One canonical version (`0.12.0-preview.1`), reproducible release zips with checksums and a manifest, `tools/release.py` gates, a start-here guide, configuration reference, FAQ, examples, provenance and release-process docs, clearer installer previews and doctor output, installer case-collision check, generated website data, issue and PR templates, changelog and draft release notes. **Nothing is published, tagged or signed.** Zero spend, zero live requests.
+One canonical version (`0.12.1-preview.1`), reproducible release zips with checksums and a manifest, `tools/release.py` gates, a start-here guide, configuration reference, FAQ, examples, provenance and release-process docs, clearer installer previews and doctor output, installer case-collision check, generated website data, issue and PR templates, changelog and draft release notes. **Nothing is published, tagged or signed.** Zero spend, zero live requests.
 
 Still open and not done in M12: digest-pinned actions (IR-28, IR-32), signing (IR-32), private vulnerability reporting (IR-34), a candidate-isolation recipe (IR-29).
 

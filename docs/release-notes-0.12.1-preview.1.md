@@ -1,6 +1,15 @@
-# TitanSkills 0.12.0-preview.1: release notes (DRAFT, unpublished)
+# TitanSkills 0.12.1-preview.1: release notes
 
-**Same model. Greater power.** An independent, community, open-source project for Grok Build and Grok Bot. Not affiliated with, endorsed by or supported by xAI or SpaceXSI. This is a **technical preview**. It has not been published, tagged or signed, and these notes are a local draft.
+**Same model. Greater power.** An independent, community, open-source skill pack for any AI agent that reads Agent Skills (Grok Build, Grok Bot, Claude Code, Cursor, OpenCode and more). Not affiliated with, endorsed by or supported by xAI or SpaceXSI. This is a **technical preview**. It has not been published, tagged or signed, and these notes are a local draft.
+
+## What is new since 0.12.0-preview.1
+
+- The project is now **TitanSkills**, with a new banner, and is positioned for any agent that reads Agent Skills.
+- The core skill is renamed to `titan-core` (slash command `/titan-core`).
+- New install scopes `claude-project` and `claude-user`, `--dest` for any other folder, and a guide: `docs/installation/other-agents.md`.
+- Windows PowerShell and macOS/Linux quick starts; the installer prints the right commands for your platform.
+- `tools/skillcost.py`: a standalone audit of any folder of Agent Skills.
+- A project website on GitHub Pages: https://avivgerz-hue.github.io/TitanSkills/
 
 ## What it is
 

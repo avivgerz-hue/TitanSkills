@@ -141,8 +141,8 @@ class Packaging(unittest.TestCase):
     def test_marketplace_package_lists_the_native_plugin(self):
         out = build_to(self.base / "mkt", "marketplace")
         doc = json.loads((out / ".cursor-plugin" / "marketplace.json").read_text())
-        self.assertEqual([p["name"] for p in doc["plugins"]], ["titan-core"])
-        self.assertTrue((out / "titan-core" / ".cursor-plugin" / "plugin.json").is_file())
+        self.assertEqual([p["name"] for p in doc["plugins"]], ["titanskills"])
+        self.assertTrue((out / "titanskills" / ".cursor-plugin" / "plugin.json").is_file())
         errs = cl.validate_marketplace_manifest(doc, lambda s: False)
         self.assertTrue(errs, "a source with no plugin manifest must be rejected")
 

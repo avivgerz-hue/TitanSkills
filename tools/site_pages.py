@@ -48,7 +48,7 @@ DOC_GROUPS = [
                   ("provenance", "docs/provenance.md")]),
     ("Contributing", [("contributing", "CONTRIBUTING.md"), ("skill-authoring", "docs/skill-authoring.md"),
                       ("architecture-decisions", "docs/architecture-decisions.md")]),
-    ("Releases", [("changelog", "CHANGELOG.md"), ("release-notes", "docs/release-notes-0.12.0-preview.1.md"),
+    ("Releases", [("changelog", "CHANGELOG.md"), ("release-notes", "docs/release-notes-0.12.1-preview.1.md"),
                   ("release-process", "docs/release-process.md"), ("roadmap", "ROADMAP.md")]),
     ("Website", [("brand-guidelines", "docs/brand-guidelines.md")]),
 ]

@@ -35,5 +35,5 @@ Last reviewed: 2026-12-17. Full research: [docs/research/compatibility-matrix.md
 | Operating systems | Python 3.11, 3.12, 3.13. Path rules (no drive letters, backslashes, `..`; case-collision checks in packages) are written for Linux, macOS and Windows. Process-group cleanup of timed-out runs is POSIX only |
 | Interaction and layout probes (`interaction_probe.mjs`, `layout_probe.mjs`) | Optional; need Node and Playwright with Chromium, which TitanSkills never installs. Without them the checks report "unavailable" and nothing is claimed |
 | Website (`tools/titan_site.py`) | Implemented (M13); builds and checks locally. Published on GitHub Pages |
-| Release tooling (`tools/release.py`, version `0.12.0-preview.1`) | Implemented (M12). Builds reproducible zips, checksums and a manifest; artifacts are **unsigned**; nothing is published. |
+| Release tooling (`tools/release.py`, version `0.12.1-preview.1`) | Implemented (M12). Builds reproducible zips, checksums and a manifest; artifacts are **unsigned**; nothing is published. |
 | Windows and macOS names | Static checks only: names Windows cannot create and names differing only by case are rejected in packages and treated as installer conflicts |

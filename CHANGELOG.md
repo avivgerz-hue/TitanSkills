@@ -2,12 +2,21 @@
 
 Format: grouped by Added, Changed, Fixed, Security, Compatibility and Known limitations. Dates are given only where a git commit date exists. **No version has been published, tagged or released yet**; the sections below the first describe internal development milestones, which are not versioned releases.
 
-## [0.12.0-preview.1] - unreleased (local technical preview)
+## [0.12.1-preview.1] - 2026-12-21
 
 ### Added
 - The core skill is renamed from `groktitan` to `titan-core` (folder, `name`, slash command `/titan-core`) so no skill carries a single host's name. Manifest and schema identifiers (`.groktitan-manifest.json`, `groktitan-install/1`) are unchanged. Historical benchmark baselines keep the old name.
 - Renamed the project to TitanSkills and repositioned it for any AI agent that reads Agent Skills. New install scopes `claude-project` and `claude-user`, `--dest` for any other folder, and `docs/installation/other-agents.md`. Internal identifiers (`titan-core` core skill, manifest schemas) are unchanged.
 - `tools/skillcost.py`: standalone, standard-library audit of any folder of Agent Skills. Estimated context cost per skill (characters / 4, labelled an estimate), `SKILL.md` word count against a budget, broken relative references, frontmatter problems, a ranked table, and `--json` / `--markdown` output. Local only; documented in `docs/skillcost.md` with tests in `tests/test_skillcost.py`.
+- Windows PowerShell and macOS/Linux quick starts on the website and in the README; the installer prints platform-correct commands.
+
+### Changed
+- New banner and social preview; README, site and docs describe a skill pack for any AI agent.
+- Context estimates fell by about 2 tokens per route (shorter compatibility text); stored context records and locks were regenerated.
+
+## [0.12.0-preview.1] - 2026-12-19 (technical preview)
+
+### Added
 - `tools/release.py`: `plan`, `check`, `build`, `verify`, `rehearse`. Deterministic zips for all five distributions, `SHA256SUMS` and `release-manifest.json` (source revision, sizes, checksums, "unsigned", platform and validation status).
 - Start-here guide, configuration reference, FAQ, usage examples, release process, release readiness, provenance and skill-authoring docs; rewritten quickstarts for each Grok surface.
 - `distribution/guide.json` (one source for distribution choice and profile text) and `tools/website_data.py`, which generates `docs/website-data.json` for the website.

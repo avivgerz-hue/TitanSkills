@@ -57,7 +57,7 @@ def version() -> str:
 
 
 def artifact_name(ver: str, dist: str) -> str:
-    return f"groktitan-{ver}-{dist}.zip"
+    return f"titanskills-{ver}-{dist}.zip"
 
 
 # ------------------------------------------------------------------ source

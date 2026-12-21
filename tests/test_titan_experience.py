@@ -292,7 +292,7 @@ class DocumentationAccuracy(unittest.TestCase):
 
     def test_public_text_makes_no_unsupported_release_claims(self):
         files = [ROOT / "README.md", ROOT / "docs" / "getting-started.md", ROOT / "docs" / "faq.md",
-                 ROOT / "docs" / "release-notes-0.12.0-preview.1.md", ROOT / "docs" / "examples.md"]
+                 ROOT / "docs" / "release-notes-0.12.1-preview.1.md", ROOT / "docs" / "examples.md"]
         for f in files:
             text = f.read_text(encoding="utf-8").lower()
             for phrase in ("production-ready", "production ready", "officially supported by", "guaranteed", "fully sandboxed",
