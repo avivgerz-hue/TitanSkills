@@ -50,7 +50,7 @@
   scripts/                 optional deterministic helpers</code></pre></div>
 <ul><li><strong>Frontmatter</strong> is spec-only: <code>name</code> (at most 64 characters), <code>description</code> (at most 1024), optional <code>license</code>, <code>compatibility</code> (at most 500) and <code>metadata</code>. No invented keys.</li><li><strong>Body</strong> at most 2,000 words and 500 lines. The description is the trigger: say what the skill does <strong>and</strong> when to use it and when to skip it.</li><li><strong>SKILL.md</strong> is the root instruction: purpose, activation and non-activation, the workflow, how to degrade without tools, and which reference to read for which decision. It is not an encyclopaedia.</li></ul>
 <h2 id="progressive-disclosure"><a class="anchor" href="#progressive-disclosure" aria-hidden="true" tabindex="-1">§</a>Progressive disclosure</h2>
-<p>Put detail in <code>references/</code> and tell the agent exactly <strong>when</strong> to read each file ("read <code>references/accessibility.md</code> when contrast or focus is in question"). A specialist's mode table in <code>SKILL.md</code> must match its <code>data/reference-index.json</code> (a test checks it), and the routing tables in Core's <code>SKILL.md</code> and <code>references/routing.md</code> must match <code>skills/groktitan/registry.json</code>, which is the source of truth for capability status (ADR-011). ECO loads almost nothing beyond <code>SKILL.md</code>; heavier profiles add files, never the reverse.</p>
+<p>Put detail in <code>references/</code> and tell the agent exactly <strong>when</strong> to read each file ("read <code>references/accessibility.md</code> when contrast or focus is in question"). A specialist's mode table in <code>SKILL.md</code> must match its <code>data/reference-index.json</code> (a test checks it), and the routing tables in Core's <code>SKILL.md</code> and <code>references/routing.md</code> must match <code>skills/titan-core/registry.json</code>, which is the source of truth for capability status (ADR-011). ECO loads almost nothing beyond <code>SKILL.md</code>; heavier profiles add files, never the reverse.</p>
 <h2 id="one-owner-per-policy"><a class="anchor" href="#one-owner-per-policy" aria-hidden="true" tabindex="-1">§</a>One owner per policy</h2>
 <p>Global policies live in one place: Core owns routing, profiles, stop rules and the quality governor; Verify owns acceptance and evidence; artifact formats are documented once (ADR-018). Link to the owner instead of restating. A repeated policy drifts and can conflict (two different verification demands is a defect).</p>
 <h2 id="standalone-behaviour"><a class="anchor" href="#standalone-behaviour" aria-hidden="true" tabindex="-1">§</a>Standalone behaviour</h2>
@@ -90,7 +90,7 @@
       <li><a href="../docs/changelog.html">Changelog</a></li></ul></nav>
   </div>
   <div class="wrap colophon-meta">
-    <p>MIT licence. Built by <code>tools/titan_site.py</code> from <code>d844527a0cf4</code> (clean source). No analytics, cookies or third-party requests.</p>
+    <p>MIT licence. Built by <code>tools/titan_site.py</code> from <code>89660207426f</code> (clean source). No analytics, cookies or third-party requests.</p>
   </div>
 </footer>
 

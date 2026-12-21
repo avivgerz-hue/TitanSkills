@@ -6,12 +6,12 @@
 <meta http-equiv="Content-Security-Policy" content="default-src &#x27;self&#x27;; script-src &#x27;self&#x27;; style-src &#x27;self&#x27;; img-src &#x27;self&#x27; data:; font-src &#x27;self&#x27;; connect-src &#x27;none&#x27;; object-src &#x27;none&#x27;; base-uri &#x27;none&#x27;; form-action &#x27;none&#x27;">
 <meta name="referrer" content="no-referrer">
 <title>Quality governor · TitanSkills</title>
-<meta name="description" content="The agent-facing rules are in skills/groktitan/references/quality-governor.md. This page records the design and its…">
+<meta name="description" content="The agent-facing rules are in skills/titan-core/references/quality-governor.md. This page records the design and its…">
 <meta name="color-scheme" content="dark">
 <meta name="theme-color" content="#0E0F0C">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Quality governor · TitanSkills">
-<meta property="og:description" content="The agent-facing rules are in skills/groktitan/references/quality-governor.md. This page records the design and its…">
+<meta property="og:description" content="The agent-facing rules are in skills/titan-core/references/quality-governor.md. This page records the design and its…">
 <meta property="og:image" content="../assets/brand/social-preview.png">
 <meta property="og:image:alt" content="TitanSkills: Same model. Greater power. An independent open-source skill framework, technical preview.">
 <meta name="twitter:card" content="summary_large_image">
@@ -39,7 +39,7 @@
     <h1>Quality governor</h1>
     <p class="doc-source">Source: <a href="https://github.com/avivgerz-hue/TitanSkills/blob/main/docs/quality-governor.md" rel="noopener">docs/quality-governor.md</a></p>
     <details class="doc-toc" open><summary>On this page</summary><ol><li class="toc-h2"><a href="#principles">Principles</a></li><li class="toc-h2"><a href="#blocking-versus-non-blocking">Blocking versus non-blocking</a></li><li class="toc-h2"><a href="#completion-statuses">Completion statuses</a></li><li class="toc-h2"><a href="#execution-records">Execution records</a></li><li class="toc-h2"><a href="#refinement-engine">Refinement engine</a></li></ol></details>
-    <div class="prose"><p>The agent-facing rules are in <code>skills/groktitan/references/quality-governor.md</code>. This page records the design and its enforcement.</p>
+    <div class="prose"><p>The agent-facing rules are in <code>skills/titan-core/references/quality-governor.md</code>. This page records the design and its enforcement.</p>
 <h2 id="principles"><a class="anchor" href="#principles" aria-hidden="true" tabindex="-1">§</a>Principles</h2>
 <ol><li><strong>Evidence over impression.</strong> A check is something that can fail: a test, a build, a render, a computed contrast ratio, a reconciliation. Rereading your own output is not a check.</li><li><strong>Required checks follow the task.</strong> Category and conditions define them (<code>registry.json</code>), and profile overrides never remove them.</li><li><strong>Unsupported is not passed.</strong> A missing tool produces <code>unsupported</code>, with a fallback, and caps the status at <code>completed_limited_verification</code>.</li><li><strong>No fake numbers.</strong> Scores, percentages and measurements appear only if a tool produced them, together with their source.</li></ol>
 <h2 id="blocking-versus-non-blocking"><a class="anchor" href="#blocking-versus-non-blocking" aria-hidden="true" tabindex="-1">§</a>Blocking versus non-blocking</h2>
@@ -75,7 +75,7 @@
       <li><a href="../docs/changelog.html">Changelog</a></li></ul></nav>
   </div>
   <div class="wrap colophon-meta">
-    <p>MIT licence. Built by <code>tools/titan_site.py</code> from <code>d844527a0cf4</code> (clean source). No analytics, cookies or third-party requests.</p>
+    <p>MIT licence. Built by <code>tools/titan_site.py</code> from <code>89660207426f</code> (clean source). No analytics, cookies or third-party requests.</p>
   </div>
 </footer>
 

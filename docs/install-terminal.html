@@ -45,10 +45,10 @@
 <div class="code" data-lang="bash"><pre tabindex="0"><code>python3 tools/install.py plan --scope terminal-project --project ~/my-project
 python3 tools/install.py install --scope terminal-project --project ~/my-project --apply</code></pre></div>
 <p>User-wide: <code>--scope terminal-user</code> (uses <code>$GROK_HOME</code> if set, else <code>~/.grok</code>; override with <code>--grok-home</code>). Both local Build surfaces: <code>--scope agents-user</code>. Install into <strong>one</strong> place only, or the host may list skills twice.</p>
-<p>Fewer skills: add <code>--skills groktitan,titan-design --with-uses</code>, or disable some with the host's documented <code>[skills] disabled</code> setting. TitanSkills does not edit <code>config.toml</code>.</p>
+<p>Fewer skills: add <code>--skills titan-core,titan-design --with-uses</code>, or disable some with the host's documented <code>[skills] disabled</code> setting. TitanSkills does not edit <code>config.toml</code>.</p>
 <h2 id="activate-and-verify"><a class="anchor" href="#activate-and-verify" aria-hidden="true" tabindex="-1">§</a>Activate and verify</h2>
 <div class="code" data-lang="bash"><pre tabindex="0"><code>python3 tools/doctor.py check --scope terminal-project --project ~/my-project</code></pre></div>
-<p>That checks files only. To see whether the host discovered the skills, ask it to list them (the docs mention <code>grok inspect</code> for config sources) and invoke <code>/groktitan</code>. If you record what you saw, save an evidence file (<a href="https://github.com/avivgerz-hue/TitanSkills/blob/main/docs/runtime-validation.md" rel="noopener">runtime validation</a>); doctor reports it as <strong>claimed</strong>, never as verified.</p>
+<p>That checks files only. To see whether the host discovered the skills, ask it to list them (the docs mention <code>grok inspect</code> for config sources) and invoke <code>/titan-core</code>. If you record what you saw, save an evidence file (<a href="https://github.com/avivgerz-hue/TitanSkills/blob/main/docs/runtime-validation.md" rel="noopener">runtime validation</a>); doctor reports it as <strong>claimed</strong>, never as verified.</p>
 <h2 id="limits"><a class="anchor" href="#limits" aria-hidden="true" tabindex="-1">§</a>Limits</h2>
 <p>Project hooks need <code>/hooks-trust</code> per the docs; TitanSkills ships no hooks.</p>
 <h2 id="remove"><a class="anchor" href="#remove" aria-hidden="true" tabindex="-1">§</a>Remove</h2>
@@ -78,7 +78,7 @@ python3 tools/install.py uninstall --scope terminal-project --project ~/my-proje
       <li><a href="../docs/changelog.html">Changelog</a></li></ul></nav>
   </div>
   <div class="wrap colophon-meta">
-    <p>MIT licence. Built by <code>tools/titan_site.py</code> from <code>d844527a0cf4</code> (clean source). No analytics, cookies or third-party requests.</p>
+    <p>MIT licence. Built by <code>tools/titan_site.py</code> from <code>89660207426f</code> (clean source). No analytics, cookies or third-party requests.</p>
   </div>
 </footer>
 

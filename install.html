@@ -51,7 +51,7 @@
     <dt>Distribution</dt><dd>Plain skills: You use Grok Build and want the skill folders in a skills directory. This is the default choice.</dd>
     <dt>Environment</dt><dd>Grok Build Terminal UI, Agents Window and Cloud Agents (project skills only for Cloud Agents).</dd>
     <dt>Prerequisites</dt><dd>None to load the skills. Python 3.11+ only for the optional helper scripts; Node and Playwright only for the optional layout and interaction probes.</dd>
-    <dt>Activation</dt><dd>The host discovers skills in its skills folders; invoke by name (for example /groktitan) or let the host select.</dd>
+    <dt>Activation</dt><dd>The host discovers skills in its skills folders; invoke by name (for example /titan-core) or let the host select.</dd>
     <dt>Validated</dt><dd>Statically validated and tested on synthetic folders.</dd>
     <dt>Limits</dt><dd>Install into one location only; a second copy can make a host list each skill twice.</dd>
   </dl>
@@ -67,7 +67,7 @@ python3 tools/install.py uninstall --scope terminal-project --project ~/my-proje
     <dt>Distribution</dt><dd>Plain skills: You use Grok Build and want the skill folders in a skills directory. This is the default choice.</dd>
     <dt>Environment</dt><dd>Grok Build Terminal UI, Agents Window and Cloud Agents (project skills only for Cloud Agents).</dd>
     <dt>Prerequisites</dt><dd>None to load the skills. Python 3.11+ only for the optional helper scripts; Node and Playwright only for the optional layout and interaction probes.</dd>
-    <dt>Activation</dt><dd>The host discovers skills in its skills folders; invoke by name (for example /groktitan) or let the host select.</dd>
+    <dt>Activation</dt><dd>The host discovers skills in its skills folders; invoke by name (for example /titan-core) or let the host select.</dd>
     <dt>Validated</dt><dd>Statically validated and tested on synthetic folders.</dd>
     <dt>Limits</dt><dd>Install into one location only; a second copy can make a host list each skill twice.</dd>
   </dl>
@@ -83,7 +83,7 @@ python3 tools/package.py validate ./groktitan-plugin</code></pre></div><div clas
     <dt>Distribution</dt><dd>Plain skills: You use Grok Build and want the skill folders in a skills directory. This is the default choice.</dd>
     <dt>Environment</dt><dd>Grok Build Terminal UI, Agents Window and Cloud Agents (project skills only for Cloud Agents).</dd>
     <dt>Prerequisites</dt><dd>None to load the skills. Python 3.11+ only for the optional helper scripts; Node and Playwright only for the optional layout and interaction probes.</dd>
-    <dt>Activation</dt><dd>The host discovers skills in its skills folders; invoke by name (for example /groktitan) or let the host select.</dd>
+    <dt>Activation</dt><dd>The host discovers skills in its skills folders; invoke by name (for example /titan-core) or let the host select.</dd>
     <dt>Validated</dt><dd>Statically validated and tested on synthetic folders.</dd>
     <dt>Limits</dt><dd>Install into one location only; a second copy can make a host list each skill twice.</dd>
   </dl>
@@ -112,7 +112,7 @@ python3 tools/install.py install --scope cursor-project --project ~/my-project -
     <dt>Distribution</dt><dd>Plain skills: You use Grok Build and want the skill folders in a skills directory. This is the default choice.</dd>
     <dt>Environment</dt><dd>Grok Build Terminal UI, Agents Window and Cloud Agents (project skills only for Cloud Agents).</dd>
     <dt>Prerequisites</dt><dd>None to load the skills. Python 3.11+ only for the optional helper scripts; Node and Playwright only for the optional layout and interaction probes.</dd>
-    <dt>Activation</dt><dd>The host discovers skills in its skills folders; invoke by name (for example /groktitan) or let the host select.</dd>
+    <dt>Activation</dt><dd>The host discovers skills in its skills folders; invoke by name (for example /titan-core) or let the host select.</dd>
     <dt>Validated</dt><dd>Statically validated and tested on synthetic folders.</dd>
     <dt>Limits</dt><dd>Install into one location only; a second copy can make a host list each skill twice.</dd>
   </dl>
@@ -131,7 +131,7 @@ python3 tools/install.py install --scope cursor-project --project ~/my-project -
       <label for="b-scope">Scope</label><select id="b-scope"><option value="terminal-project" selected>terminal-project</option><option value="terminal-user">terminal-user</option><option value="agents-project">agents-project</option><option value="agents-user">agents-user</option><option value="cursor-project">cursor-project</option><option value="cursor-user">cursor-user</option><option value="claude-project">claude-project</option><option value="claude-user">claude-user</option></select>
       <label for="b-project">Project folder</label><input id="b-project" type="text" value="~/my-project" spellcheck="false" autocomplete="off" aria-describedby="b-project-hint">
       <p id="b-project-hint" class="hint">The folder of <em>your</em> project (replace the example). Used by <code>*-project</code> scopes; user scopes install under your home folder instead. Run the commands from the <code>TitanSkills</code> folder.</p>
-      <label for="b-set">Skills</label><select id="b-set"><option value="">Complete framework (all nine skills)</option><option value="--skills titan-design">Design only</option><option value="--skills groktitan,titan-engineering,titan-verify --with-uses">Engineering set</option><option value="--skills titan-workflow,titan-research,titan-memory --with-uses">Workflow set</option></select>
+      <label for="b-set">Skills</label><select id="b-set"><option value="">Complete framework (all nine skills)</option><option value="--skills titan-design">Design only</option><option value="--skills titan-core,titan-engineering,titan-verify --with-uses">Engineering set</option><option value="--skills titan-workflow,titan-research,titan-memory --with-uses">Workflow set</option></select>
     </form>
     <div class="lab-output" data-builder-out>
       <h3 class="step-h">Preview (writes nothing)</h3><div data-b="plan"><div class="cmd"><div class="cmd-bar"><span class="cmd-lang">bash</span><button type="button" class="copy" data-copy>Copy</button></div><pre tabindex="0"><code>python3 tools/install.py plan --scope terminal-project --project ~/my-project</code></pre></div></div>
@@ -140,7 +140,7 @@ python3 tools/install.py install --scope cursor-project --project ~/my-project -
       <h3 class="step-h">Remove (preview, then add --apply)</h3><div data-b="uninstall"><div class="cmd"><div class="cmd-bar"><span class="cmd-lang">bash</span><button type="button" class="copy" data-copy>Copy</button></div><pre tabindex="0"><code>python3 tools/install.py uninstall --scope terminal-project --project ~/my-project</code></pre></div></div>
     </div>
   </div>
-  <ul class="notes"><li><strong>Complete framework (all nine skills)</strong>: (no --skills option)</li><li><strong>Design only</strong>: --skills titan-design (standalone; Core routing is optional)</li><li><strong>Engineering set</strong>: --skills groktitan,titan-engineering,titan-verify --with-uses</li><li><strong>Workflow set</strong>: --skills titan-workflow,titan-research,titan-memory --with-uses (also pulls in titan-verify, which those skills mention)</li></ul>
+  <ul class="notes"><li><strong>Complete framework (all nine skills)</strong>: (no --skills option)</li><li><strong>Design only</strong>: --skills titan-design (standalone; Core routing is optional)</li><li><strong>Engineering set</strong>: --skills titan-core,titan-engineering,titan-verify --with-uses</li><li><strong>Workflow set</strong>: --skills titan-workflow,titan-research,titan-memory --with-uses (also pulls in titan-verify, which those skills mention)</li></ul>
   <p class="fineprint">Install into one location only: a second copy can make a host list each skill twice. Updates never overwrite a file you edited unless you choose <code>--on-conflict overwrite</code>, which keeps a backup.</p>
 </div></section>
 
@@ -190,7 +190,7 @@ as written. Do not add tools or data sources I have not connected.
 
 **What requires my approval:**
 - Ask my approval before delegating the build, before publishing anything the build produces, and before connecting any account.
-</code></pre></div></details><details class="brief"><summary><span class="brief-title">GrokTitan: proportionate work</span><span class="brief-meta">358 words · from groktitan</span></summary><p class="limit"><span>Limit</span> This is a working policy for the Bot. It does not change the model or its reasoning settings.</p><div class="cmd"><div class="cmd-bar"><span class="cmd-lang">brief</span><button type="button" class="copy" data-copy>Copy</button></div><pre tabindex="0"><code># GrokTitan: proportionate work
+</code></pre></div></details><details class="brief"><summary><span class="brief-title">GrokTitan: proportionate work</span><span class="brief-meta">358 words · from titan-core</span></summary><p class="limit"><span>Limit</span> This is a working policy for the Bot. It does not change the model or its reasoning settings.</p><div class="cmd"><div class="cmd-bar"><span class="cmd-lang">brief</span><button type="button" class="copy" data-copy>Copy</button></div><pre tabindex="0"><code># GrokTitan: proportionate work
 
 Paste the request below into a chat with your Bot. Review the skill it saves
 before relying on it.
@@ -456,7 +456,7 @@ document instead of copying it.
       <li><a href="docs/changelog.html">Changelog</a></li></ul></nav>
   </div>
   <div class="wrap colophon-meta">
-    <p>MIT licence. Built by <code>tools/titan_site.py</code> from <code>d844527a0cf4</code> (clean source). No analytics, cookies or third-party requests.</p>
+    <p>MIT licence. Built by <code>tools/titan_site.py</code> from <code>89660207426f</code> (clean source). No analytics, cookies or third-party requests.</p>
   </div>
 </footer>
 

@@ -50,7 +50,7 @@ python3 tools/package.py validate ./groktitan-plugin</code></pre></div>
 <p>Then add the folder through the host's documented plugin flow (a local folder or a marketplace you control). It contains <code>.cursor-plugin/plugin.json</code>, <code>skills/</code> and four commands: <code>titan-eco</code>, <code>titan-balanced</code>, <code>titan-apex</code>, <code>titan-handoff</code>. The installer does not install plugins or touch plugin settings. A marketplace layout (<code>package.py build marketplace</code>) is a layout, not a listing; TitanSkills submits nothing.</p>
 <h2 id="verify-and-activate"><a class="anchor" href="#verify-and-activate" aria-hidden="true" tabindex="-1">§</a>Verify and activate</h2>
 <div class="code" data-lang="bash"><pre tabindex="0"><code>python3 tools/doctor.py check --scope agents-project --project ~/my-project</code></pre></div>
-<p>Checks files only. Then ask the host to list skills or type <code>/groktitan</code>.</p>
+<p>Checks files only. Then ask the host to list skills or type <code>/titan-core</code>.</p>
 <h2 id="remove"><a class="anchor" href="#remove" aria-hidden="true" tabindex="-1">§</a>Remove</h2>
 <p>Skills: <code>python3 tools/install.py uninstall --scope agents-project --project ~/my-project --apply</code> (preview first by leaving off <code>--apply</code>). Plugin: remove it through the host's plugin settings.</p></div>
     <nav class="prevnext" aria-label="Previous and next"><a class="pn prev" href="install-terminal.html"><span>Previous</span>Grok Build Terminal UI</a><a class="pn next" href="install-cloud.html"><span>Next</span>Grok Build Cloud Agents</a></nav>
@@ -76,7 +76,7 @@ python3 tools/package.py validate ./groktitan-plugin</code></pre></div>
       <li><a href="../docs/changelog.html">Changelog</a></li></ul></nav>
   </div>
   <div class="wrap colophon-meta">
-    <p>MIT licence. Built by <code>tools/titan_site.py</code> from <code>d844527a0cf4</code> (clean source). No analytics, cookies or third-party requests.</p>
+    <p>MIT licence. Built by <code>tools/titan_site.py</code> from <code>89660207426f</code> (clean source). No analytics, cookies or third-party requests.</p>
   </div>
 </footer>
 
