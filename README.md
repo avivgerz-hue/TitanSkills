@@ -8,7 +8,7 @@
 
 TitanSkills is an independent, open-source skill pack for AI agents: **Grok Build**, **Grok Bot** and any other agent that reads [Agent Skills](https://agentskills.io/specification) (Claude Code, Cursor and more; see [use with any agent](docs/installation/other-agents.md)). It changes *how the agent works*, not the model: nine Agent Skills (Markdown plus small local Python tools) for design, engineering, verification, research, product thinking, context efficiency, project memory and workflows.
 
-> **Status: technical preview, version 0.12.1-preview.1 (unsigned).**
+> **Status: technical preview, version 0.12.1-preview.1 (unsigned).** See the [releases](https://github.com/avivgerz-hue/TitanSkills/releases) and the [website](https://avivgerz-hue.github.io/TitanSkills/).
 >
 > TitanSkills is a community project. It is not affiliated with, endorsed by or supported by xAI / SpaceXSI.
 
@@ -45,6 +45,8 @@ python tools/install.py install --scope agents-project --project "$HOME\my-proje
 ```
 
 Use `--scope claude-project`, `cursor-project` or `terminal-project` instead of `agents-project` if your agent reads that folder, or `--dest "<folder>"` for any other.
+
+<p align="center"><img src="website/src/brand/install-demo.gif" alt="Terminal recording: preview the install, apply it, then run the doctor. Lines are an excerpt of the real installer output." width="100%"></p>
 
 Nothing is written without `--apply`; your own files are never overwritten silently; `uninstall` removes only what the installer put there and you did not edit.
 
