@@ -2,9 +2,9 @@
 name: titan-engineering
 description: Software engineering method for building, changing and fixing code. Use it whenever you implement a feature, fix a bug, refactor, build an app end to end, integrate an API or database, improve performance or make an architecture decision, in any language, even if the user just says "add X" or "it's broken". It reads search-first, sizes the workflow, keeps architecture simple, builds working slices and debugs from evidence. Skip it when no code is involved.
 license: MIT
-compatibility: Companion to the groktitan skill (Titan Core); works alone. Optional inventory script needs Python 3 (standard library). Needs file access; running tests needs a shell.
+compatibility: Companion to titan-core; works alone. Optional inventory script needs Python 3 (standard library). Needs file access; running tests needs a shell.
 metadata:
-  project: groktitan
+  project: titanskills
   version: "0.4.0-draft"
   status: experimental
 ---
@@ -15,7 +15,7 @@ The goal is the right change, in the right place, working, with evidence. More
 code is not the goal. This skill keeps you out of the usual traps: guessing at
 bugs, inventing APIs, building facades and adding architecture nobody needs.
 
-Titan Core (`groktitan`) owns profiles, required checks, recovery limits and
+Titan Core (`titan-core`) owns profiles, required checks, recovery limits and
 statuses; Titan Verify owns acceptance and evidence; Design the visual layer;
 Product scope and journeys; Research unfamiliar APIs and dependencies. Take
 their artifacts (brief, acceptance contract) as given; do not restate them.

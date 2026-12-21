@@ -2,9 +2,9 @@
 
 `skills/titan-verify/` supplies verification *methods*. Titan Core keeps the quality
 governor (required checks per category, completion statuses, stopping rules) in
-`skills/groktitan/references/quality-governor.md`. The registry's `verify`
+`skills/titan-core/references/quality-governor.md`. The registry's `verify`
 capability loads both: Core's governor through qualified references
-(`groktitan:references/...`, ADR-017) and the Verify skill's entry point. There
+(`titan-core:references/...`, ADR-017) and the Verify skill's entry point. There
 is one governor, not two.
 
 The router puts the Verify entry point in `load` only at APEX

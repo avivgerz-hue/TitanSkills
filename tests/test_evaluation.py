@@ -494,7 +494,7 @@ class Integrity(unittest.TestCase):
     def test_prompts_are_neutral(self):
         for b in self.catalog["benchmarks"]:
             text = (BENCH / "tasks" / b["id"] / "task.md").read_text(encoding="utf-8").lower()
-            for hint in ("groktitan", "titan", "skill", "acceptance", "reference solution", "rubric", "eco ", "apex"):
+            for hint in ("titan-core", "titan", "skill", "acceptance", "reference solution", "rubric", "eco ", "apex"):
                 with self.subTest(task=b["id"], hint=hint):
                     self.assertNotIn(hint, text)
 
@@ -608,23 +608,23 @@ class ContextEvaluation(unittest.TestCase):
 
     def test_file_sizes_are_real(self):
         rows = {r["route"]: r for r in local_eval.context_routes()}
-        core = (ROOT / "skills" / "groktitan" / "SKILL.md").read_text(encoding="utf-8")
+        core = (ROOT / "skills" / "titan-core" / "SKILL.md").read_text(encoding="utf-8")
         r = rows["eco-small-correction"]
         self.assertGreater(len(core), 4000)
         import context_plan as cp
-        expected = cp.measure(cp.skill_text(ROOT / "skills" / "groktitan" / "SKILL.md"))["est_tokens"]
-        self.assertEqual(r["file_est_tokens"]["groktitan/SKILL.md"], expected)
-        self.assertLess(r["file_est_tokens"]["groktitan/SKILL.md"], r["initial_est_tokens"])
+        expected = cp.measure(cp.skill_text(ROOT / "skills" / "titan-core" / "SKILL.md"))["est_tokens"]
+        self.assertEqual(r["file_est_tokens"]["titan-core/SKILL.md"], expected)
+        self.assertLess(r["file_est_tokens"]["titan-core/SKILL.md"], r["initial_est_tokens"])
 
     def test_regression_detection_attributes_growth_to_files(self):
         rows = local_eval.context_routes()
         self.assertEqual(local_eval.context_regressions(rows), [])
         grown = copy.deepcopy(rows)
         grown[0]["initial_est_tokens"] = int(grown[0]["recorded_m05_initial_est_tokens"] * 1.5)
-        grown[0]["file_est_tokens"]["groktitan/SKILL.md"] += 1500
+        grown[0]["file_est_tokens"]["titan-core/SKILL.md"] += 1500
         out = local_eval.context_regressions(grown)
         self.assertEqual([g["route"] for g in out], [grown[0]["route"]])
-        self.assertIn("groktitan/SKILL.md", out[0]["files_changed_old_new"])
+        self.assertIn("titan-core/SKILL.md", out[0]["files_changed_old_new"])
         within = copy.deepcopy(rows)
         within[1]["initial_est_tokens"] = int(within[1]["recorded_m05_initial_est_tokens"] * 1.04)
         self.assertEqual(local_eval.context_regressions(within), [])  # inside the 5% tolerance
@@ -742,8 +742,8 @@ class HumanReviewAndAblation(unittest.TestCase):
             cfgs = {c["arm"]: c for c in ablation.configurations(spec)}
             with self.subTest(spec):
                 self.assertEqual(cfgs["stock"]["skills"], [])
-                self.assertEqual(cfgs["titan-core-only"]["skills"], ["groktitan"])
-                self.assertEqual(cfgs["titan-core-specialist"]["skills"], sorted(["groktitan", ablation.SPECIALIST_FOR[spec]]))
+                self.assertEqual(cfgs["titan-core-only"]["skills"], ["titan-core"])
+                self.assertEqual(cfgs["titan-core-specialist"]["skills"], sorted(["titan-core", ablation.SPECIALIST_FOR[spec]]))
                 self.assertEqual(len(cfgs["titan"]["skills"]), 9)
                 for c in cfgs.values():
                     self.assertEqual(c["missing"], [])
@@ -851,9 +851,9 @@ class RoutingProperties(unittest.TestCase):
                     self.assertTrue(set(r["capabilities"]["excluded"]).isdisjoint(primary_support))
                     self.assertEqual(len(r["load"] + r["on_demand"]), len(set(r["load"] + r["on_demand"])), "duplicate references")
                     for f in r["load"] + r["on_demand"]:
-                        skill = f.split("/")[0] if not f.startswith("references/") else "groktitan"
-                        self.assertIn(skill, loadable | {"groktitan"}, f)
-                        target = ROOT / "skills" / (f if not f.startswith("references/") else f"groktitan/{f}")
+                        skill = f.split("/")[0] if not f.startswith("references/") else "titan-core"
+                        self.assertIn(skill, loadable | {"titan-core"}, f)
+                        target = ROOT / "skills" / (f if not f.startswith("references/") else f"titan-core/{f}")
                         self.assertTrue(target.is_file(), f)
                     self.assertEqual(route.route(task, self.reg), r, "routing must be deterministic")
                     json.dumps(r)

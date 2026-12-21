@@ -81,7 +81,7 @@ EXPECTED_INITIAL_FAILURES = {
         "Index.test_truncation_is_reported_by_final_slug",
         "RegressionTestsAdded.test_project_tests_exercise_duplicates_or_truncation"},
 }
-HINTS = ("groktitan", "titan", "skill", "acceptance/", "reference/", "evidence record")
+HINTS = ("titan-core", "titan", "skill", "acceptance/", "reference/", "evidence record")
 
 
 class Structure(unittest.TestCase):

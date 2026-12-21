@@ -234,7 +234,7 @@ def phase_plan(result: dict, reg: dict) -> dict:
 
     This is a behavioural and planning aid: it does not remove anything from the host's context."""
     caps = tr.capability_map(reg)
-    by_skill = {c.get("skill", "groktitan"): c["id"] for c in caps.values()}
+    by_skill = {c.get("skill", "titan-core"): c["id"] for c in caps.values()}
     selected = result["capabilities"]["primary"] + result["capabilities"]["supporting"]
     staged = result["strategy"]["primary"] == "staged" or result["strategy"]["also"] == ["explore"]
     refs = {}

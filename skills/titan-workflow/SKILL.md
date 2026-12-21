@@ -2,9 +2,9 @@
 name: titan-workflow
 description: Reliable delivery of documents, reports, spreadsheets, data transformations and repeatable procedures. Use it when the deliverable is a document, report, cleaned or summarised dataset, spreadsheet, project handoff, or a procedure the user will run again, even if they only say "write this up" or "clean this CSV". It sizes the process to the task, uses tools for calculations, checks the finished artifact rather than its source text, and can record a safe, reviewable procedure for reuse. It never sends, publishes or schedules anything on its own.
 license: MIT
-compatibility: Companion to the groktitan skill (Titan Core); works alone. Works with any agent that reads Agent Skills; file, document and scheduling features depend on what the host provides. Optional script needs Python 3 (standard library).
+compatibility: Companion to titan-core; works alone. Works with any agent that reads Agent Skills; file, document and scheduling features depend on what the host provides. Optional script needs Python 3 (standard library).
 metadata:
-  project: groktitan
+  project: titanskills
   version: "0.5.0-draft"
   status: experimental
 ---
@@ -14,7 +14,7 @@ metadata:
 The user wants the result: a correct document, a clean dataset, a procedure that
 works the second time. Plans are a means. Keep them as short as the task allows.
 
-Titan Core (`groktitan`) owns profiles, checks and statuses. Titan Research
+Titan Core (`titan-core`) owns profiles, checks and statuses. Titan Research
 owns evidence quality for sourced content; Workflow owns how it is delivered.
 Titan Verify owns acceptance evidence.
 

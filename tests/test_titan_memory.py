@@ -24,7 +24,7 @@ F5 = ROOT / "benchmarks" / "efficiency" / "f5-freshness"
 
 def good(**over) -> dict:
     data = {"schema": "groktitan-memory/1", "project": "demo",
-            "persistence": {"approved_by": "user", "approved_on": "2026-12-01", "location": ".groktitan/memory.json"},
+            "persistence": {"approved_by": "user", "approved_on": "2026-12-01", "location": ".titan-core/memory.json"},
             "entries": [
                 {"id": "D1", "section": "decisions", "text": "Use SQLite for storage.", "kind": "verified",
                  "source": "docs/adr/001.md", "recorded": "2026-12-01", "status": "current"},

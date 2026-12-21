@@ -60,7 +60,7 @@ class ContextPlanner(unittest.TestCase):
     def test_profiles_change_what_loads(self):
         eco = plan({"task": {"category": "bugfix", "complexity": "small"}, "modes": {"engineering": "bugfix"}})
         bal = plan({"task": {"category": "bugfix", "complexity": "moderate"}, "modes": {"engineering": "bugfix"}})
-        self.assertEqual([f["file"] for f in eco["required"]], ["groktitan/SKILL.md"])
+        self.assertEqual([f["file"] for f in eco["required"]], ["titan-core/SKILL.md"])
         self.assertIn("titan-engineering/references/debugging.md", [f["file"] for f in bal["required"]])
         self.assertLess(eco["context"]["initial"]["est_tokens"], bal["context"]["initial"]["est_tokens"])
 

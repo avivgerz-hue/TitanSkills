@@ -486,7 +486,7 @@ class BenchmarkFixtureTests(unittest.TestCase):
         """The prompt is identical for stock and GrokTitan runs, so it must not name the skill."""
         for t in TASKS.glob("design-*/task.md"):
             with self.subTest(task=t.parent.name):
-                self.assertNotRegex(t.read_text(encoding="utf-8").lower(), r"groktitan|titan|skill")
+                self.assertNotRegex(t.read_text(encoding="utf-8").lower(), r"titan-core|titan|skill")
 
     def test_fixtures_are_labelled_synthetic_and_offline(self):
         task_files = [f for f in TASKS.glob("design-*/fixture/**/*") if f.is_file()]

@@ -22,7 +22,7 @@ Only want part of it? Skills work alone. Examples (each previews first):
 | Focus | Add to the install command |
 |---|---|
 | Design only | `--skills titan-design` |
-| Engineering | `--skills groktitan,titan-engineering,titan-verify --with-uses` |
+| Engineering | `--skills titan-core,titan-engineering,titan-verify --with-uses` |
 | Workflow and research | `--skills titan-workflow,titan-research,titan-memory --with-uses` |
 | Everything | nothing |
 
@@ -62,7 +62,7 @@ Doctor is read-only. It reports each problem with its impact and the next step.
 
 ## 5. Activate and look
 
-Start or reload your Grok Build session and ask it to list its skills, or invoke one by name (`/groktitan`). The page that applies to you gives the surface-specific steps: [Terminal UI](installation/grok-build-terminal.md), [Agents Window](installation/grok-build-agents-window.md), [Cloud Agents](installation/grok-build-cloud.md), [Grok Bot](installation/grok-bot.md), [by hand](installation/manual.md).
+Start or reload your Grok Build session and ask it to list its skills, or invoke one by name (`/titan-core`). The page that applies to you gives the surface-specific steps: [Terminal UI](installation/grok-build-terminal.md), [Agents Window](installation/grok-build-agents-window.md), [Cloud Agents](installation/grok-build-cloud.md), [Grok Bot](installation/grok-bot.md), [by hand](installation/manual.md).
 
 ## 6. Choose a profile
 

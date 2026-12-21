@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Load and validate the Titan Core capability registry.
 
-The registry (skills/groktitan/registry.json) is the single source of truth
+The registry (skills/titan-core/registry.json) is the single source of truth
 for capabilities, task categories, conditional routing rules, quality checks
 and declared platform capabilities. This module only reads files inside the
 skill directory; it performs no network access and writes nothing.
@@ -23,7 +23,7 @@ import sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
-DEFAULT_REGISTRY = ROOT / "skills" / "groktitan" / "registry.json"
+DEFAULT_REGISTRY = ROOT / "skills" / "titan-core" / "registry.json"
 
 STATUSES = ("implemented", "partial", "planned")
 LOADABLE = ("implemented", "partial")
@@ -72,7 +72,7 @@ def ref_min_profile(cap: dict, ref: str) -> str:
     if own in PROFILES and PROFILES.index(own) > PROFILES.index(base):
         return own
     return base
-HOME_SKILL = "groktitan"
+HOME_SKILL = "titan-core"
 
 
 def capability_dir(cap: dict, skill_dir: Path) -> Path:
@@ -89,7 +89,7 @@ def ref_home(cap: dict, ref: str) -> tuple[str, str]:
     """Split a reference into (skill, path).
 
     A reference is relative to the capability's skill (``skill`` field, default
-    groktitan), or qualified as ``<skill>:<path>`` when the file belongs to
+    titan-core), or qualified as ``<skill>:<path>`` when the file belongs to
     another skill, e.g. Core's quality governor used by the titan-verify capability.
     """
     if ":" in ref:
@@ -104,7 +104,7 @@ def ref_path(cap: dict, ref: str, skill_dir: Path) -> Path:
 
 
 def display_ref(cap: dict, ref: str) -> str:
-    """Reference path as shown to agents: relative to groktitan, or '<skill>/<path>' for another skill."""
+    """Reference path as shown to agents: relative to titan-core, or '<skill>/<path>' for another skill."""
     skill, path = ref_home(cap, ref)
     return path if skill == HOME_SKILL else f"{skill}/{path}"
 

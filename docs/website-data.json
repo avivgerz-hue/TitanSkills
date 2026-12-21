@@ -42,7 +42,7 @@
         "generic"
       ],
       "limitations": [
-        "Separate skill folder: install skills/titan-verify next to skills/groktitan",
+        "Separate skill folder: install skills/titan-verify next to skills/titan-core",
         "artifacts.py checks structure and consistency only, not whether evidence is genuine",
         "Subjective quality is judged, not measured"
       ]
@@ -60,7 +60,7 @@
         "generic"
       ],
       "limitations": [
-        "Separate skill folder: install skills/titan-design next to skills/groktitan",
+        "Separate skill folder: install skills/titan-design next to skills/titan-core",
         "Rendered inspection needs a host browser or screenshot tool; otherwise source-level only",
         "Browser probe needs Node with Playwright (optional)"
       ]
@@ -78,7 +78,7 @@
         "generic"
       ],
       "limitations": [
-        "Separate skill folder: install skills/titan-engineering next to skills/groktitan",
+        "Separate skill folder: install skills/titan-engineering next to skills/titan-core",
         "ECO small fixes keep it on demand; Core's craft notes apply"
       ]
     },
@@ -113,7 +113,7 @@
         "generic"
       ],
       "limitations": [
-        "Separate skill folder: install skills/titan-research next to skills/groktitan",
+        "Separate skill folder: install skills/titan-research next to skills/titan-core",
         "External lookups need the host's web tools; otherwise local sources only, reported as such"
       ]
     },
@@ -148,7 +148,7 @@
         "generic"
       ],
       "limitations": [
-        "Separate skill folder: install skills/titan-product next to skills/groktitan",
+        "Separate skill folder: install skills/titan-product next to skills/titan-core",
         "Personas and journeys are hypotheses unless the user supplies research"
       ]
     },
@@ -197,7 +197,7 @@
       "includes": "Nine skill folders (SKILL.md, references, data, helper scripts), LICENSE, THIRD_PARTY_NOTICES.md.",
       "install": "python3 tools/install.py install --scope <scope> --apply (the installer builds this layout from the source tree), or copy the folders by hand.",
       "scopes": "terminal-project, terminal-user, agents-project, agents-user, cursor-project, cursor-user, claude-project, claude-user",
-      "activation": "The host discovers skills in its skills folders; invoke by name (for example /groktitan) or let the host select.",
+      "activation": "The host discovers skills in its skills folders; invoke by name (for example /titan-core) or let the host select.",
       "dependencies": "None to load the skills. Python 3.11+ only for the optional helper scripts; Node and Playwright only for the optional layout and interaction probes.",
       "validation": "Statically validated and tested on synthetic folders.",
       "limitations": "Install into one location only; a second copy can make a host list each skill twice."
@@ -257,7 +257,7 @@
   ],
   "selective_installs": {
     "design-focused": "--skills titan-design (standalone; Core routing is optional)",
-    "engineering-focused": "--skills groktitan,titan-engineering,titan-verify --with-uses",
+    "engineering-focused": "--skills titan-core,titan-engineering,titan-verify --with-uses",
     "workflow-focused": "--skills titan-workflow,titan-research,titan-memory --with-uses (also pulls in titan-verify, which those skills mention)",
     "complete": "(no --skills option)"
   },
@@ -290,7 +290,7 @@
       },
       {
         "id": "manual-invocation",
-        "label": "Manual invocation (/groktitan)",
+        "label": "Manual invocation (/titan-core)",
         "terminal": "DOCUMENTED",
         "agents_window": "DOCUMENTED",
         "cloud": "UNKNOWN",

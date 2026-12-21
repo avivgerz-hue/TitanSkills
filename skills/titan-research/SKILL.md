@@ -2,9 +2,9 @@
 name: titan-research
 description: Targeted technical research for accurate decisions. Use it whenever you must confirm how an unfamiliar library, API, SDK, CLI or platform behaves in a specific version, vet a dependency, compare technical options, resolve conflicting docs or answer from external sources, even if the user only asks "can X do Y?". It uses primary sources, checks versions and separates verified from assumed. Skip it when the answer is in the repository or conversation.
 license: MIT
-compatibility: Companion to the groktitan skill (Titan Core); works alone. External lookups need the host's web or documentation tools; without them it works from local sources (installed packages, lockfiles, vendored docs) and says so.
+compatibility: Companion to titan-core; works alone. External lookups need the host's web or documentation tools; without them it works from local sources (installed packages, lockfiles, vendored docs) and says so.
 metadata:
-  project: groktitan
+  project: titanskills
   version: "0.4.0-draft"
   status: experimental
 ---
@@ -15,7 +15,7 @@ Research exists to get a decision right. It is not a deliverable in itself. Look
 up exactly what the decision needs, from the best source available, for the
 version that applies, and stop.
 
-Titan Core (`groktitan`) sets the profile and the `source_citations` check.
+Titan Core (`titan-core`) sets the profile and the `source_citations` check.
 Titan Engineering uses this skill before relying on an unfamiliar API or
 package. Titan Verify records claims as evidence.
 

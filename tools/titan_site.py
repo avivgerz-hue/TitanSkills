@@ -248,7 +248,7 @@ def script_summaries(skill: str) -> list[dict]:
 def capability_details(reg: dict) -> list[dict]:
     out = []
     for c in reg["capabilities"]:
-        skill = c.get("skill", "groktitan")
+        skill = c.get("skill", "titan-core")
         refs = c.get("references", [])
         out.append({**{k: c.get(k) for k in ("id", "name", "purpose", "status", "platforms", "activate_when", "skip_when",
                                              "categories", "depends_on", "optional", "outputs", "verification", "resources",

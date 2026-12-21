@@ -11,7 +11,7 @@
       ],
       "status": "SUPPORTED",
       "artifacts": [
-        "skills/groktitan/registry.json",
+        "skills/titan-core/registry.json",
         "tools/validate_skills.py",
         "docs/local-evaluation-report.md"
       ],

@@ -16,7 +16,7 @@ TitanSkills is an independent, open-source skill pack for AI agents: **Grok Buil
 
 | Skill | In one line |
 |---|---|
-| `groktitan` (Core) | Sizes the task, picks a profile (ECO / BALANCED / APEX) and the minimum skills, verifies with checks that can fail, ends with an honest completion status |
+| `titan-core` (Core) | Sizes the task, picks a profile (ECO / BALANCED / APEX) and the minimum skills, verifies with checks that can fail, ends with an honest completion status |
 | `titan-design` | Art direction, type and colour, layout and accessibility, evidence-typed critique, bounded refinement; optional local layout and interaction probes |
 | `titan-engineering` | Repository understanding, sized workflows, a debugging loop, refactoring, a bounded repository map and pattern retrieval |
 | `titan-verify` | Acceptance contracts, typed evidence, false-completion review |

@@ -13,7 +13,7 @@ Which distribution? See [getting started](../getting-started.md#1-pick-what-you-
    python3 tools/package.py build skills --out ./titan-skills
    python3 tools/package.py validate ./titan-skills
    ```
-2. Copy the **whole** `skills/` contents (all `titan-*` folders and `groktitan`) into one skills directory. Keep siblings together: skills reference `../titan-verify/...` and similar. To copy fewer, see `--skills` in [configuration](../configuration.md).
+2. Copy the **whole** `skills/` contents (all `titan-*` folders and `titan-core`) into one skills directory. Keep siblings together: skills reference `../titan-verify/...` and similar. To copy fewer, see `--skills` in [configuration](../configuration.md).
 3. Never rename a folder: `name` in `SKILL.md` must match it.
 4. Do not leave copies or backups named `SKILL.md` elsewhere under a skills directory; the Agents Window walks recursively and picks up any `SKILL.md`.
 5. Check: `python3 tools/doctor.py check --dest <skills-dir>` (replace `<skills-dir>`). It reads files and changes nothing.

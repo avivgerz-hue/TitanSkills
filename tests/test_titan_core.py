@@ -3,7 +3,7 @@ degradation, context audit, execution records and security properties.
 
 These tests exercise GrokTitan's software (validators and router) and check the
 consistency of its behavioural instructions with the registry. They do not run a
-live agent; live-agent evaluations live under skills/groktitan/evals/ and the
+live agent; live-agent evaluations live under skills/titan-core/evals/ and the
 benchmark methodology.
 """
 
@@ -30,7 +30,7 @@ import route  # noqa: E402
 import titan_registry as tr  # noqa: E402
 import validate_record as vr  # noqa: E402
 
-SKILL_DIR = ROOT / "skills" / "groktitan"
+SKILL_DIR = ROOT / "skills" / "titan-core"
 FIXTURES = json.loads((ROOT / "tests" / "fixtures" / "routing.json").read_text(encoding="utf-8"))
 REG = tr.load()
 

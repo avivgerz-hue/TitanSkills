@@ -36,13 +36,13 @@
       "depends_on": [],
       "optional": [],
       "load_from_profile": "balanced",
-      "references": ["groktitan:references/quality-governor.md", "groktitan:references/completion-report.md", "SKILL.md"],
-      "reference_profiles": {"groktitan:references/quality-governor.md": "on_demand", "groktitan:references/completion-report.md": "on_demand", "SKILL.md": "apex"},
+      "references": ["titan-core:references/quality-governor.md", "titan-core:references/completion-report.md", "SKILL.md"],
+      "reference_profiles": {"titan-core:references/quality-governor.md": "on_demand", "titan-core:references/completion-report.md": "on_demand", "SKILL.md": "apex"},
       "planned_references": [],
       "outputs": ["Required/recommended check list", "Acceptance contract and evidence (substantial work)", "Completion status with evidence"],
       "verification": ["Every passed check cites a command or observation", "acceptance_review"],
-      "resources": "Core's quality governor and completion report stay in Core (groktitan:); the titan-verify skill adds methods. Its SKILL.md loads up front at APEX and on demand below (when writing an acceptance contract or evidence record), so routine BALANCED work pays only for the governor. ECO uses the inline summary in Core's SKILL.md.",
-      "limitations": ["Separate skill folder: install skills/titan-verify next to skills/groktitan", "artifacts.py checks structure and consistency only, not whether evidence is genuine", "Subjective quality is judged, not measured"]
+      "resources": "Core's quality governor and completion report stay in Core (titan-core:); the titan-verify skill adds methods. Its SKILL.md loads up front at APEX and on demand below (when writing an acceptance contract or evidence record), so routine BALANCED work pays only for the governor. ECO uses the inline summary in Core's SKILL.md.",
+      "limitations": ["Separate skill folder: install skills/titan-verify next to skills/titan-core", "artifacts.py checks structure and consistency only, not whether evidence is genuine", "Subjective quality is judged, not measured"]
     },
     {
       "id": "design",
@@ -63,7 +63,7 @@
       "outputs": ["Mode and loaded references", "Visual thesis and design brief (new surfaces, redesigns)", "Tokens and UI implementation", "Evidenced critique issues", "Verification report"],
       "verification": ["visual_render", "accessibility_basics"],
       "resources": "Entry SKILL.md (~1.3k words) plus only the references its mode table selects; data files are queried through scripts/design.py instead of being read whole.",
-      "limitations": ["Separate skill folder: install skills/titan-design next to skills/groktitan", "Rendered inspection needs a host browser or screenshot tool; otherwise source-level only", "Browser probe needs Node with Playwright (optional)"]
+      "limitations": ["Separate skill folder: install skills/titan-design next to skills/titan-core", "Rendered inspection needs a host browser or screenshot tool; otherwise source-level only", "Browser probe needs Node with Playwright (optional)"]
     },
     {
       "id": "engineering",
@@ -84,7 +84,7 @@
       "outputs": ["Code change", "Tests", "Decision record (costly-to-reverse choices only)", "Debugging record (substantial bugs only)", "Implementation status per journey"],
       "verification": ["targeted_tests", "build_or_typecheck", "reproduce_failure"],
       "resources": "Entry SKILL.md (~1.2k words) plus the references its workflow table selects; small fixes load none. repo_inventory.py is read-only and bounded.",
-      "limitations": ["Separate skill folder: install skills/titan-engineering next to skills/groktitan", "ECO small fixes keep it on demand; Core's craft notes apply"]
+      "limitations": ["Separate skill folder: install skills/titan-engineering next to skills/titan-core", "ECO small fixes keep it on demand; Core's craft notes apply"]
     },
     {
       "id": "flux",
@@ -126,7 +126,7 @@
       "outputs": ["Cited findings with version and date", "Verified / supported / assumed separation", "Research record (decisions that rely on it)"],
       "verification": ["source_citations"],
       "resources": "Entry SKILL.md (~0.8k words); a single lookup loads no reference. May defer broad research to the host's own research workflow where available.",
-      "limitations": ["Separate skill folder: install skills/titan-research next to skills/groktitan", "External lookups need the host's web tools; otherwise local sources only, reported as such"]
+      "limitations": ["Separate skill folder: install skills/titan-research next to skills/titan-core", "External lookups need the host's web tools; otherwise local sources only, reported as such"]
     },
     {
       "id": "memory",
@@ -168,7 +168,7 @@
       "outputs": ["Product brief (shared source of truth)", "Priorities and non-goals", "Journey list and completeness gaps"],
       "verification": ["acceptance_review"],
       "resources": "Entry SKILL.md (~0.8k words); loaded only for substantial, premium or multi-stage product work.",
-      "limitations": ["Separate skill folder: install skills/titan-product next to skills/groktitan", "Personas and journeys are hypotheses unless the user supplies research"]
+      "limitations": ["Separate skill folder: install skills/titan-product next to skills/titan-core", "Personas and journeys are hypotheses unless the user supplies research"]
     },
     {
       "id": "workflow",

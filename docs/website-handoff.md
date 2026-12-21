@@ -9,7 +9,7 @@ Milestone 13 builds the public website. This page tells that work where the trut
 | Section | Source | Use |
 |---|---|---|
 | `project` | `distribution/connect.json` | Name, tagline, version, maturity (technical preview), independence statement, signing status |
-| `capabilities` | `skills/groktitan/registry.json` | Capability explorer: purpose, platforms, limitations |
+| `capabilities` | `skills/titan-core/registry.json` | Capability explorer: purpose, platforms, limitations |
 | `profiles` | `distribution/guide.json` | Profile explorer: ECO, BALANCED, APEX with examples. Keep the note that they are policies, not model settings |
 | `distributions`, `selective_installs` | `distribution/guide.json` | Installation selector: five formats, environment, activation, validation, limitations |
 | `compatibility` | `distribution/compat.json` | Per-surface status. `live_verified_rows` is 0: show it |

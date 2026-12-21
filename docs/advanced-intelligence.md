@@ -7,7 +7,7 @@ local, deterministic and bounded.
 
 | Area | Owner skill | Mechanism | Detail |
 |---|---|---|---|
-| Strategy | Core | `route.py` suggests a strategy (direct, debug, measure-first, architect, discover, incremental, staged, explore) and, with `--phases`, a phase plan, from structured metadata only | `skills/groktitan/references/strategy.md` |
+| Strategy | Core | `route.py` suggests a strategy (direct, debug, measure-first, architect, discover, incremental, staged, explore) and, with `--phases`, a phase plan, from structured metadata only | `skills/titan-core/references/strategy.md` |
 | Planning records | Verify | `artifacts.py` kinds `task-plan` (dependency graph, cycles, evidence rules, order, ready tasks, critical path), `requirements` (priority, source, criteria, evidence, `--acceptance` cross-check), `handoff`, `strategy-change`, `state-model` | `skills/titan-verify/references/traceability.md` |
 | Repository intelligence | Engineering | `repo_map.py`: import graph, entry points, test links, conventions, `--impact` | `skills/titan-engineering/references/reliability.md` |
 | Patterns | Engineering | `patterns.py`: 14 pattern cards and 17 failure modes, returned only on a tag match, each with a reason | same |

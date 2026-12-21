@@ -74,7 +74,7 @@ The profiles are behavioural policies, not model settings (ADR-007).
 
 ## Installation and platform status
 
-- Copy both `skills/groktitan/` and `skills/titan-design/` to wherever the host loads skills from
+- Copy both `skills/titan-core/` and `skills/titan-design/` to wherever the host loads skills from
   (see [COMPATIBILITY.md](../COMPATIBILITY.md)). Titan Design also works
   alone; it just lacks Core's routing and completion statuses.
 - The probe needs Node and Playwright already installed. The skill never installs them.

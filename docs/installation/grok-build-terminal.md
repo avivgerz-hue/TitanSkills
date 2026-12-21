@@ -19,7 +19,7 @@ python3 tools/install.py install --scope terminal-project --project ~/my-project
 
 User-wide: `--scope terminal-user` (uses `$GROK_HOME` if set, else `~/.grok`; override with `--grok-home`). Both local Build surfaces: `--scope agents-user`. Install into **one** place only, or the host may list skills twice.
 
-Fewer skills: add `--skills groktitan,titan-design --with-uses`, or disable some with the host's documented `[skills] disabled` setting. TitanSkills does not edit `config.toml`.
+Fewer skills: add `--skills titan-core,titan-design --with-uses`, or disable some with the host's documented `[skills] disabled` setting. TitanSkills does not edit `config.toml`.
 
 ## Activate and verify
 
@@ -27,7 +27,7 @@ Fewer skills: add `--skills groktitan,titan-design --with-uses`, or disable some
 python3 tools/doctor.py check --scope terminal-project --project ~/my-project
 ```
 
-That checks files only. To see whether the host discovered the skills, ask it to list them (the docs mention `grok inspect` for config sources) and invoke `/groktitan`. If you record what you saw, save an evidence file ([runtime validation](../runtime-validation.md)); doctor reports it as **claimed**, never as verified.
+That checks files only. To see whether the host discovered the skills, ask it to list them (the docs mention `grok inspect` for config sources) and invoke `/titan-core`. If you record what you saw, save an evidence file ([runtime validation](../runtime-validation.md)); doctor reports it as **claimed**, never as verified.
 
 ## Limits
 

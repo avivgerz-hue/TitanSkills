@@ -1,6 +1,6 @@
 {
   "schema": "groktitan-connect/1",
-  "name": "groktitan",
+  "name": "titan-core",
   "version": "0.12.0-preview.1",
   "maturity": "technical-preview",
   "description": "Independent community enhancement skills for Grok Build and Grok Bot: adaptive task routing, design, engineering, verification, research, product, context efficiency, memory and workflows.",

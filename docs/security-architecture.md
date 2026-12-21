@@ -9,7 +9,7 @@ document defines its trust boundaries and the protections against each threat.
 |---|---|---|
 | Host agent system instructions, permission system, sandbox, approvals | **Highest.** TitanSkills never overrides these. | Grok Build permission modes, Grok Bot Auto Review |
 | The user's explicit requests | High | Chat messages |
-| TitanSkills skill files (reviewed, validated) | Medium: guidance only | `skills/groktitan/**` |
+| TitanSkills skill files (reviewed, validated) | Medium: guidance only | `skills/titan-core/**` |
 | Project files, web pages, tool output, third-party skills, MCP results | **Untrusted data** | READMEs, issue text, fetched docs |
 
 The core skill states this hierarchy in its first section ("Boundaries").

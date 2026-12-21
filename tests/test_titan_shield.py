@@ -49,7 +49,7 @@ class InstallerHardening(unittest.TestCase):
         self._t = tempfile.TemporaryDirectory()
         self.base = Path(self._t.name)
         self.dest = self.base / "proj" / ".agents" / "skills"
-        self.args = ["--dest", str(self.dest), "--skills", "groktitan"]
+        self.args = ["--dest", str(self.dest), "--skills", "titan-core"]
         rc, _, err = cli(install.main, ["install", *self.args, "--apply"])
         self.assertEqual(rc, 0, err)
 
@@ -65,7 +65,7 @@ class InstallerHardening(unittest.TestCase):
         outside = self.base / "outside.txt"
         outside.write_text("ORIGINAL", encoding="utf-8")
         (self.dest / (cl.JOURNAL_NAME + ".groktitan-tmp")).symlink_to(outside)
-        (self.dest / "groktitan" / "SKILL.md").write_text("changed locally", encoding="utf-8")
+        (self.dest / "titan-core" / "SKILL.md").write_text("changed locally", encoding="utf-8")
         rc, _, err = cli(install.main, ["install", *self.args, "--apply", "--on-conflict", "overwrite"])
         self.assertEqual(outside.read_text(encoding="utf-8"), "ORIGINAL", "a write went through a planted link")
 
@@ -90,16 +90,16 @@ class InstallerHardening(unittest.TestCase):
         self.assertNotEqual(rc, 0)
 
     def test_a_file_changed_between_plan_and_apply_is_not_overwritten(self):
-        target = self.dest / "groktitan" / "SKILL.md"
+        target = self.dest / "titan-core" / "SKILL.md"
         manifest = install.load_manifest(self.dest)
-        source, version, names, _ = install.load_source(None, ["groktitan"], False)
+        source, version, names, _ = install.load_source(None, ["titan-core"], False)
         # make the managed file differ from the package so the plan says "replace"
-        doc = dict(manifest, files={**manifest["files"], "groktitan/SKILL.md": cl.sha256_bytes(target.read_bytes())})
+        doc = dict(manifest, files={**manifest["files"], "titan-core/SKILL.md": cl.sha256_bytes(target.read_bytes())})
         stale = target.read_bytes()
         target.write_bytes(stale + b"\n<!-- old -->")
-        doc["files"]["groktitan/SKILL.md"] = cl.sha256_bytes(target.read_bytes())
+        doc["files"]["titan-core/SKILL.md"] = cl.sha256_bytes(target.read_bytes())
         plan = install.plan_install("update", self.dest, source, version, names, doc, None, "abort", "custom")
-        self.assertEqual([i.op for i in plan.items if i.rel == "groktitan/SKILL.md"], ["replace"])
+        self.assertEqual([i.op for i in plan.items if i.rel == "titan-core/SKILL.md"], ["replace"])
         target.write_bytes(b"the user edited this after the plan")                    # the race
         with self.assertRaises(cl.ConnectError):
             install.apply_install(plan, source, doc, "abort")
@@ -108,12 +108,12 @@ class InstallerHardening(unittest.TestCase):
     def test_uninstall_keeps_a_file_edited_after_the_plan_and_says_so(self):
         manifest = install.load_manifest(self.dest)
         plan = install.plan_uninstall(self.dest, manifest, False, "custom")
-        target = self.dest / "groktitan" / "SKILL.md"
+        target = self.dest / "titan-core" / "SKILL.md"
         target.write_text("edited after the plan", encoding="utf-8")
         left = install.apply_uninstall(plan, manifest)
-        self.assertIn("groktitan/SKILL.md", left)
+        self.assertIn("titan-core/SKILL.md", left)
         self.assertEqual(target.read_text(encoding="utf-8"), "edited after the plan")
-        self.assertIn("groktitan/SKILL.md", self.manifest()["files"])
+        self.assertIn("titan-core/SKILL.md", self.manifest()["files"])
 
     def test_an_interrupted_uninstall_leaves_a_truthful_manifest_and_can_be_resumed(self):
         manifest = install.load_manifest(self.dest)
@@ -171,7 +171,7 @@ class InstallerHardening(unittest.TestCase):
         self.assertFalse((self.dest / install.LOCK_NAME).exists(), "the lock must be released")
 
     def test_the_lock_is_released_after_a_failed_operation(self):
-        (self.dest / "groktitan" / "SKILL.md").write_text("edited", encoding="utf-8")
+        (self.dest / "titan-core" / "SKILL.md").write_text("edited", encoding="utf-8")
         rc, _, _ = cli(install.main, ["update", *self.args, "--apply"])        # conflict -> exit 3, nothing applied
         self.assertEqual(rc, 3)
         self.assertFalse((self.dest / install.LOCK_NAME).exists())

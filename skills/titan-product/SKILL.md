@@ -2,9 +2,9 @@
 name: titan-product
 description: Product thinking that makes software useful, not just functional. Use it when you build a new app or substantial feature from a loose request, scope or priorities are unclear, the user wants something "complete" or "premium", or an app's user journeys need checking end to end. It writes a compact brief with prioritized scope, maps core journeys and finds dead ends without inventing user research. Skip it for well-specified fixes and backend tasks.
 license: MIT
-compatibility: Companion to the groktitan skill (Titan Core); works alone. Needs no tools beyond reading and writing; the optional validator needs Python 3.
+compatibility: Companion to titan-core; works alone. Needs no tools beyond reading and writing; the optional validator needs Python 3.
 metadata:
-  project: groktitan
+  project: titanskills
   version: "0.4.0-draft"
   status: experimental
 ---

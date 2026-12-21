@@ -7,7 +7,7 @@ implemented and tested.
 ## M01: Research and foundation ✅
 
 Research documents, architecture and ADRs, benchmark and security design, the core
-`groktitan` skill draft, `tools/validate_skills.py` with tests, and eval cases.
+`titan-core` skill draft, `tools/validate_skills.py` with tests, and eval cases.
 
 ## M02: Titan Core ✅
 
@@ -42,7 +42,7 @@ reference.
 4. Promote each pack in `registry.json` (planned → implemented); routing-table tests
    and `context_audit.py` must pass.
 5. Runtime smoke test in the **Grok Build TUI** without model spend if possible
-   (`grok inspect`), then **one** explicit `/groktitan` session (needs approval).
+   (`grok inspect`), then **one** explicit `/titan-core` session (needs approval).
 
 ## M04: Engineering, Verify, Research and Product (done, local only)
 
@@ -96,7 +96,7 @@ requests. See `docs/advanced-intelligence.md`.
 
 1. Smallest smoke test: install the nine folders in a scratch repository, confirm
    discovery without model spend if the host offers it, then **one** explicit
-   `/groktitan` BALANCED bug-fix session. Record which files the host read and
+   `/titan-core` BALANCED bug-fix session. Record which files the host read and
    whether it read the on-demand files when their decision came up.
 2. Build T1 and T6 and the SDK harness; a 2-run dry run, then 6 tasks × 2 arms ×
    3 seeds. Publish results, including negative ones.

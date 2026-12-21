@@ -32,7 +32,7 @@ Then add the folder through the host's documented plugin flow (a local folder or
 python3 tools/doctor.py check --scope agents-project --project ~/my-project
 ```
 
-Checks files only. Then ask the host to list skills or type `/groktitan`.
+Checks files only. Then ask the host to list skills or type `/titan-core`.
 
 ## Remove
 

@@ -16,7 +16,7 @@ ROOT = Path(__file__).resolve().parent.parent.parent
 sys.path.insert(0, str(ROOT / "tools"))
 import connect_lib  # noqa: E402
 
-CORE = "groktitan"
+CORE = "titan-core"
 SPECIALIST_FOR = {"design": "titan-design", "engineering": "titan-engineering", "research": "titan-research",
                   "product": "titan-product", "workflow": "titan-workflow", "memory": "titan-memory",
                   "flux": "titan-flux", "verify": "titan-verify"}

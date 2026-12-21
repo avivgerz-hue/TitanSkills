@@ -48,7 +48,7 @@ The source of truth for design decisions is `docs/architecture.md` and
    "supported on Y" unless a benchmark result in `benchmarks/results/` or a cited,
    dated official source backs it.
 2. **Planned is not implemented.** README, COMPATIBILITY and ROADMAP must reflect actual
-   status. `skills/groktitan/registry.json` is the source of truth for capability
+   status. `skills/titan-core/registry.json` is the source of truth for capability
    status. Keep the routing tables in `SKILL.md` and `references/routing.md` in sync
    with it (tests enforce this). Each specialist skill's mode table must match its
    `data/reference-index.json`; artifact formats are documented once (ADR-018).

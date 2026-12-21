@@ -101,7 +101,7 @@ def check_skills_dir(dest: Path, also: list[Path], managed: bool) -> list[Findin
     skills = _skills_in(dest)
     if not skills:
         f.append(Finding("error", "no-skills", f"no skill folders (with SKILL.md) directly inside {dest}",
-                         "Skills must be immediate children, for example <dest>/groktitan/SKILL.md."))
+                         "Skills must be immediate children, for example <dest>/titan-core/SKILL.md."))
     names: dict[str, list[str]] = {}
     for name, files in skills.items():
         n = cl.read_skill_name(files["SKILL.md"].decode("utf-8", "replace"))

@@ -2,9 +2,9 @@
 name: titan-flux
 description: Resource-aware execution that wastes less work without hiding evidence. Use it when a task is long, the repository or tool output is large, usage is limited, the same checks or searches keep repeating, or many records follow fixed rules. It loads relevant context in stages, keeps logs compact while preserving every failure and warning, reuses results only while their inputs are unchanged, and hands repetitive rule-based work to scripts. It never evades provider or usage limits.
 license: MIT
-compatibility: Companion to the groktitan skill (Titan Core); works alone. Optional script needs Python 3 (standard library). Uses only the host's normal tools.
+compatibility: Companion to titan-core; works alone. Optional script needs Python 3 (standard library). Uses only the host's normal tools.
 metadata:
-  project: groktitan
+  project: titanskills
   version: "0.5.0-draft"
   status: experimental
 ---
@@ -14,7 +14,7 @@ metadata:
 Spend context and tool calls where they change the result. The aim is less
 wasted work, not less verification and not a way around limits.
 
-Titan Core (`groktitan`) owns profiles, checks and statuses; Titan Verify owns
+Titan Core (`titan-core`) owns profiles, checks and statuses; Titan Verify owns
 what counts as evidence. Flux decides what to read, run and keep.
 
 ## Boundaries

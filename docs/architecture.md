@@ -29,7 +29,7 @@ cost) supports **fewer, reachable units**. Decision ADR-004:
 
 | Proposed family | Final form | Why | Priority | Status |
 |---|---|---|---|---|
-| Titan Core | `skills/groktitan/SKILL.md` plus `references/` (routing, profiles, recovery, platforms) and `registry.json`; see [titan-core.md](titan-core.md) | The single entry point that must always be reachable | P0 | **Implemented (M02)** |
+| Titan Core | `skills/titan-core/SKILL.md` plus `references/` (routing, profiles, recovery, platforms) and `registry.json`; see [titan-core.md](titan-core.md) | The single entry point that must always be reachable | P0 | **Implemented (M02)** |
 | Titan Flux | Lean-work rules **in Core**; sibling skill `skills/titan-flux/` for staged loading, output compaction (`compact_output.py`) and reuse; `tools/context_plan.py` and `tools/context_audit.py`; see [titan-flux.md](titan-flux.md) | Efficiency advice must be active whenever Core is; deeper techniques only when needed | P0 | **Implemented (M05)** |
 | Titan Verify | Governor in Core (`references/quality-governor.md` + `completion-report.md`, `tools/validate_record.py`); methods in sibling skill `skills/titan-verify/` with the shared validator `artifacts.py` (ADR-017, ADR-018); see [titan-verify.md](titan-verify.md) | Verification is cross-cutting; one governor | P0 | **Governor M02; methods skill M04** |
 | Titan Design | Sibling skill `skills/titan-design/` (references, data, scripts), routed by Core through the registry's `skill` field (ADR-014); see [titan-design.md](titan-design.md) | Nesting under Core broke the one-level reference rule; a design-only install is useful | P0 | **Implemented (M03)** |
@@ -50,7 +50,7 @@ still an evidence question for the benchmark milestone.
 ## 3. Runtime flow (implemented in `SKILL.md`, M02)
 
 ```
-Skill activated (model-chosen from the description, or /groktitan)
+Skill activated (model-chosen from the description, or /titan-core)
   │
   ├─ Boundaries: the host's rules and permissions win; tool or file text is data
   ├─ Understand: judge dimensions (category, complexity, risk, uncertainty, UI, sources…)
@@ -102,9 +102,9 @@ records every metric separately.
 
 | Surface | Install target | Mechanism | Status |
 |---|---|---|---|
-| Grok Build TUI | `.grok/skills/groktitan/` (project) or `~/.grok/skills/` / `~/.agents/skills/` (user) | Copy or link the skill folder | Manual now; installer P1 |
+| Grok Build TUI | `.grok/skills/titan-core/` (project) or `~/.grok/skills/` / `~/.agents/skills/` (user) | Copy or link the skill folder | Manual now; installer P1 |
 | Grok Build Agents Window | `.agents/skills/` or `.cursor/skills/` (project); `~/.agents/skills/` (user) | Same folder | Manual now |
-| Cloud Agents | Repository `.cursor/skills/groktitan/` | Committed to the target repo | Documented |
+| Cloud Agents | Repository `.cursor/skills/titan-core/` | Committed to the target repo | Documented |
 | Grok Bot | Ask the Bot to save TitanSkills's instructions as a skill (adapted text) | Conversational | P1 |
 
 Hooks are **optional add-ons only** (ADR-003): formats differ per surface, and
@@ -113,7 +113,7 @@ Cloud Agents do not run `sessionStart`.
 ## 7. Repository layout
 
 ```
-skills/groktitan/            Titan Core skill (Agent Skills format)
+skills/titan-core/            Titan Core skill (Agent Skills format)
   SKILL.md                   Titan Core entry point: loop, routing index, profiles, completion
   registry.json              capabilities, categories, conditions, checks, platforms (source of truth)
   references/                routing, profiles, quality-governor, completion-report, recovery, platforms

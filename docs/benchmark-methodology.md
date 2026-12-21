@@ -32,7 +32,7 @@ Phase 2 cost metrics will be marked unavailable except wall time.
 
 - The same task prompt text, byte for byte, in both arms. In arm B the prompt does **not**
   mention TitanSkills, because we test natural activation. A secondary variant B′ invokes
-  `/groktitan` explicitly, so activation failure can be separated from skill effect.
+  `/titan-core` explicitly, so activation failure can be separated from skill effect.
 - The same starting files (a fresh copy per run, with the git SHA recorded), the same tools,
   permission mode, sandbox profile and network policy.
 - The same model ID, pinned explicitly (for example `grok-4.7`). Record the SDK version,

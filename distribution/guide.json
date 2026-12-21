@@ -9,7 +9,7 @@
       "includes": "Nine skill folders (SKILL.md, references, data, helper scripts), LICENSE, THIRD_PARTY_NOTICES.md.",
       "install": "python3 tools/install.py install --scope <scope> --apply (the installer builds this layout from the source tree), or copy the folders by hand.",
       "scopes": "terminal-project, terminal-user, agents-project, agents-user, cursor-project, cursor-user, claude-project, claude-user",
-      "activation": "The host discovers skills in its skills folders; invoke by name (for example /groktitan) or let the host select.",
+      "activation": "The host discovers skills in its skills folders; invoke by name (for example /titan-core) or let the host select.",
       "dependencies": "None to load the skills. Python 3.11+ only for the optional helper scripts; Node and Playwright only for the optional layout and interaction probes.",
       "validation": "Statically validated and tested on synthetic folders.",
       "limitations": "Install into one location only; a second copy can make a host list each skill twice."
@@ -72,7 +72,7 @@
   "selective_installs": {
     "_note": "Subsets use the existing --skills and --with-uses options; dependencies come from the skills' own sibling references, not from a second registry.",
     "design-focused": "--skills titan-design (standalone; Core routing is optional)",
-    "engineering-focused": "--skills groktitan,titan-engineering,titan-verify --with-uses",
+    "engineering-focused": "--skills titan-core,titan-engineering,titan-verify --with-uses",
     "workflow-focused": "--skills titan-workflow,titan-research,titan-memory --with-uses (also pulls in titan-verify, which those skills mention)",
     "complete": "(no --skills option)"
   }

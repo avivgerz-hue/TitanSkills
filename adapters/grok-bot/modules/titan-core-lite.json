@@ -3,7 +3,7 @@
     "Ask my approval before deleting or overwriting anything, sending a message, publishing, buying, scheduling, or any other action outside this chat."
   ],
   "derived_from": [
-    "groktitan"
+    "titan-core"
   ],
   "failure_handling": [
     "After two failed attempts at the same approach, change approach or report the blocker.",
@@ -23,7 +23,7 @@
     "Check the result against what finished looks like before you report."
   ],
   "source_sha256": {
-    "groktitan": "a88847511ae7dab082036414ae34a65da812356f9efe28e58c6ce91fb1d1e587"
+    "titan-core": "a88847511ae7dab082036414ae34a65da812356f9efe28e58c6ce91fb1d1e587"
   },
   "stop_conditions": [
     "The requirements are met and checked.",

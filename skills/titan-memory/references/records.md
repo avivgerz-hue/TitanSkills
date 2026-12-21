@@ -4,7 +4,7 @@ Read this before you write, validate, review or export a memory file.
 
 ## 1. Where it lives
 
-Only where the user agreed. A common choice is `.groktitan/memory.json` in the
+Only where the user agreed. A common choice is `.titan-core/memory.json` in the
 project root, committed or ignored as the user prefers. Record the approval in
 the file's `persistence` block. One file per project; no global memory.
 
@@ -17,7 +17,7 @@ or 256 KiB).
 {
   "schema": "groktitan-memory/1",
   "project": "invoice-tool",
-  "persistence": {"approved_by": "user", "approved_on": "2026-12-01", "location": ".groktitan/memory.json"},
+  "persistence": {"approved_by": "user", "approved_on": "2026-12-01", "location": ".titan-core/memory.json"},
   "entries": [
     {
       "id": "D1",

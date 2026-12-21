@@ -43,12 +43,12 @@ B1, …) refer to [`research/evidence-and-methodology.md`](research/evidence-and
 
 - **Context:** A1 (focused skills with 2–3 modules beat comprehensive docs), A3 (skills
   are sometimes not loaded), and each extra skill adds an always-loaded description.
-- **Decision:** One skill, `groktitan`. Flux and the Verify contract are merged into Core.
+- **Decision:** One skill, `titan-core`. Flux and the Verify contract are merged into Core.
   Design and Engineering become reference packs that the router loads by relative path.
   Research and Product merge into a "decide" pack. Memory is a plain-file convention.
   Workflow is a Grok Bot adaptation.
 - **Alternatives:** Nine independent skills (as proposed); two skills (core plus design).
-- **Trade-offs:** Less granular `/titan-design` invocation. Users can say "groktitan design
+- **Trade-offs:** Less granular `/titan-design` invocation. Users can say "titan-core design
   …". Re-evaluate with evals in M3; export standalone skills only if measured better.
 - **Status:** Accepted, provisional on M3 evidence.
 
@@ -104,7 +104,7 @@ B1, …) refer to [`research/evidence-and-methodology.md`](research/evidence-and
 ## ADR-011: The capability registry is the source of truth
 
 - **Context:** Routing rules written only in prose drift, and can't be checked.
-- **Decision:** `skills/groktitan/registry.json` defines capabilities, categories,
+- **Decision:** `skills/titan-core/registry.json` defines capabilities, categories,
   conditions, checks and platforms. `tools/titan_registry.py` validates it
   (including dependency cycles). Tests require the routing tables in `SKILL.md`
   and `references/routing.md` to match it exactly. Planned capabilities are
@@ -137,7 +137,7 @@ B1, …) refer to [`research/evidence-and-methodology.md`](research/evidence-and
 
 ## ADR-014: Titan Design ships as a sibling skill routed by Core
 
-- **Context:** ADR-004 put capability detail in `skills/groktitan/references/`.
+- **Context:** ADR-004 put capability detail in `skills/titan-core/references/`.
   Design needs about 11 references plus structured data and scripts. Nesting them
   under `references/design/` breaks the one-level-deep reference rule that
   `validate_skills.py --strict-spec` enforces, and it would make a design-only
@@ -191,8 +191,8 @@ B1, …) refer to [`research/evidence-and-methodology.md`](research/evidence-and
   governors.
 - **Decision:** Registry references may be qualified as `<skill>:<path>`. The
   `verify` capability points at `titan-verify` but lists
-  `groktitan:references/quality-governor.md` and
-  `groktitan:references/completion-report.md`, so Core keeps check selection,
+  `titan-core:references/quality-governor.md` and
+  `titan-core:references/completion-report.md`, so Core keeps check selection,
   statuses and stopping rules, and Verify supplies methods only. The validator
   checks the skill id and the relative path (no `..`, no absolute path) and that the
   file exists. The router shows Core files unprefixed and sibling files as

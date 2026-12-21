@@ -449,7 +449,7 @@ def page_home(d: dict) -> str:
         <li><span class="num">1</span><span><strong>Preview.</strong> Nothing is written.</span></li>
         <li><span class="num">2</span><span><strong>Apply</strong> with <code>--apply</code>, on purpose.</span></li>
         <li><span class="num">3</span><span><strong>Check</strong> with the read-only doctor.</span></li>
-        <li><span class="num">4</span><span><strong>Ask Grok</strong> to list its skills, or invoke <code>/groktitan</code>.</span></li>
+        <li><span class="num">4</span><span><strong>Ask Grok</strong> to list its skills, or invoke <code>/titan-core</code>.</span></li>
       </ol>
       <div class="actions"><a class="button button-primary shine" href="usage.html">Read the how-to guide</a><a class="button" href="install.html">Choose your environment</a></div>
     </div>
@@ -539,7 +539,7 @@ def quickstart(d: dict, repo: str) -> str:
              "Grok Build loads project skills from <code>.grok/skills/</code> in the folder you start it from, so start it inside your project. "
              "<code>grok</code> is Grok Build&rsquo;s terminal command; TitanSkills does not install it."),
             ("Ask Grok", '<p class="say"><q>List your skills.</q></p>',
-             "Or invoke <code>/groktitan</code>. Then ask for real work in your own words."),
+             "Or invoke <code>/titan-core</code>. Then ask for real work in your own words."),
         ]
         lis = "".join(f'<li><span class="minute-n">{k}</span><h3>{e(t)}</h3>{body}<p>{note}</p></li>' for k, (t, body, note) in enumerate(steps, 1))
         extra = ('<p class="fineprint">If <code>python</code> is not found, try <code>py</code>.</p>') if key == "win" else ""
@@ -683,13 +683,13 @@ ARCH_NODES = [
      "tools/route.py"),
     ("core", "Titan Core", "core",
      "Frames the task, recommends a strategy and an execution profile, selects capabilities and checks, sets stopping conditions and writes the completion report.",
-     "skills/groktitan/SKILL.md"),
+     "skills/titan-core/SKILL.md"),
     ("profile", "Execution profile", "core",
      "ECO, BALANCED or APEX: a behavioural policy for planning depth, references and refinement passes (0, 1 or 2). Not a model setting.",
      "docs/execution-profiles.md"),
     ("specialists", "Specialists", "spec",
      "Design, Engineering, Verify, Research, Product, Flux, Memory and Workflow. Only those the route selects are loaded; their mode tables point to a few references each.",
-     "skills/groktitan/registry.json"),
+     "skills/titan-core/registry.json"),
     ("references", "References", "res",
      "Detail lives one level deep in references/. Routes load some up front and offer the rest on demand; the context lab shows which.",
      "tools/context_plan.py"),
@@ -773,7 +773,7 @@ def page_capabilities(d: dict) -> str:
   <p class="kicker">Capabilities</p>
   <h1>Specialist intelligence, loaded by need</h1>
   <p class="lede">Nine skills, all implemented. Each one states when it activates, when it stays out, what it produces, how it is
-  verified and what it cannot do. This page is generated from <code>skills/groktitan/registry.json</code>.</p>
+  verified and what it cannot do. This page is generated from <code>skills/titan-core/registry.json</code>.</p>
 </div></section>
 
 <section class="band" aria-labelledby="explorer"><div class="wrap">
@@ -1003,7 +1003,7 @@ def page_install(d: dict) -> str:
     scopes = [s.strip() for s in d["guide"]["distributions"]["skills"]["scopes"].split(",")]
     sel = d["wd"]["selective_installs"]
     sets = [("complete", "Complete framework (all nine skills)", ""), ("design-focused", "Design only", "--skills titan-design"),
-            ("engineering-focused", "Engineering set", "--skills groktitan,titan-engineering,titan-verify --with-uses"),
+            ("engineering-focused", "Engineering set", "--skills titan-core,titan-engineering,titan-verify --with-uses"),
             ("workflow-focused", "Workflow set", "--skills titan-workflow,titan-research,titan-memory --with-uses")]
     for key, _label, flags in sets[1:]:
         if not sel[key].startswith(flags):

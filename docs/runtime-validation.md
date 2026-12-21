@@ -25,7 +25,7 @@ All tests use a throwaway project with a trivial task. Install first with `insta
 |---|---|---|---|---|---|
 | S1 | Terminal | `.grok/skills/` project install is listed by the host's skill listing / `grok inspect` | listing output | skill absent | 0 |
 | S2 | Terminal | `~/.agents/skills` user install is discovered (use a disposable `$HOME`) | listing output | absent or duplicate | 0 |
-| S3 | Terminal | manual invocation of `groktitan` on a one-line task | transcript | skill not loaded | 1 |
+| S3 | Terminal | manual invocation of `titan-core` on a one-line task | transcript | skill not loaded | 1 |
 | S4 | Terminal | automatic invocation on a design request, no skill named | transcript | not loaded | 1 |
 | S5 | Terminal | cross-skill helper: `titan-engineering` runs `../titan-verify/scripts/artifacts.py` from the installed copy | script output | path unresolved | 2 |
 | S6 | Terminal | native plugin via `--plugin-dir`: commands listed, `/titan-eco` runs | listing + transcript | not listed | 1 |

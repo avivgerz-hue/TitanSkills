@@ -321,7 +321,7 @@ class DocumentationAccuracy(unittest.TestCase):
 
     def test_selective_install_examples_resolve_to_complete_sets(self):
         examples = {"titan-design": ["titan-design"],
-                    "groktitan,titan-engineering,titan-verify": ["groktitan", "titan-engineering", "titan-verify"],
+                    "titan-core,titan-engineering,titan-verify": ["titan-core", "titan-engineering", "titan-verify"],
                     "titan-workflow,titan-research,titan-memory": ["titan-memory", "titan-research", "titan-verify", "titan-workflow"]}
         for wanted, expected in examples.items():
             source, _, names, _ = install.load_source(None, wanted.split(","), True)
@@ -355,7 +355,7 @@ class InstallExperience(unittest.TestCase):
         self._t = tempfile.TemporaryDirectory()
         self.base = Path(self._t.name)
         self.dest = self.base / "proj" / ".agents" / "skills"
-        self.common = ["--dest", str(self.dest), "--skills", "groktitan,titan-product"]
+        self.common = ["--dest", str(self.dest), "--skills", "titan-core,titan-product"]
 
     def tearDown(self):
         self._t.cleanup()
@@ -371,7 +371,7 @@ class InstallExperience(unittest.TestCase):
         self.assertFalse(self.dest.exists())
         self.assertIn("Preview only: nothing was written.", out)
         self.assertIn("To apply exactly this: python3 tools/install.py install --dest", out)
-        self.assertIn("--skills groktitan,titan-product", out)
+        self.assertIn("--skills titan-core,titan-product", out)
         self.assertTrue(out.rstrip().endswith("--apply"))
         self.assertNotIn("Re-run with --apply", out)
 
@@ -391,7 +391,7 @@ class InstallExperience(unittest.TestCase):
             self.assertIn("Next: python tools/doctor.py check --dest", out)
 
     def test_large_previews_are_summarised_per_skill(self):
-        _, out, _ = cli(install.main, ["plan", "--dest", str(self.dest), "--skills", "groktitan,titan-design,titan-product"])
+        _, out, _ = cli(install.main, ["plan", "--dest", str(self.dest), "--skills", "titan-core,titan-design,titan-product"])
         self.assertIn("create by skill:", out)
         self.assertIn("titan-design (", out)
 
@@ -409,7 +409,7 @@ class InstallExperience(unittest.TestCase):
         out = self.install()
         self.assertIn("Applied.", out)
         self.assertIn("tools/doctor.py check --dest", out)
-        self.assertIn("cannot tell whether Grok lists the skills", out)
+        self.assertIn("it checks the files, not what your agent lists", out)
 
     def test_a_modified_file_is_explained_and_preserved(self):
         self.install()
@@ -466,7 +466,7 @@ class InstallExperience(unittest.TestCase):
         self.assertIn("Files you changed were kept on purpose", out)
         self.assertTrue(edited.is_file())
         self.assertEqual(unrelated.read_text(encoding="utf-8"), "keep me\n")
-        self.assertFalse((self.dest / "groktitan").exists())
+        self.assertFalse((self.dest / "titan-core").exists())
 
     def test_corrupt_manifest_and_stale_lock_give_clear_errors_without_changes(self):
         self.install()
@@ -486,7 +486,7 @@ class DoctorExperience(unittest.TestCase):
     def setUp(self):
         self._t = tempfile.TemporaryDirectory()
         self.dest = Path(self._t.name) / "skills"
-        rc, _, err = cli(install.main, ["install", "--dest", str(self.dest), "--skills", "groktitan,titan-product", "--apply"])
+        rc, _, err = cli(install.main, ["install", "--dest", str(self.dest), "--skills", "titan-core,titan-product", "--apply"])
         self.assertEqual(rc, 0, err)
 
     def tearDown(self):
@@ -553,7 +553,7 @@ class Portability(unittest.TestCase):
     def test_windows_unsafe_names_are_detected(self):
         probs = cl.portable_path_problems(["skills/a/ok.md", "skills/con.txt", "skills/x/AUX", "skills/a:b.md", "skills/trail.", "skills/q?.md"])
         self.assertEqual(len(probs), 5, probs)
-        self.assertEqual(cl.portable_path_problems(["skills/groktitan/SKILL.md", "docs/a b/ü.md"]), [])
+        self.assertEqual(cl.portable_path_problems(["skills/titan-core/SKILL.md", "docs/a b/ü.md"]), [])
 
     def test_case_colliding_package_names_are_rejected(self):
         with tempfile.TemporaryDirectory() as t:

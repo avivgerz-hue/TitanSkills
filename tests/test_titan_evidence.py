@@ -108,7 +108,7 @@ class CatalogV2(unittest.TestCase):
     def test_task_prompts_contain_no_framework_hints(self):
         for bid in ("design-j-lending-desk", "eng-l-batch-import-recovery", "eng-m-dependency-compat"):
             text = (BENCH / "tasks" / bid / "task.md").read_text(encoding="utf-8").lower()
-            for hint in ("groktitan", "titan", "skill", "acceptance/", "reference/"):
+            for hint in ("titan-core", "titan", "skill", "acceptance/", "reference/"):
                 self.assertNotIn(hint, text, bid)
 
     def test_no_benchmark_directory_is_hidden_by_gitignore(self):
@@ -513,7 +513,7 @@ class AblationConfigs(unittest.TestCase):
         doc["configurations"][4]["disable_host_rules"] = True
         self.assertTrue(has(ablation.config_errors(doc), "may not remove host safety"))
         doc = copy.deepcopy(ablation.load_configs())
-        doc["configurations"][7]["omit_references"] = ["groktitan/references/nope.md"]
+        doc["configurations"][7]["omit_references"] = ["titan-core/references/nope.md"]
         self.assertTrue(has(ablation.config_errors(doc), "does not exist"))
 
     def cell(self, cfg, route):
@@ -541,7 +541,7 @@ class AblationConfigs(unittest.TestCase):
         self.assertTrue(h["omitted_references"])
 
     def test_core_only_has_no_specialist_files(self):
-        self.assertEqual(self.cell("B", "apex-complete-app")["enabled_skills"], ["groktitan"])
+        self.assertEqual(self.cell("B", "apex-complete-app")["enabled_skills"], ["titan-core"])
 
 
 class ReproducibilityAndPackaging(unittest.TestCase):
@@ -573,7 +573,8 @@ class ReproducibilityAndPackaging(unittest.TestCase):
     def test_skill_entry_points_did_not_change_context_in_m10(self):
         base = json.loads((observatory.HISTORY / "snapshot-m09.json").read_text(encoding="utf-8"))
         now = observatory.snapshot(local_eval.collect(include_slow=False), ROOT, "t")
-        for name, v in base["skills"].items():
+        for old, v in base["skills"].items():
+            name = "titan-core" if old == "groktitan" else old  # the core skill was renamed after the M09 snapshot
             self.assertLessEqual(now["skills"][name]["skill_md_chars"], v["skill_md_chars"], name)
             self.assertEqual(now["skills"][name]["references"], v["references"], name)
 

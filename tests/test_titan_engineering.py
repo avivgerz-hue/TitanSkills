@@ -32,10 +32,10 @@ import repo_inventory as ri  # noqa: E402
 import route  # noqa: E402
 import titan_registry as tr  # noqa: E402
 
-REG = json.loads((SKILLS / "groktitan" / "registry.json").read_text(encoding="utf-8"))
+REG = json.loads((SKILLS / "titan-core" / "registry.json").read_text(encoding="utf-8"))
 NEW_SKILLS = ("titan-engineering", "titan-verify", "titan-research", "titan-product",
               "titan-flux", "titan-memory", "titan-workflow")
-ALL_SKILLS = ("groktitan", "titan-design") + NEW_SKILLS
+ALL_SKILLS = ("titan-core", "titan-design") + NEW_SKILLS
 SCRIPTS = [SKILLS / "titan-verify" / "scripts" / "artifacts.py",
            SKILLS / "titan-engineering" / "scripts" / "repo_inventory.py",
            SKILLS / "titan-flux" / "scripts" / "compact_output.py",
@@ -64,20 +64,20 @@ class RegistryIntegration(unittest.TestCase):
 
     def test_governor_stays_in_core(self):
         refs = tr.capability_map(REG)["verify"]["references"]
-        self.assertIn("groktitan:references/quality-governor.md", refs)
-        self.assertTrue((SKILLS / "groktitan" / "references" / "quality-governor.md").is_file())
+        self.assertIn("titan-core:references/quality-governor.md", refs)
+        self.assertTrue((SKILLS / "titan-core" / "references" / "quality-governor.md").is_file())
         self.assertFalse(list((SKILLS / "titan-verify").rglob("quality-governor*")),
                          "no parallel governor in titan-verify")
 
     def _errors(self, mutate) -> list[str]:
         reg = copy.deepcopy(REG)
         mutate(tr.capability_map(reg)["verify"])
-        return tr.validate(reg, SKILLS / "groktitan")
+        return tr.validate(reg, SKILLS / "titan-core")
 
     def test_qualified_references_are_validated(self):
-        self.assertEqual(tr.validate(REG, SKILLS / "groktitan"), [])
-        for bad in ("groktitan:references/missing.md", "Bad Skill:SKILL.md", "groktitan:../etc/passwd",
-                    "groktitan:/etc/passwd", 7):
+        self.assertEqual(tr.validate(REG, SKILLS / "titan-core"), [])
+        for bad in ("titan-core:references/missing.md", "Bad Skill:SKILL.md", "titan-core:../etc/passwd",
+                    "titan-core:/etc/passwd", 7):
             with self.subTest(ref=bad):
                 errs = self._errors(lambda c: c["references"].append(bad))
                 self.assertTrue(errs, bad)
@@ -104,15 +104,15 @@ class ReferenceProfiles(unittest.TestCase):
 
     def test_on_demand_reference_profile_is_valid_and_never_loads(self):
         cap = tr.capability_map(REG)["verify"]
-        self.assertEqual(tr.ref_min_profile(cap, "groktitan:references/quality-governor.md"), tr.ON_DEMAND)
+        self.assertEqual(tr.ref_min_profile(cap, "titan-core:references/quality-governor.md"), tr.ON_DEMAND)
         for prof in tr.PROFILES:
-            self.assertFalse(tr.loads_up_front(cap, "groktitan:references/quality-governor.md", prof))
+            self.assertFalse(tr.loads_up_front(cap, "titan-core:references/quality-governor.md", prof))
 
     def test_reference_profiles_validated(self):
         for bad in ({"missing.md": "apex"}, {"SKILL.md": "turbo"}, {"SKILL.md": "balanced"}):
             reg = copy.deepcopy(REG)
             tr.capability_map(reg)["verify"]["reference_profiles"] = bad
-            self.assertTrue(tr.validate(reg, SKILLS / "groktitan"), bad)
+            self.assertTrue(tr.validate(reg, SKILLS / "titan-core"), bad)
 
 
 class Routing(unittest.TestCase):

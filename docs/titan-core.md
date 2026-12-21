@@ -8,7 +8,7 @@ It has two halves. Keep them apart when you read claims about it:
 
 | Half | What it is | Where | How it is verified |
 |---|---|---|---|
-| **Behavioural instructions** | Text the host agent reads and follows | `skills/groktitan/SKILL.md`, `references/*.md` | Consistency tests against the registry (deterministic). Whether an agent *follows* them is **not yet verified** (live evals pending, see `benchmark-methodology.md`) |
+| **Behavioural instructions** | Text the host agent reads and follows | `skills/titan-core/SKILL.md`, `references/*.md` | Consistency tests against the registry (deterministic). Whether an agent *follows* them is **not yet verified** (live evals pending, see `benchmark-methodology.md`) |
 | **Deterministic software** | Standard-library Python tools | `tools/*.py` | Unit tests (`tests/`), including 38 simulated routing fixtures |
 
 ## Execution loop
@@ -57,7 +57,7 @@ registry.
   low, ask when the choice is costly or about the user's preferences. Never
   invent facts.
 
-Full table: `skills/groktitan/references/recovery.md`.
+Full table: `skills/titan-core/references/recovery.md`.
 
 ## Resource-aware execution
 

@@ -396,12 +396,12 @@ def render_plan(plan: Plan, apply: bool, on_conflict: str, next_cmd: str = "") -
     if plan.conflicts:
         lines.append(f"{len(plan.conflicts)} conflict(s): " + ("will be handled with --on-conflict " + on_conflict
                      if on_conflict != "abort" else "re-run with --on-conflict skip (leave them) or overwrite (back up, then replace)"))
-    lines.append("Known limits: static install only; whether the host discovers or follows these skills is not checked here.")
+    lines.append("Known limits: the installer copies files only; it does not change your agent's settings.")
     if apply:
         lines.append("Applied.")
         if plan.action != "uninstall":
             lines.append(f"Next: {python_cmd()} tools/doctor.py check --dest {quote_arg(str(plan.dest))}"
-                         "  (a file check only; it cannot tell whether Grok lists the skills).")
+                         "  (a file check only; it checks the files, not what your agent lists).")
     else:
         lines.append("Preview only: nothing was written.")
         if next_cmd:

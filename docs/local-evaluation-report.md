@@ -21,7 +21,7 @@ Inventory: 9 skills; registry 9 capabilities {'implemented': 9}; 38 routing fixt
 
 | Skill | SKILL.md chars | words | est_tokens | references | reference chars | scripts |
 |---|---|---|---|---|---|---|
-| groktitan | 8822 | 1324 | 2206 | 7 | 30717 | 0 |
+| titan-core | 8822 | 1324 | 2206 | 7 | 30717 | 0 |
 | titan-design | 8174 | 1205 | 2044 | 12 | 41997 | 5 |
 | titan-engineering | 7842 | 1205 | 1960 | 11 | 37457 | 3 |
 | titan-flux | 4660 | 779 | 1165 | 3 | 9391 | 1 |
@@ -68,14 +68,14 @@ Largest contributing files per route:
 
 | Route | Largest files (est_tokens) |
 |---|---|
-| eco-small-correction | groktitan/SKILL.md (2000) |
-| eco-small-bugfix | groktitan/SKILL.md (2000) |
-| balanced-feature | groktitan/SKILL.md (2000); titan-engineering/SKILL.md (1765); titan-engineering/references/implementation.md (800) |
-| balanced-bugfix | groktitan/SKILL.md (2000); titan-engineering/SKILL.md (1765); titan-engineering/references/debugging.md (1119) |
-| balanced-research | groktitan/SKILL.md (2000); titan-research/SKILL.md (1266); titan-workflow/SKILL.md (948) |
-| balanced-document | groktitan/SKILL.md (2000); titan-workflow/SKILL.md (948); titan-workflow/references/documents.md (703) |
-| apex-premium-website | groktitan/SKILL.md (2000); titan-design/SKILL.md (1848); titan-engineering/SKILL.md (1765) |
-| apex-complete-app | groktitan/SKILL.md (2000); titan-design/SKILL.md (1848); titan-engineering/SKILL.md (1765) |
+| eco-small-correction | titan-core/SKILL.md (2000) |
+| eco-small-bugfix | titan-core/SKILL.md (2000) |
+| balanced-feature | titan-core/SKILL.md (2000); titan-engineering/SKILL.md (1765); titan-engineering/references/implementation.md (800) |
+| balanced-bugfix | titan-core/SKILL.md (2000); titan-engineering/SKILL.md (1765); titan-engineering/references/debugging.md (1119) |
+| balanced-research | titan-core/SKILL.md (2000); titan-research/SKILL.md (1266); titan-workflow/SKILL.md (948) |
+| balanced-document | titan-core/SKILL.md (2000); titan-workflow/SKILL.md (948); titan-workflow/references/documents.md (703) |
+| apex-premium-website | titan-core/SKILL.md (2000); titan-design/SKILL.md (1848); titan-engineering/SKILL.md (1765) |
+| apex-complete-app | titan-core/SKILL.md (2000); titan-design/SKILL.md (1848); titan-engineering/SKILL.md (1765) |
 
 Provider-reported tokens: NOT MEASURED (unavailable). Subscription usage: NOT MEASURED. Real tokenizer counts: NOT MEASURED (no compatible local tokenizer is shipped).
 

@@ -21,7 +21,7 @@ from pathlib import Path
 
 MAX_FILES = 400
 MAX_BYTES = 512 * 1024
-MENTION = re.compile(r"(?<![\w/.-])((?:\.\./titan-[a-z]+/|\.\./groktitan/)?references/[A-Za-z0-9_.-]+\.md)")
+MENTION = re.compile(r"(?<![\w/.-])((?:\.\./titan-[a-z]+/|\.\./titan-core/)?references/[A-Za-z0-9_.-]+\.md)")
 
 
 def build(skills: Path) -> dict:

@@ -22,7 +22,7 @@ skills/<name>/
 
 ## Progressive disclosure
 
-Put detail in `references/` and tell the agent exactly **when** to read each file ("read `references/accessibility.md` when contrast or focus is in question"). A specialist's mode table in `SKILL.md` must match its `data/reference-index.json` (a test checks it), and the routing tables in Core's `SKILL.md` and `references/routing.md` must match `skills/groktitan/registry.json`, which is the source of truth for capability status (ADR-011). ECO loads almost nothing beyond `SKILL.md`; heavier profiles add files, never the reverse.
+Put detail in `references/` and tell the agent exactly **when** to read each file ("read `references/accessibility.md` when contrast or focus is in question"). A specialist's mode table in `SKILL.md` must match its `data/reference-index.json` (a test checks it), and the routing tables in Core's `SKILL.md` and `references/routing.md` must match `skills/titan-core/registry.json`, which is the source of truth for capability status (ADR-011). ECO loads almost nothing beyond `SKILL.md`; heavier profiles add files, never the reverse.
 
 ## One owner per policy
 

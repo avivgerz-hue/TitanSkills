@@ -78,7 +78,7 @@
     },
     {
       "id": "manual-invocation",
-      "label": "Manual invocation (/groktitan)",
+      "label": "Manual invocation (/titan-core)",
       "titan": "yes",
       "terminal": {
         "status": "DOCUMENTED",

@@ -7,7 +7,7 @@ owners. This page is the map.
 
 | Concern | Owner | Others |
 |---|---|---|
-| Task category, profile, capability selection, required checks, completion statuses, stopping rules | Titan Core (`groktitan`) | Read the route; don't redefine profiles |
+| Task category, profile, capability selection, required checks, completion statuses, stopping rules | Titan Core (`titan-core`) | Read the route; don't redefine profiles |
 | Scope, audience, priorities, journeys | Titan Product | Design and Engineering read the brief |
 | Visual and interaction quality, art direction, design critique | Titan Design | Verify checks design gates using Design's tools |
 | Repository understanding, architecture, implementation, debugging, refactoring, performance, production readiness | Titan Engineering | |
@@ -19,7 +19,7 @@ owners. This page is the map.
 
 Core keeps orchestration. There is no second governor: the `verify` capability
 lists Core's `quality-governor.md` and `completion-report.md` (qualified
-`groktitan:` references, ADR-017), on demand since M05 (ADR-020), together with
+`titan-core:` references, ADR-017), on demand since M05 (ADR-020), together with
 the Verify skill's methods.
 
 ## Shared artifacts (single source of truth)
@@ -33,7 +33,7 @@ the Verify skill's methods.
 | Architecture decision | Engineering | `titan-engineering/references/architecture.md` | `artifacts.py adr` |
 | Debugging record | Engineering | `titan-engineering/references/debugging.md` | `artifacts.py debug` |
 | Research record | Research | `titan-research/references/records.md` | `artifacts.py research` |
-| Completion record | Core | `groktitan/references/completion-report.md` | `tools/validate_record.py` |
+| Completion record | Core | `titan-core/references/completion-report.md` | `tools/validate_record.py` |
 | Memory file | Memory (only with the user's agreement) | `titan-memory/references/records.md` | `memory.py validate` |
 | Handoff | Memory | `titan-memory/references/handoff.md` | `memory.py handoff` drafts it |
 | Task plan, requirements, hand-off, strategy change, state model (M08) | Core / Verify / Engineering by topic | `titan-verify/references/traceability.md` | `artifacts.py` kinds |

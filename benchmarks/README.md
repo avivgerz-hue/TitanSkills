@@ -15,5 +15,5 @@ Methodology: [../docs/benchmark-methodology.md](../docs/benchmark-methodology.md
 The harness that runs acceptance suites is not a sandbox; see
 [../docs/engineering-benchmarks.md](../docs/engineering-benchmarks.md#harness-security).
 
-The skill's quick eval cases live in `skills/groktitan/evals/` (claude-plugin-eval
+The skill's quick eval cases live in `skills/titan-core/evals/` (claude-plugin-eval
 layout). They are development checks, not the paired Grok benchmark.

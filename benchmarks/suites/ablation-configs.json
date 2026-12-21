@@ -17,7 +17,7 @@
   {"id": "G", "name": "Complete GrokTitan, phase-aware loading", "skills": "all", "loading": "phase", "omit_references": [],
    "guidance": "files are read when their phase begins (route.py --phases)", "limitations": ["a host that keeps earlier phases in context does not free anything; whether phase-gated reading changes host loading is unverified (IR-19)"]},
   {"id": "H", "name": "Complete GrokTitan without selected advanced references", "skills": "all", "loading": "route",
-   "omit_references": ["groktitan/references/strategy.md", "titan-design/references/advanced.md", "titan-engineering/references/reliability.md", "titan-verify/references/traceability.md"],
+   "omit_references": ["titan-core/references/strategy.md", "titan-design/references/advanced.md", "titan-engineering/references/reliability.md", "titan-verify/references/traceability.md"],
    "guidance": "all behaviour except the M08 advanced references", "limitations": ["a modified copy: record it as arm titan-variant with its checksum"]}
  ]
 }

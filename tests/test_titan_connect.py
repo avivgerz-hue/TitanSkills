@@ -66,7 +66,7 @@ class Config(unittest.TestCase):
         self.assertTrue(cl.validate_agent_plugin_manifest([]))
 
     def test_native_manifest_validator(self):
-        self.assertEqual(cl.validate_native_plugin_manifest({"name": "groktitan", "skills": "./skills/"}), [])
+        self.assertEqual(cl.validate_native_plugin_manifest({"name": "titan-core", "skills": "./skills/"}), [])
         self.assertTrue(cl.validate_native_plugin_manifest({"name": "a", "skills": "../escape"}))
         self.assertTrue(cl.validate_native_plugin_manifest({"name": "a", "skills": "/abs"}))
         self.assertTrue(cl.validate_native_plugin_manifest({"name": "A"}))
@@ -141,8 +141,8 @@ class Packaging(unittest.TestCase):
     def test_marketplace_package_lists_the_native_plugin(self):
         out = build_to(self.base / "mkt", "marketplace")
         doc = json.loads((out / ".cursor-plugin" / "marketplace.json").read_text())
-        self.assertEqual([p["name"] for p in doc["plugins"]], ["groktitan"])
-        self.assertTrue((out / "groktitan" / ".cursor-plugin" / "plugin.json").is_file())
+        self.assertEqual([p["name"] for p in doc["plugins"]], ["titan-core"])
+        self.assertTrue((out / "titan-core" / ".cursor-plugin" / "plugin.json").is_file())
         errs = cl.validate_marketplace_manifest(doc, lambda s: False)
         self.assertTrue(errs, "a source with no plugin manifest must be rejected")
 
@@ -155,7 +155,7 @@ class Packaging(unittest.TestCase):
 
     def test_tampering_is_detected(self):
         out = build_to(self.base / "tamper", "agent-plugin")
-        (out / "skills" / "groktitan" / "SKILL.md").write_text("changed", encoding="utf-8")
+        (out / "skills" / "titan-core" / "SKILL.md").write_text("changed", encoding="utf-8")
         (out / "skills" / "extra.txt").write_text("x", encoding="utf-8")
         (out / "skills" / "titan-flux" / "SKILL.md").unlink()
         errs, _ = package.validate_package(out)
@@ -167,7 +167,7 @@ class Packaging(unittest.TestCase):
     def test_two_manifests_in_one_root_are_rejected(self):
         out = build_to(self.base / "both", "native-plugin")
         (out / "plugin.json").write_text(json.dumps({"$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
-                                                      "name": "groktitan"}), encoding="utf-8")
+                                                      "name": "titan-core"}), encoding="utf-8")
         inv = json.loads((out / cl.INVENTORY_NAME).read_text())
         inv["files"].append({"path": "plugin.json", "sha256": cl.sha256_file(out / "plugin.json"), "size": 1})
         (out / cl.INVENTORY_NAME).write_text(json.dumps(inv), encoding="utf-8")
@@ -301,10 +301,10 @@ class Installer(unittest.TestCase):
         self.assertEqual(rc, 0, err)
         rc, out, _ = self.inst("verify")
         self.assertEqual(rc, 0)
-        self.assertIn("groktitan", out)
+        self.assertIn("titan-core", out)
         rc, out, _ = self.inst("list", "--json")
         self.assertEqual(json.loads(out)["installed"], True)
-        self.assertFalse(any(f.startswith("groktitan/evals") for f in self.files()))
+        self.assertFalse(any(f.startswith("titan-core/evals") for f in self.files()))
         manifest = json.loads((self.dest / cl.MANIFEST_NAME).read_text())
         self.assertEqual(manifest["schema"], "groktitan-install/1")
         self.assertEqual(manifest["scope"], "agents-project")
@@ -538,7 +538,7 @@ class Installer(unittest.TestCase):
         rc, _, err = self.inst("install", "--apply", "--from", str(pkg))
         self.assertEqual(rc, 0, err)
         self.inst("uninstall", "--apply")
-        (pkg / "skills" / "groktitan" / "SKILL.md").write_text("tampered")
+        (pkg / "skills" / "titan-core" / "SKILL.md").write_text("tampered")
         rc, _, err = self.inst("install", "--apply", "--from", str(pkg))
         self.assertEqual(rc, 1)
         self.assertIn("invalid", err)
@@ -555,7 +555,7 @@ class Installer(unittest.TestCase):
         rc, out, _ = self.inst("uninstall", "--apply")
         self.assertEqual(rc, 0)
         self.assertEqual(self.files(), ["titan-flux/my-notes.md"])
-        self.assertFalse((self.dest / "groktitan").exists(), "emptied folders are pruned")
+        self.assertFalse((self.dest / "titan-core").exists(), "emptied folders are pruned")
         self.assertFalse((self.dest / cl.MANIFEST_NAME).exists())
 
     def test_no_shell_or_config_files_are_touched(self):

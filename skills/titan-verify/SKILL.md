@@ -2,9 +2,9 @@
 name: titan-verify
 description: Evidence-based verification for software, UI and data work. Use it whenever you define what "done" means, choose tests or checks, decide whether a bug is really fixed, verify an integration or journey, or are about to report work complete, even if the user only says "make sure it works". It turns requirements into observable criteria, records evidence, catches false completion claims and reports what was not verified. Skip it for questions answered from context.
 license: MIT
-compatibility: Companion to the groktitan skill (Titan Core); works alone. Optional script needs Python 3 (standard library). Uses only the host's normal tools.
+compatibility: Companion to titan-core; works alone. Optional script needs Python 3 (standard library). Uses only the host's normal tools.
 metadata:
-  project: groktitan
+  project: titanskills
   version: "0.4.0-draft"
   status: experimental
 ---
@@ -15,7 +15,7 @@ Your confidence is not evidence. Titan Verify makes "done" mean something that
 can be checked: a criterion someone could observe, a check that could fail, and a
 report that says plainly what was not checked.
 
-If Titan Core (the `groktitan` skill) is active, its check catalogue, profiles,
+If Titan Core (the `titan-core` skill) is active, its check catalogue, profiles,
 refinement budget and completion statuses apply, and this skill adds the
 methods. Without Core, use the five statuses below and BALANCED depth.
 

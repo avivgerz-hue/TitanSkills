@@ -271,7 +271,7 @@ def render(a: Audit) -> str:
 
 def main(argv: list[str] | None = None) -> int:
     parser = argparse.ArgumentParser(description="Audit a skill's context cost and hygiene.")
-    parser.add_argument("skills", nargs="*", default=[str(ROOT / "skills" / "groktitan")])
+    parser.add_argument("skills", nargs="*", default=[str(ROOT / "skills" / "titan-core")])
     parser.add_argument("--json", action="store_true")
     args = parser.parse_args(argv)
     audits = []

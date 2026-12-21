@@ -1,6 +1,6 @@
 # Quality governor
 
-The agent-facing rules are in `skills/groktitan/references/quality-governor.md`.
+The agent-facing rules are in `skills/titan-core/references/quality-governor.md`.
 This page records the design and its enforcement.
 
 ## Principles

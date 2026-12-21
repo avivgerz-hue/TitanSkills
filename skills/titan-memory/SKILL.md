@@ -2,9 +2,9 @@
 name: titan-memory
 description: Compact, local, user-approved project memory and session handoffs. Use it when work spans several sessions and the user wants notes kept, when you resume a project and need its decisions, constraints and status without re-investigating everything, or when you prepare a handoff for another agent or person. It keeps short, sourced, dated entries, marks stale ones instead of trusting them, keeps secrets and transcripts out, and never writes files without the user's agreement.
 license: MIT
-compatibility: Companion to the groktitan skill (Titan Core); works alone. Persistent notes need a host that can write local files, and the user's approval. Optional script needs Python 3 (standard library).
+compatibility: Companion to titan-core; works alone. Persistent notes need a host that can write local files, and the user's approval. Optional script needs Python 3 (standard library).
 metadata:
-  project: groktitan
+  project: titanskills
   version: "0.5.0-draft"
   status: experimental
 ---
@@ -15,7 +15,7 @@ Memory exists so the next session doesn't rediscover what this one learned. It
 holds a few facts worth keeping, each with its source and date, and it says
 when a fact may have gone stale. It is not a transcript and not a second README.
 
-Titan Core (`groktitan`) owns profiles and statuses. Titan Verify owns what
+Titan Core (`titan-core`) owns profiles and statuses. Titan Verify owns what
 counts as verified. Titan Flux decides when re-checking is needed.
 
 ## Boundaries

@@ -7,7 +7,7 @@
   "persistence": {
    "approved_by": "user",
    "approved_on": "2026-12-01",
-   "location": ".groktitan/memory.json"
+   "location": ".titan-core/memory.json"
   },
   "entries": [
    {

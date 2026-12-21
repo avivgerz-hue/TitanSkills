@@ -1,6 +1,6 @@
 # Capability registry
 
-`skills/groktitan/registry.json` is the single source of truth for capabilities,
+`skills/titan-core/registry.json` is the single source of truth for capabilities,
 task categories, conditions, checks and platforms (ADR-011). It ships inside the
 skill folder so that tools and humans can read it. The agent itself follows the
 prose versions in `SKILL.md` and `references/routing.md`, which tests keep in
@@ -17,7 +17,7 @@ python3 tools/titan_registry.py
 | id | Status | Depends on | Notes |
 |---|---|---|---|
 | core | implemented | none | Always loaded. Entry point, loop, routing, profiles, recovery, platforms |
-| verify | implemented | none | Sibling skill `titan-verify` for methods; Core's quality governor and completion report through qualified `groktitan:` references (ADR-017); loaded from BALANCED |
+| verify | implemented | none | Sibling skill `titan-verify` for methods; Core's quality governor and completion report through qualified `titan-core:` references (ADR-017); loaded from BALANCED |
 | design | implemented | verify | Sibling skill `titan-design` (field `skill`). Loads its `SKILL.md` from ECO; the skill loads its own references by mode and facet |
 | engineering | implemented | verify | Sibling skill `titan-engineering`; loads its references by mode and facet |
 | flux | implemented | none | Sibling skill `titan-flux`; staged loading, output compaction, reuse. Core keeps the lean-work rules |
@@ -39,7 +39,7 @@ that folder. The router reports them as `<skill>/<path>`, for example
 
 A reference may be **qualified** as `<skill>:<path>` to point into another skill
 folder (ADR-017). `verify` uses this to load Core's governor
-(`groktitan:references/quality-governor.md`) alongside `titan-verify/SKILL.md`.
+(`titan-core:references/quality-governor.md`) alongside `titan-verify/SKILL.md`.
 The validator checks that the skill id is well formed, that the path is relative
 without `..`, and that the file exists. The router shows Core files unprefixed
 and other skills' files as `<skill>/<path>`.

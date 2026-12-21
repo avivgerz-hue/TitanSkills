@@ -15,7 +15,7 @@
       "excluded": []
     },
     "skills_installed": [
-      "groktitan",
+      "titan-core",
       "titan-design",
       "titan-engineering",
       "titan-flux",
@@ -27,34 +27,34 @@
     ],
     "required": [
       {
-        "file": "groktitan/SKILL.md",
+        "file": "titan-core/SKILL.md",
         "reason": "Core entry point (always loaded on activation)",
         "est_tokens": 1998
       }
     ],
     "deferred": [
       {
-        "file": "groktitan/references/routing.md",
+        "file": "titan-core/references/routing.md",
         "reason": "route offers this on demand",
         "est_tokens": 1655
       },
       {
-        "file": "groktitan/references/profiles.md",
+        "file": "titan-core/references/profiles.md",
         "reason": "route offers this on demand",
         "est_tokens": 1083
       },
       {
-        "file": "groktitan/references/recovery.md",
+        "file": "titan-core/references/recovery.md",
         "reason": "route offers this on demand",
         "est_tokens": 740
       },
       {
-        "file": "groktitan/references/platforms.md",
+        "file": "titan-core/references/platforms.md",
         "reason": "route offers this on demand",
         "est_tokens": 716
       },
       {
-        "file": "groktitan/references/strategy.md",
+        "file": "titan-core/references/strategy.md",
         "reason": "route offers this on demand",
         "est_tokens": 1586
       },
@@ -64,12 +64,12 @@
         "est_tokens": 1765
       },
       {
-        "file": "groktitan/references/quality-governor.md",
+        "file": "titan-core/references/quality-governor.md",
         "reason": "route offers this on demand",
         "est_tokens": 1110
       },
       {
-        "file": "groktitan/references/completion-report.md",
+        "file": "titan-core/references/completion-report.md",
         "reason": "route offers this on demand",
         "est_tokens": 790
       },
@@ -83,14 +83,14 @@
     "unavailable": [],
     "largest": [
       {
-        "file": "groktitan/SKILL.md",
+        "file": "titan-core/SKILL.md",
         "est_tokens": 1998
       }
     ],
     "context": {
       "discovery_L0": {
-        "chars": 4422,
-        "bytes": 4422,
+        "chars": 4423,
+        "bytes": 4423,
         "words": 686,
         "est_tokens": 1106
       },
@@ -101,14 +101,14 @@
         "est_tokens": 1998
       },
       "initial": {
-        "chars": 12412,
-        "bytes": 12452,
+        "chars": 12413,
+        "bytes": 12453,
         "words": 1890,
         "est_tokens": 3104
       },
       "expanded": {
-        "chars": 56730,
-        "bytes": 56834,
+        "chars": 56733,
+        "bytes": 56837,
         "words": 8849,
         "est_tokens": 14185
       },
@@ -133,15 +133,15 @@
         },
         "largest": [
           {
-            "file": "groktitan/SKILL.md",
+            "file": "titan-core/SKILL.md",
             "est_tokens": 1998
           }
         ]
       },
       "deferred": {
         "unique_files": 9,
-        "chars": 44318,
-        "bytes": 44382,
+        "chars": 44320,
+        "bytes": 44384,
         "words": 6959,
         "est_tokens": 11081,
         "by_capability": {
@@ -156,15 +156,15 @@
             "files": 1,
             "est_tokens": 1765,
             "words": 1090,
-            "chars": 7059,
-            "bytes": 7109
+            "chars": 7060,
+            "bytes": 7110
           },
           "verify": {
             "files": 1,
             "est_tokens": 1636,
             "words": 1022,
-            "chars": 6542,
-            "bytes": 6542
+            "chars": 6543,
+            "bytes": 6543
           }
         },
         "largest": [
@@ -173,7 +173,7 @@
             "est_tokens": 1765
           },
           {
-            "file": "groktitan/references/routing.md",
+            "file": "titan-core/references/routing.md",
             "est_tokens": 1655
           },
           {
@@ -234,7 +234,7 @@
       "excluded": []
     },
     "skills_installed": [
-      "groktitan",
+      "titan-core",
       "titan-design",
       "titan-engineering",
       "titan-flux",
@@ -246,34 +246,34 @@
     ],
     "required": [
       {
-        "file": "groktitan/SKILL.md",
+        "file": "titan-core/SKILL.md",
         "reason": "Core entry point (always loaded on activation)",
         "est_tokens": 1998
       }
     ],
     "deferred": [
       {
-        "file": "groktitan/references/routing.md",
+        "file": "titan-core/references/routing.md",
         "reason": "route offers this on demand",
         "est_tokens": 1655
       },
       {
-        "file": "groktitan/references/profiles.md",
+        "file": "titan-core/references/profiles.md",
         "reason": "route offers this on demand",
         "est_tokens": 1083
       },
       {
-        "file": "groktitan/references/recovery.md",
+        "file": "titan-core/references/recovery.md",
         "reason": "route offers this on demand",
         "est_tokens": 740
       },
       {
-        "file": "groktitan/references/platforms.md",
+        "file": "titan-core/references/platforms.md",
         "reason": "route offers this on demand",
         "est_tokens": 716
       },
       {
-        "file": "groktitan/references/strategy.md",
+        "file": "titan-core/references/strategy.md",
         "reason": "route offers this on demand",
         "est_tokens": 1586
       },
@@ -283,12 +283,12 @@
         "est_tokens": 1765
       },
       {
-        "file": "groktitan/references/quality-governor.md",
+        "file": "titan-core/references/quality-governor.md",
         "reason": "route offers this on demand",
         "est_tokens": 1110
       },
       {
-        "file": "groktitan/references/completion-report.md",
+        "file": "titan-core/references/completion-report.md",
         "reason": "route offers this on demand",
         "est_tokens": 790
       },
@@ -302,14 +302,14 @@
     "unavailable": [],
     "largest": [
       {
-        "file": "groktitan/SKILL.md",
+        "file": "titan-core/SKILL.md",
         "est_tokens": 1998
       }
     ],
     "context": {
       "discovery_L0": {
-        "chars": 4422,
-        "bytes": 4422,
+        "chars": 4423,
+        "bytes": 4423,
         "words": 686,
         "est_tokens": 1106
       },
@@ -320,14 +320,14 @@
         "est_tokens": 1998
       },
       "initial": {
-        "chars": 12412,
-        "bytes": 12452,
+        "chars": 12413,
+        "bytes": 12453,
         "words": 1890,
         "est_tokens": 3104
       },
       "expanded": {
-        "chars": 56730,
-        "bytes": 56834,
+        "chars": 56733,
+        "bytes": 56837,
         "words": 8849,
         "est_tokens": 14185
       },
@@ -352,15 +352,15 @@
         },
         "largest": [
           {
-            "file": "groktitan/SKILL.md",
+            "file": "titan-core/SKILL.md",
             "est_tokens": 1998
           }
         ]
       },
       "deferred": {
         "unique_files": 9,
-        "chars": 44318,
-        "bytes": 44382,
+        "chars": 44320,
+        "bytes": 44384,
         "words": 6959,
         "est_tokens": 11081,
         "by_capability": {
@@ -375,15 +375,15 @@
             "files": 1,
             "est_tokens": 1765,
             "words": 1090,
-            "chars": 7059,
-            "bytes": 7109
+            "chars": 7060,
+            "bytes": 7110
           },
           "verify": {
             "files": 1,
             "est_tokens": 1636,
             "words": 1022,
-            "chars": 6542,
-            "bytes": 6542
+            "chars": 6543,
+            "bytes": 6543
           }
         },
         "largest": [
@@ -392,7 +392,7 @@
             "est_tokens": 1765
           },
           {
-            "file": "groktitan/references/routing.md",
+            "file": "titan-core/references/routing.md",
             "est_tokens": 1655
           },
           {
@@ -453,7 +453,7 @@
       "excluded": []
     },
     "skills_installed": [
-      "groktitan",
+      "titan-core",
       "titan-design",
       "titan-engineering",
       "titan-flux",
@@ -465,7 +465,7 @@
     ],
     "required": [
       {
-        "file": "groktitan/SKILL.md",
+        "file": "titan-core/SKILL.md",
         "reason": "Core entry point (always loaded on activation)",
         "est_tokens": 1998
       },
@@ -482,37 +482,37 @@
     ],
     "deferred": [
       {
-        "file": "groktitan/references/routing.md",
+        "file": "titan-core/references/routing.md",
         "reason": "route offers this on demand",
         "est_tokens": 1655
       },
       {
-        "file": "groktitan/references/profiles.md",
+        "file": "titan-core/references/profiles.md",
         "reason": "route offers this on demand",
         "est_tokens": 1083
       },
       {
-        "file": "groktitan/references/recovery.md",
+        "file": "titan-core/references/recovery.md",
         "reason": "route offers this on demand",
         "est_tokens": 740
       },
       {
-        "file": "groktitan/references/platforms.md",
+        "file": "titan-core/references/platforms.md",
         "reason": "route offers this on demand",
         "est_tokens": 716
       },
       {
-        "file": "groktitan/references/strategy.md",
+        "file": "titan-core/references/strategy.md",
         "reason": "route offers this on demand",
         "est_tokens": 1586
       },
       {
-        "file": "groktitan/references/quality-governor.md",
+        "file": "titan-core/references/quality-governor.md",
         "reason": "route offers this on demand",
         "est_tokens": 1110
       },
       {
-        "file": "groktitan/references/completion-report.md",
+        "file": "titan-core/references/completion-report.md",
         "reason": "route offers this on demand",
         "est_tokens": 790
       },
@@ -541,7 +541,7 @@
     "unavailable": [],
     "largest": [
       {
-        "file": "groktitan/SKILL.md",
+        "file": "titan-core/SKILL.md",
         "est_tokens": 1998
       },
       {
@@ -555,26 +555,26 @@
     ],
     "context": {
       "discovery_L0": {
-        "chars": 4422,
-        "bytes": 4422,
+        "chars": 4423,
+        "bytes": 4423,
         "words": 686,
         "est_tokens": 1106
       },
       "activation": {
-        "chars": 18248,
-        "bytes": 18338,
+        "chars": 18249,
+        "bytes": 18339,
         "words": 2812,
         "est_tokens": 4563
       },
       "initial": {
-        "chars": 22670,
-        "bytes": 22760,
+        "chars": 22672,
+        "bytes": 22762,
         "words": 3498,
         "est_tokens": 5669
       },
       "expanded": {
-        "chars": 71887,
-        "bytes": 72013,
+        "chars": 71890,
+        "bytes": 72016,
         "words": 11227,
         "est_tokens": 17974
       },
@@ -584,8 +584,8 @@
     "attribution": {
       "initial": {
         "unique_files": 3,
-        "chars": 18248,
-        "bytes": 18338,
+        "chars": 18249,
+        "bytes": 18339,
         "words": 2812,
         "est_tokens": 4563,
         "by_capability": {
@@ -600,13 +600,13 @@
             "files": 2,
             "est_tokens": 2565,
             "words": 1608,
-            "chars": 10258,
-            "bytes": 10308
+            "chars": 10259,
+            "bytes": 10309
           }
         },
         "largest": [
           {
-            "file": "groktitan/SKILL.md",
+            "file": "titan-core/SKILL.md",
             "est_tokens": 1998
           },
           {
@@ -621,8 +621,8 @@
       },
       "deferred": {
         "unique_files": 11,
-        "chars": 49217,
-        "bytes": 49253,
+        "chars": 49218,
+        "bytes": 49254,
         "words": 7729,
         "est_tokens": 12305,
         "by_capability": {
@@ -644,13 +644,13 @@
             "files": 1,
             "est_tokens": 1636,
             "words": 1022,
-            "chars": 6542,
-            "bytes": 6542
+            "chars": 6543,
+            "bytes": 6543
           }
         },
         "largest": [
           {
-            "file": "groktitan/references/routing.md",
+            "file": "titan-core/references/routing.md",
             "est_tokens": 1655
           },
           {
@@ -658,7 +658,7 @@
             "est_tokens": 1636
           },
           {
-            "file": "groktitan/references/strategy.md",
+            "file": "titan-core/references/strategy.md",
             "est_tokens": 1586
           }
         ]
@@ -717,7 +717,7 @@
       "excluded": []
     },
     "skills_installed": [
-      "groktitan",
+      "titan-core",
       "titan-design",
       "titan-engineering",
       "titan-flux",
@@ -729,7 +729,7 @@
     ],
     "required": [
       {
-        "file": "groktitan/SKILL.md",
+        "file": "titan-core/SKILL.md",
         "reason": "Core entry point (always loaded on activation)",
         "est_tokens": 1998
       },
@@ -746,37 +746,37 @@
     ],
     "deferred": [
       {
-        "file": "groktitan/references/routing.md",
+        "file": "titan-core/references/routing.md",
         "reason": "route offers this on demand",
         "est_tokens": 1655
       },
       {
-        "file": "groktitan/references/profiles.md",
+        "file": "titan-core/references/profiles.md",
         "reason": "route offers this on demand",
         "est_tokens": 1083
       },
       {
-        "file": "groktitan/references/recovery.md",
+        "file": "titan-core/references/recovery.md",
         "reason": "route offers this on demand",
         "est_tokens": 740
       },
       {
-        "file": "groktitan/references/platforms.md",
+        "file": "titan-core/references/platforms.md",
         "reason": "route offers this on demand",
         "est_tokens": 716
       },
       {
-        "file": "groktitan/references/strategy.md",
+        "file": "titan-core/references/strategy.md",
         "reason": "route offers this on demand",
         "est_tokens": 1586
       },
       {
-        "file": "groktitan/references/quality-governor.md",
+        "file": "titan-core/references/quality-governor.md",
         "reason": "route offers this on demand",
         "est_tokens": 1110
       },
       {
-        "file": "groktitan/references/completion-report.md",
+        "file": "titan-core/references/completion-report.md",
         "reason": "route offers this on demand",
         "est_tokens": 790
       },
@@ -800,7 +800,7 @@
     "unavailable": [],
     "largest": [
       {
-        "file": "groktitan/SKILL.md",
+        "file": "titan-core/SKILL.md",
         "est_tokens": 1998
       },
       {
@@ -814,26 +814,26 @@
     ],
     "context": {
       "discovery_L0": {
-        "chars": 4422,
-        "bytes": 4422,
+        "chars": 4423,
+        "bytes": 4423,
         "words": 686,
         "est_tokens": 1106
       },
       "activation": {
-        "chars": 19525,
-        "bytes": 19615,
+        "chars": 19526,
+        "bytes": 19616,
         "words": 2962,
         "est_tokens": 4882
       },
       "initial": {
-        "chars": 23947,
-        "bytes": 24037,
+        "chars": 23949,
+        "bytes": 24039,
         "words": 3648,
         "est_tokens": 5988
       },
       "expanded": {
-        "chars": 69090,
-        "bytes": 69194,
+        "chars": 69093,
+        "bytes": 69197,
         "words": 10804,
         "est_tokens": 17275
       },
@@ -843,8 +843,8 @@
     "attribution": {
       "initial": {
         "unique_files": 3,
-        "chars": 19525,
-        "bytes": 19615,
+        "chars": 19526,
+        "bytes": 19616,
         "words": 2962,
         "est_tokens": 4882,
         "by_capability": {
@@ -859,13 +859,13 @@
             "files": 2,
             "est_tokens": 2884,
             "words": 1758,
-            "chars": 11535,
-            "bytes": 11585
+            "chars": 11536,
+            "bytes": 11586
           }
         },
         "largest": [
           {
-            "file": "groktitan/SKILL.md",
+            "file": "titan-core/SKILL.md",
             "est_tokens": 1998
           },
           {
@@ -880,8 +880,8 @@
       },
       "deferred": {
         "unique_files": 10,
-        "chars": 45143,
-        "bytes": 45157,
+        "chars": 45144,
+        "bytes": 45158,
         "words": 7156,
         "est_tokens": 11287,
         "by_capability": {
@@ -903,13 +903,13 @@
             "files": 1,
             "est_tokens": 1636,
             "words": 1022,
-            "chars": 6542,
-            "bytes": 6542
+            "chars": 6543,
+            "bytes": 6543
           }
         },
         "largest": [
           {
-            "file": "groktitan/references/routing.md",
+            "file": "titan-core/references/routing.md",
             "est_tokens": 1655
           },
           {
@@ -917,7 +917,7 @@
             "est_tokens": 1636
           },
           {
-            "file": "groktitan/references/strategy.md",
+            "file": "titan-core/references/strategy.md",
             "est_tokens": 1586
           }
         ]
@@ -977,7 +977,7 @@
       "excluded": []
     },
     "skills_installed": [
-      "groktitan",
+      "titan-core",
       "titan-design",
       "titan-engineering",
       "titan-flux",
@@ -989,7 +989,7 @@
     ],
     "required": [
       {
-        "file": "groktitan/SKILL.md",
+        "file": "titan-core/SKILL.md",
         "reason": "Core entry point (always loaded on activation)",
         "est_tokens": 1998
       },
@@ -1016,37 +1016,37 @@
     ],
     "deferred": [
       {
-        "file": "groktitan/references/routing.md",
+        "file": "titan-core/references/routing.md",
         "reason": "route offers this on demand",
         "est_tokens": 1655
       },
       {
-        "file": "groktitan/references/profiles.md",
+        "file": "titan-core/references/profiles.md",
         "reason": "route offers this on demand",
         "est_tokens": 1083
       },
       {
-        "file": "groktitan/references/recovery.md",
+        "file": "titan-core/references/recovery.md",
         "reason": "route offers this on demand",
         "est_tokens": 740
       },
       {
-        "file": "groktitan/references/platforms.md",
+        "file": "titan-core/references/platforms.md",
         "reason": "route offers this on demand",
         "est_tokens": 716
       },
       {
-        "file": "groktitan/references/strategy.md",
+        "file": "titan-core/references/strategy.md",
         "reason": "route offers this on demand",
         "est_tokens": 1586
       },
       {
-        "file": "groktitan/references/quality-governor.md",
+        "file": "titan-core/references/quality-governor.md",
         "reason": "route offers this on demand",
         "est_tokens": 1110
       },
       {
-        "file": "groktitan/references/completion-report.md",
+        "file": "titan-core/references/completion-report.md",
         "reason": "route offers this on demand",
         "est_tokens": 790
       },
@@ -1070,7 +1070,7 @@
     "unavailable": [],
     "largest": [
       {
-        "file": "groktitan/SKILL.md",
+        "file": "titan-core/SKILL.md",
         "est_tokens": 1998
       },
       {
@@ -1092,26 +1092,26 @@
     ],
     "context": {
       "discovery_L0": {
-        "chars": 4422,
-        "bytes": 4422,
+        "chars": 4423,
+        "bytes": 4423,
         "words": 686,
         "est_tokens": 1106
       },
       "activation": {
-        "chars": 22344,
-        "bytes": 22402,
+        "chars": 22346,
+        "bytes": 22404,
         "words": 3524,
         "est_tokens": 5586
       },
       "initial": {
-        "chars": 26766,
-        "bytes": 26824,
+        "chars": 26769,
+        "bytes": 26827,
         "words": 4210,
         "est_tokens": 6692
       },
       "expanded": {
-        "chars": 69148,
-        "bytes": 69220,
+        "chars": 69152,
+        "bytes": 69224,
         "words": 10856,
         "est_tokens": 17289
       },
@@ -1121,8 +1121,8 @@
     "attribution": {
       "initial": {
         "unique_files": 5,
-        "chars": 22344,
-        "bytes": 22402,
+        "chars": 22346,
+        "bytes": 22404,
         "words": 3524,
         "est_tokens": 5586,
         "by_capability": {
@@ -1137,20 +1137,20 @@
             "files": 2,
             "est_tokens": 1937,
             "words": 1242,
-            "chars": 7748,
-            "bytes": 7748
+            "chars": 7749,
+            "bytes": 7749
           },
           "workflow": {
             "files": 2,
             "est_tokens": 1651,
             "words": 1078,
-            "chars": 6606,
-            "bytes": 6624
+            "chars": 6607,
+            "bytes": 6625
           }
         },
         "largest": [
           {
-            "file": "groktitan/SKILL.md",
+            "file": "titan-core/SKILL.md",
             "est_tokens": 1998
           },
           {
@@ -1165,8 +1165,8 @@
       },
       "deferred": {
         "unique_files": 10,
-        "chars": 42382,
-        "bytes": 42396,
+        "chars": 42383,
+        "bytes": 42397,
         "words": 6646,
         "est_tokens": 10597,
         "by_capability": {
@@ -1188,8 +1188,8 @@
             "files": 1,
             "est_tokens": 1636,
             "words": 1022,
-            "chars": 6542,
-            "bytes": 6542
+            "chars": 6543,
+            "bytes": 6543
           },
           "workflow": {
             "files": 1,
@@ -1201,7 +1201,7 @@
         },
         "largest": [
           {
-            "file": "groktitan/references/routing.md",
+            "file": "titan-core/references/routing.md",
             "est_tokens": 1655
           },
           {
@@ -1209,7 +1209,7 @@
             "est_tokens": 1636
           },
           {
-            "file": "groktitan/references/strategy.md",
+            "file": "titan-core/references/strategy.md",
             "est_tokens": 1586
           }
         ]
@@ -1278,7 +1278,7 @@
       "excluded": []
     },
     "skills_installed": [
-      "groktitan",
+      "titan-core",
       "titan-design",
       "titan-engineering",
       "titan-flux",
@@ -1290,7 +1290,7 @@
     ],
     "required": [
       {
-        "file": "groktitan/SKILL.md",
+        "file": "titan-core/SKILL.md",
         "reason": "Core entry point (always loaded on activation)",
         "est_tokens": 1998
       },
@@ -1307,37 +1307,37 @@
     ],
     "deferred": [
       {
-        "file": "groktitan/references/routing.md",
+        "file": "titan-core/references/routing.md",
         "reason": "route offers this on demand",
         "est_tokens": 1655
       },
       {
-        "file": "groktitan/references/profiles.md",
+        "file": "titan-core/references/profiles.md",
         "reason": "route offers this on demand",
         "est_tokens": 1083
       },
       {
-        "file": "groktitan/references/recovery.md",
+        "file": "titan-core/references/recovery.md",
         "reason": "route offers this on demand",
         "est_tokens": 740
       },
       {
-        "file": "groktitan/references/platforms.md",
+        "file": "titan-core/references/platforms.md",
         "reason": "route offers this on demand",
         "est_tokens": 716
       },
       {
-        "file": "groktitan/references/strategy.md",
+        "file": "titan-core/references/strategy.md",
         "reason": "route offers this on demand",
         "est_tokens": 1586
       },
       {
-        "file": "groktitan/references/quality-governor.md",
+        "file": "titan-core/references/quality-governor.md",
         "reason": "route offers this on demand",
         "est_tokens": 1110
       },
       {
-        "file": "groktitan/references/completion-report.md",
+        "file": "titan-core/references/completion-report.md",
         "reason": "route offers this on demand",
         "est_tokens": 790
       },
@@ -1351,7 +1351,7 @@
     "unavailable": [],
     "largest": [
       {
-        "file": "groktitan/SKILL.md",
+        "file": "titan-core/SKILL.md",
         "est_tokens": 1998
       },
       {
@@ -1365,26 +1365,26 @@
     ],
     "context": {
       "discovery_L0": {
-        "chars": 4422,
-        "bytes": 4422,
+        "chars": 4423,
+        "bytes": 4423,
         "words": 686,
         "est_tokens": 1106
       },
       "activation": {
-        "chars": 14596,
-        "bytes": 14654,
+        "chars": 14597,
+        "bytes": 14655,
         "words": 2282,
         "est_tokens": 3649
       },
       "initial": {
-        "chars": 19018,
-        "bytes": 19076,
+        "chars": 19020,
+        "bytes": 19078,
         "words": 2968,
         "est_tokens": 4755
       },
       "expanded": {
-        "chars": 56277,
-        "bytes": 56349,
+        "chars": 56280,
+        "bytes": 56352,
         "words": 8837,
         "est_tokens": 14071
       },
@@ -1394,8 +1394,8 @@
     "attribution": {
       "initial": {
         "unique_files": 3,
-        "chars": 14596,
-        "bytes": 14654,
+        "chars": 14597,
+        "bytes": 14655,
         "words": 2282,
         "est_tokens": 3649,
         "by_capability": {
@@ -1410,13 +1410,13 @@
             "files": 2,
             "est_tokens": 1651,
             "words": 1078,
-            "chars": 6606,
-            "bytes": 6624
+            "chars": 6607,
+            "bytes": 6625
           }
         },
         "largest": [
           {
-            "file": "groktitan/SKILL.md",
+            "file": "titan-core/SKILL.md",
             "est_tokens": 1998
           },
           {
@@ -1431,8 +1431,8 @@
       },
       "deferred": {
         "unique_files": 8,
-        "chars": 37259,
-        "bytes": 37273,
+        "chars": 37260,
+        "bytes": 37274,
         "words": 5869,
         "est_tokens": 9316,
         "by_capability": {
@@ -1447,13 +1447,13 @@
             "files": 1,
             "est_tokens": 1636,
             "words": 1022,
-            "chars": 6542,
-            "bytes": 6542
+            "chars": 6543,
+            "bytes": 6543
           }
         },
         "largest": [
           {
-            "file": "groktitan/references/routing.md",
+            "file": "titan-core/references/routing.md",
             "est_tokens": 1655
           },
           {
@@ -1461,7 +1461,7 @@
             "est_tokens": 1636
           },
           {
-            "file": "groktitan/references/strategy.md",
+            "file": "titan-core/references/strategy.md",
             "est_tokens": 1586
           }
         ]
@@ -1522,7 +1522,7 @@
       "excluded": []
     },
     "skills_installed": [
-      "groktitan",
+      "titan-core",
       "titan-design",
       "titan-engineering",
       "titan-flux",
@@ -1534,7 +1534,7 @@
     ],
     "required": [
       {
-        "file": "groktitan/SKILL.md",
+        "file": "titan-core/SKILL.md",
         "reason": "Core entry point (always loaded on activation)",
         "est_tokens": 1998
       },
@@ -1606,37 +1606,37 @@
     ],
     "deferred": [
       {
-        "file": "groktitan/references/routing.md",
+        "file": "titan-core/references/routing.md",
         "reason": "route offers this on demand",
         "est_tokens": 1655
       },
       {
-        "file": "groktitan/references/profiles.md",
+        "file": "titan-core/references/profiles.md",
         "reason": "route offers this on demand",
         "est_tokens": 1083
       },
       {
-        "file": "groktitan/references/recovery.md",
+        "file": "titan-core/references/recovery.md",
         "reason": "route offers this on demand",
         "est_tokens": 740
       },
       {
-        "file": "groktitan/references/platforms.md",
+        "file": "titan-core/references/platforms.md",
         "reason": "route offers this on demand",
         "est_tokens": 716
       },
       {
-        "file": "groktitan/references/strategy.md",
+        "file": "titan-core/references/strategy.md",
         "reason": "route offers this on demand",
         "est_tokens": 1586
       },
       {
-        "file": "groktitan/references/quality-governor.md",
+        "file": "titan-core/references/quality-governor.md",
         "reason": "route offers this on demand",
         "est_tokens": 1110
       },
       {
-        "file": "groktitan/references/completion-report.md",
+        "file": "titan-core/references/completion-report.md",
         "reason": "route offers this on demand",
         "est_tokens": 790
       },
@@ -1700,7 +1700,7 @@
     "unavailable": [],
     "largest": [
       {
-        "file": "groktitan/SKILL.md",
+        "file": "titan-core/SKILL.md",
         "est_tokens": 1998
       },
       {
@@ -1722,26 +1722,26 @@
     ],
     "context": {
       "discovery_L0": {
-        "chars": 4422,
-        "bytes": 4422,
+        "chars": 4423,
+        "bytes": 4423,
         "words": 686,
         "est_tokens": 1106
       },
       "activation": {
-        "chars": 66596,
-        "bytes": 66754,
+        "chars": 66599,
+        "bytes": 66757,
         "words": 10371,
         "est_tokens": 16650
       },
       "initial": {
-        "chars": 71018,
-        "bytes": 71176,
+        "chars": 71022,
+        "bytes": 71180,
         "words": 11057,
         "est_tokens": 17756
       },
       "expanded": {
-        "chars": 143431,
-        "bytes": 143632,
+        "chars": 143435,
+        "bytes": 143636,
         "words": 22367,
         "est_tokens": 35860
       },
@@ -1751,8 +1751,8 @@
     "attribution": {
       "initial": {
         "unique_files": 14,
-        "chars": 66596,
-        "bytes": 66754,
+        "chars": 66599,
+        "bytes": 66757,
         "words": 10371,
         "est_tokens": 16650,
         "by_capability": {
@@ -1767,15 +1767,15 @@
             "files": 6,
             "est_tokens": 6575,
             "words": 4056,
-            "chars": 26301,
-            "bytes": 26363
+            "chars": 26302,
+            "bytes": 26364
           },
           "engineering": {
             "files": 2,
             "est_tokens": 2565,
             "words": 1608,
-            "chars": 10258,
-            "bytes": 10308
+            "chars": 10259,
+            "bytes": 10309
           },
           "product": {
             "files": 3,
@@ -1788,13 +1788,13 @@
             "files": 2,
             "est_tokens": 2576,
             "words": 1588,
-            "chars": 10302,
-            "bytes": 10302
+            "chars": 10303,
+            "bytes": 10303
           }
         },
         "largest": [
           {
-            "file": "groktitan/SKILL.md",
+            "file": "titan-core/SKILL.md",
             "est_tokens": 1998
           },
           {
@@ -1845,11 +1845,11 @@
         },
         "largest": [
           {
-            "file": "groktitan/references/routing.md",
+            "file": "titan-core/references/routing.md",
             "est_tokens": 1655
           },
           {
-            "file": "groktitan/references/strategy.md",
+            "file": "titan-core/references/strategy.md",
             "est_tokens": 1586
           },
           {
@@ -1940,7 +1940,7 @@
       "excluded": []
     },
     "skills_installed": [
-      "groktitan",
+      "titan-core",
       "titan-design",
       "titan-engineering",
       "titan-flux",
@@ -1952,7 +1952,7 @@
     ],
     "required": [
       {
-        "file": "groktitan/SKILL.md",
+        "file": "titan-core/SKILL.md",
         "reason": "Core entry point (always loaded on activation)",
         "est_tokens": 1998
       },
@@ -2029,37 +2029,37 @@
     ],
     "deferred": [
       {
-        "file": "groktitan/references/routing.md",
+        "file": "titan-core/references/routing.md",
         "reason": "route offers this on demand",
         "est_tokens": 1655
       },
       {
-        "file": "groktitan/references/profiles.md",
+        "file": "titan-core/references/profiles.md",
         "reason": "route offers this on demand",
         "est_tokens": 1083
       },
       {
-        "file": "groktitan/references/recovery.md",
+        "file": "titan-core/references/recovery.md",
         "reason": "route offers this on demand",
         "est_tokens": 740
       },
       {
-        "file": "groktitan/references/platforms.md",
+        "file": "titan-core/references/platforms.md",
         "reason": "route offers this on demand",
         "est_tokens": 716
       },
       {
-        "file": "groktitan/references/strategy.md",
+        "file": "titan-core/references/strategy.md",
         "reason": "route offers this on demand",
         "est_tokens": 1586
       },
       {
-        "file": "groktitan/references/quality-governor.md",
+        "file": "titan-core/references/quality-governor.md",
         "reason": "route offers this on demand",
         "est_tokens": 1110
       },
       {
-        "file": "groktitan/references/completion-report.md",
+        "file": "titan-core/references/completion-report.md",
         "reason": "route offers this on demand",
         "est_tokens": 790
       },
@@ -2128,7 +2128,7 @@
     "unavailable": [],
     "largest": [
       {
-        "file": "groktitan/SKILL.md",
+        "file": "titan-core/SKILL.md",
         "est_tokens": 1998
       },
       {
@@ -2150,26 +2150,26 @@
     ],
     "context": {
       "discovery_L0": {
-        "chars": 4422,
-        "bytes": 4422,
+        "chars": 4423,
+        "bytes": 4423,
         "words": 686,
         "est_tokens": 1106
       },
       "activation": {
-        "chars": 70403,
-        "bytes": 70579,
+        "chars": 70406,
+        "bytes": 70582,
         "words": 10950,
         "est_tokens": 17602
       },
       "initial": {
-        "chars": 74825,
-        "bytes": 75001,
+        "chars": 74829,
+        "bytes": 75005,
         "words": 11636,
         "est_tokens": 18708
       },
       "expanded": {
-        "chars": 149950,
-        "bytes": 150169,
+        "chars": 149954,
+        "bytes": 150173,
         "words": 23415,
         "est_tokens": 37490
       },
@@ -2179,8 +2179,8 @@
     "attribution": {
       "initial": {
         "unique_files": 15,
-        "chars": 70403,
-        "bytes": 70579,
+        "chars": 70406,
+        "bytes": 70582,
         "words": 10950,
         "est_tokens": 17602,
         "by_capability": {
@@ -2195,15 +2195,15 @@
             "files": 6,
             "est_tokens": 6575,
             "words": 4056,
-            "chars": 26301,
-            "bytes": 26363
+            "chars": 26302,
+            "bytes": 26364
           },
           "engineering": {
             "files": 3,
             "est_tokens": 3517,
             "words": 2187,
-            "chars": 14065,
-            "bytes": 14133
+            "chars": 14066,
+            "bytes": 14134
           },
           "product": {
             "files": 3,
@@ -2216,13 +2216,13 @@
             "files": 2,
             "est_tokens": 2576,
             "words": 1588,
-            "chars": 10302,
-            "bytes": 10302
+            "chars": 10303,
+            "bytes": 10303
           }
         },
         "largest": [
           {
-            "file": "groktitan/SKILL.md",
+            "file": "titan-core/SKILL.md",
             "est_tokens": 1998
           },
           {
@@ -2273,11 +2273,11 @@
         },
         "largest": [
           {
-            "file": "groktitan/references/routing.md",
+            "file": "titan-core/references/routing.md",
             "est_tokens": 1655
           },
           {
-            "file": "groktitan/references/strategy.md",
+            "file": "titan-core/references/strategy.md",
             "est_tokens": 1586
           },
           {

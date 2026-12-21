@@ -98,9 +98,9 @@ class ContextMeasurement3(unittest.TestCase):
     def test_invalid_reference_is_rejected(self):
         with tempfile.TemporaryDirectory() as d:
             skills = Path(d) / "skills"
-            (skills / "groktitan").mkdir(parents=True)
+            (skills / "titan-core").mkdir(parents=True)
             with self.assertRaises(Exception):
-                context_plan.Plan(skills).add(skills / "groktitan" / "../../outside.md", "x", "initial")
+                context_plan.Plan(skills).add(skills / "titan-core" / "../../outside.md", "x", "initial")
 
 
 class Freshness(unittest.TestCase):

@@ -2,7 +2,7 @@
 """Validate a Titan Core execution record and its acceptance criteria.
 
 An execution record is an optional, local, minimal JSON summary of a task's
-outcome (see skills/groktitan/references/completion-report.md). This tool checks
+outcome (see skills/titan-core/references/completion-report.md). This tool checks
 that the claimed status is consistent with the recorded evidence, that no
 measurement is invented, and that the record holds no prompts, transcripts or
 secrets.

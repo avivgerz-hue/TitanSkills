@@ -260,7 +260,7 @@ def public_evidence(root: Path = ROOT) -> dict:
     import integrity
     import scenarios
     claims = _read(root, "docs/claims-registry.json")
-    reg = _read(root, "skills/groktitan/registry.json")
+    reg = _read(root, "skills/titan-core/registry.json")
     compat = _read(root, "distribution/compat.json")
     cat = integrity.load_catalog()
     ctx = _read(root, "benchmarks/context/after-m05.json")

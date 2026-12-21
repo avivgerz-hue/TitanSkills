@@ -6,7 +6,7 @@ effort, given the evidence in `evidence-and-methodology.md` and the gaps found i
 
 | # | Opportunity | Why it is credible | Differs from competitors by | Priority | Status |
 |---|---|---|---|---|---|
-| O1 | **Proportional router with explicit profiles** (ECO/BALANCED/APEX) and stopping conditions | A2: extra required exploration raises cost >20%. B1: instruction overload. Superpowers mandates heavy process for every task. | Picks the *least* process that still gives a correct result; caps rounds and budgets | P0 | Draft in `skills/groktitan/` |
+| O1 | **Proportional router with explicit profiles** (ECO/BALANCED/APEX) and stopping conditions | A2: extra required exploration raises cost >20%. B1: instruction overload. Superpowers mandates heavy process for every task. | Picks the *least* process that still gives a correct result; caps rounds and budgets | P0 | Draft in `skills/titan-core/` |
 | O2 | **Evidence-gated refinement rule** | C1/C2: intrinsic self-correction is unreliable; external feedback works | Refinement only on new test, tool or screenshot evidence; round caps | P0 | Draft in the router |
 | O3 | **Honest completion report** (verified / not verified / assumptions) | Agents over-claim; verification skills exist but are not structured as reports | Fixed, short report schema; failures must be listed | P0 | Draft in `references/completion-report.md` |
 | O4 | **Grok-surface-aware packaging** (TUI vs Agents Window vs Cloud vs Bot) | The docs show the formats diverge (hooks, dirs, sync) | Competitors treat "Grok Build" as one `.cursor/` target | P0 | Matrix done; installer P1 |
