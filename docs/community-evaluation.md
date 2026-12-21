@@ -1,6 +1,6 @@
 # Community evaluation guide
 
-Anyone can run GrokTitan benchmarks on their own Grok Build or Grok Bot access and share the results. GrokTitan never runs a model for you, never uploads anything, and this guide asks you to spend nothing you did not choose to spend. Results you submit are **contributor-reported evidence**; they do not become project claims until reviewed (see `docs/claims-policy.md`).
+Anyone can run TitanSkills benchmarks on their own Grok Build or Grok Bot access and share the results. TitanSkills never runs a model for you, never uploads anything, and this guide asks you to spend nothing you did not choose to spend. Results you submit are **contributor-reported evidence**; they do not become project claims until reviewed (see `docs/claims-policy.md`).
 
 ## 1. Setup
 
@@ -10,7 +10,7 @@ Anyone can run GrokTitan benchmarks on their own Grok Build or Grok Bot access a
 
 ## 2. Running a comparison
 
-- Arm A: stock agent. Arm B: the same agent with GrokTitan installed. Use the benchmark prompt as written (`task.md`); do not add hints for either arm. Fresh workspace per run, from the same fixture.
+- Arm A: stock agent. Arm B: the same agent with TitanSkills installed. Use the benchmark prompt as written (`task.md`); do not add hints for either arm. Fresh workspace per run, from the same fixture.
 - Run each arm more than once if you can; one run shows what happened once.
 - Do not edit benchmark prompts, fixtures or acceptance files. A modified benchmark is a different benchmark and the importer rejects its digests.
 - Never use the holdout benchmarks to tune skills.
@@ -57,7 +57,7 @@ A benchmark acceptance run executes the code an agent produced. **Treat it as un
 - Candidate code can run with your operating-system permissions: your files, your processes and your network.
 - `--candidate-code-acknowledged` is an acknowledgement, **not isolation**. A reduced environment, a timeout and an output limit are not a sandbox.
 - Prefer non-executing checks for anything you did not write: the structural checks in `titan_eval.py` and the result validators read files without running them.
-- If you do run candidates, do it in an environment you have isolated yourself (a disposable machine or VM with no credentials, no access to your files and a restricted network). GrokTitan does not provide, test or attest to such an environment, and has no container recipe.
+- If you do run candidates, do it in an environment you have isolated yourself (a disposable machine or VM with no credentials, no access to your files and a restricted network). TitanSkills does not provide, test or attest to such an environment, and has no container recipe.
 - Never run candidates in a place where credentials, a real home folder or production systems are reachable.
 
 ## Quick path for a first contribution

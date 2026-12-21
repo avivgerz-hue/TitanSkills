@@ -2,7 +2,7 @@
 
 Inspected 2026-12-15/16 from local clones kept outside the source tree. The clones were read
 and none of their code was run. Counts below were measured on these commits; no third-party
-text or code was copied into GrokTitan. See `docs/research/licensing.md`.
+text or code was copied into TitanSkills. See `docs/research/licensing.md`.
 
 | Project | Commit (date) | Licence |
 |---|---|---|
@@ -51,7 +51,7 @@ below is evidence that any of them, or Titan Design, improves output.
   - Catalogue breadth invites template-like results.
   - The typography data points at Google Fonts URLs, a runtime network dependency
     if followed.
-  - The entry point is over the 2,000-word budget GrokTitan uses.
+  - The entry point is over the 2,000-word budget TitanSkills uses.
   - Retrieval is lexical, so quality depends on query wording.
 - **Remains stronger:** catalogue size and stack coverage.
 

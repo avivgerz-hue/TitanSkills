@@ -1,6 +1,6 @@
 # Getting started
 
-GrokTitan is a set of nine Agent Skills (Markdown plus small Python helpers) for Grok Build, and a text kit for Grok Bot. It does not change Grok's model and needs no API key. This page is the shortest safe path from "what is this" to "installed and checked".
+TitanSkills is a set of nine Agent Skills (Markdown plus small Python helpers) for Grok Build, and a text kit for Grok Bot. It does not change Grok's model and needs no API key. This page is the shortest safe path from "what is this" to "installed and checked".
 
 Version of this checkout: see `distribution/connect.json` (a **technical preview**, not a stable release).
 
@@ -36,7 +36,7 @@ A subset changes which instructions exist on disk. It does not change the model.
 
 ## 3. Preview, approve, apply
 
-Get the source (`git clone https://github.com/avivgerz-hue/GrokTitan`, or download the repository) and run the commands from its root. `~/my-project` stands for **your** project folder (replace it); `--project` names where `.agents/skills` is created. Nothing is written unless you add `--apply`.
+Get the source (`git clone https://github.com/avivgerz-hue/TitanSkills`, or download the repository) and run the commands from its root. `~/my-project` stands for **your** project folder (replace it); `--project` names where `.agents/skills` is created. Nothing is written unless you add `--apply`.
 
 ```bash
 python3 tools/install.py plan --scope agents-project --project ~/my-project
@@ -123,7 +123,7 @@ Both preview by default; add `--apply` to act. Update replaces only files you ha
 
 ## Optional browser tooling
 
-`layout_probe.mjs` and `interaction_probe.mjs` (in `skills/titan-design/scripts/`) open **local** pages only. They need Node and a Playwright you already have; GrokTitan never downloads browsers. They exit 3 when Playwright is missing. The interaction probe checks the expectations you write in a spec file. Without such expectations GrokTitan cannot tell that a button is dead.
+`layout_probe.mjs` and `interaction_probe.mjs` (in `skills/titan-design/scripts/`) open **local** pages only. They need Node and a Playwright you already have; TitanSkills never downloads browsers. They exit 3 when Playwright is missing. The interaction probe checks the expectations you write in a spec file. Without such expectations TitanSkills cannot tell that a button is dead.
 
 ## Evaluating or contributing
 

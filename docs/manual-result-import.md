@@ -1,6 +1,6 @@
 # Manual result import
 
-For a person who ran a benchmark in a real Grok host and wants it recorded. GrokTitan never contacts a host or reads credentials; it only validates files you provide.
+For a person who ran a benchmark in a real Grok host and wants it recorded. TitanSkills never contacts a host or reads credentials; it only validates files you provide.
 
 Directory layout:
 
@@ -16,7 +16,7 @@ python3 tools/titan_eval.py import my-run            # preview only
 python3 tools/titan_eval.py import my-run --apply    # copy into benchmarks/results/imported-results/<experiment_id>/
 ```
 
-The importer rejects synthetic records, local-only categories, mismatched ids or arms, path traversal, symlinks, oversized files and an experiment id that was already imported. Artifacts are copied as data and never executed. The stored result gets a label: "imported: supplied by the evaluator, not independently observed by GrokTitan", plus SHA-256 checksums. Validation shows the record is well formed, not that it is true.
+The importer rejects synthetic records, local-only categories, mismatched ids or arms, path traversal, symlinks, oversized files and an experiment id that was already imported. Artifacts are copied as data and never executed. The stored result gets a label: "imported: supplied by the evaluator, not independently observed by TitanSkills", plus SHA-256 checksums. Validation shows the record is well formed, not that it is true.
 
 Record unknowns as null (for example `model: null` with a limitation saying the host did not show it). Do not put credentials, personal data or private transcripts in a record.
 

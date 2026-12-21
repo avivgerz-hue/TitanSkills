@@ -2,19 +2,19 @@
 
 Answers use what this repository actually shows.
 
-**Is GrokTitan a new AI model?** No. It is Markdown instructions (Agent Skills) and small local Python tools. The model is whatever Grok runs.
+**Is TitanSkills a new AI model?** No. It is Markdown instructions (Agent Skills) and small local Python tools. The model is whatever Grok runs.
 
 **Does it change Grok's underlying model or reasoning?** No. Profiles (ECO, BALANCED, APEX) are policies for how the agent works. They do not select a model, a reasoning effort or a provider setting.
 
 **Is it an official Grok or xAI product?** No. It is an independent community project, not affiliated with, endorsed by or supported by xAI or SpaceXSI.
 
-**Does it require an API key or a paid subscription?** GrokTitan itself needs neither and never asks for credentials. Using Grok Build or Grok Bot is governed by xAI's own terms and plans.
+**Does it require an API key or a paid subscription?** TitanSkills itself needs neither and never asks for credentials. Using Grok Build or Grok Bot is governed by xAI's own terms and plans.
 
 **Does it bypass usage limits or give access to features I don't have?** No, and it must not. It never touches accounts, limits or entitlements.
 
 **Can it reduce my actual usage?** Not shown. Context numbers are estimates of how much text a route asks a host to load (characters / 4). Provider usage may differ, and fewer tokens does not automatically mean fewer requests or lower cost. ECO does not promise savings.
 
-**Does it work with Grok Bot?** Partly, and differently. Bot has no documented `SKILL.md` import, so GrokTitan supplies a text kit you paste. No deterministic scripts, no automatic persistence promise, and no automatic transfer to Cloud Agents ([Grok Bot](installation/grok-bot.md)).
+**Does it work with Grok Bot?** Partly, and differently. Bot has no documented `SKILL.md` import, so TitanSkills supplies a text kit you paste. No deterministic scripts, no automatic persistence promise, and no automatic transfer to Cloud Agents ([Grok Bot](installation/grok-bot.md)).
 
 **Does it install automatically?** No. The installer previews by default and writes only with `--apply`. It never edits Grok's configuration.
 

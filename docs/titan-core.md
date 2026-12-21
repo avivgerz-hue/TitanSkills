@@ -1,7 +1,7 @@
 # Titan Core
 
 Status: **implemented (Milestone 02).** Titan Core is the always-on
-part of GrokTitan: it classifies a task, picks the minimum sufficient capability
+part of TitanSkills: it classifies a task, picks the minimum sufficient capability
 set and a workflow profile, defines checks and completion, and stops.
 
 It has two halves. Keep them apart when you read claims about it:

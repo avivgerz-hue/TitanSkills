@@ -32,7 +32,7 @@ Confidence levels:
 > formats**: the TUI (`.grok/`, PascalCase hooks) and the Agents Window (`.cursor/`,
 > camelCase hooks). The docs say so outright: "a hook written for one surface does not run on the other
 > as-is" (`/build/agents-window/hooks.md`, section "How hooks differ on the two
-> surfaces"). GrokTitan must treat them as separate integration targets.
+> surfaces"). TitanSkills must treat them as separate integration targets.
 
 ---
 

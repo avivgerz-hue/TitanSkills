@@ -1,4 +1,4 @@
-# The GrokTitan website
+# The TitanSkills website
 
 The public website is a static site generated from this repository by `tools/titan_site.py` (standard library only). It is not deployed anywhere yet: see [website-deployment.md](website-deployment.md) and [launch-checklist.md](launch-checklist.md). Design rules are in [brand-guidelines.md](brand-guidelines.md).
 

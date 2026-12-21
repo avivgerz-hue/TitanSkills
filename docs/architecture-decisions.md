@@ -303,8 +303,8 @@ B1, …) refer to [`research/evidence-and-methodology.md`](research/evidence-and
 
 ## ADR-025: No config file; hooks, MCP and subagents not shipped; no SDK harness yet
 
-- **Decision:** Profiles stay a prompt-level policy (with optional native commands). GrokTitan adds no config file, hooks, MCP server, subagents or rules. A benchmark harness on the SDK is deferred.
-- **Why:** No documented host mechanism reads a GrokTitan config; hooks differ by surface, need trust steps and add risk; the SDK is billed and needs a key, so it needs an approved budget.
+- **Decision:** Profiles stay a prompt-level policy (with optional native commands). TitanSkills adds no config file, hooks, MCP server, subagents or rules. A benchmark harness on the SDK is deferred.
+- **Why:** No documented host mechanism reads a TitanSkills config; hooks differ by surface, need trust steps and add risk; the SDK is billed and needs a key, so it needs an approved budget.
 - **Revisit:** if a measured need appears. Any future hook would be off by default with a no-hooks mode.
 - **Status:** Accepted (M06).
 
@@ -407,7 +407,7 @@ B1, …) refer to [`research/evidence-and-methodology.md`](research/evidence-and
 ## ADR-042: Evaluation modes by content, never by assertion
 
 - **Decision:** The acceptance runner treats a work directory as trusted only if it equals the task's own fixture or reference tree; everything else is candidate code and is refused unless the user acknowledges running it, and the result is labelled `isolation: unverified`. No flag, variable or boolean is accepted as proof of isolation.
-- **Why:** GrokTitan cannot verify isolation and must not imply it. Content equality is checkable; a promise is not.
+- **Why:** TitanSkills cannot verify isolation and must not imply it. Content equality is checkable; a promise is not.
 - **Status:** Accepted (M11).
 
 ## ADR-043: One launcher with explicit outcomes and a reduced environment

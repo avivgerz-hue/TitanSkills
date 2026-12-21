@@ -8,7 +8,7 @@ Facts below come from official pages inspected 2026-12-16 (docs.grok.com `/build
 | `native-plugin` | `.cursor-plugin/plugin.json` (only `name` required) | `skills/`, `commands/` | Grok docs, plugin reference |
 | `marketplace` | `.cursor-plugin/marketplace.json` (`name`, `owner`, `plugins[]`) | native plugin in a subfolder | same |
 
-Skills are discovered as immediate children of `skills/` in both plugin forms. Grok Build expands `${CURSOR_PLUGIN_ROOT}`; GrokTitan does not use plugin-root variables, because the skills reference each other by relative path (`../titan-verify/scripts/...`), which resolves in any layout where siblings are kept together.
+Skills are discovered as immediate children of `skills/` in both plugin forms. Grok Build expands `${CURSOR_PLUGIN_ROOT}`; TitanSkills does not use plugin-root variables, because the skills reference each other by relative path (`../titan-verify/scripts/...`), which resolves in any layout where siblings are kept together.
 
 **Siblings.** Specialist skills mention helpers in sibling skills as *optional*. A single skill installed alone still works; the packager and doctor report which optional helpers are absent. Publishing one skill to a team marketplace does not bundle its siblings (documented), so use `--with-uses` or the full set.
 

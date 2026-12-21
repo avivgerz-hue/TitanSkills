@@ -46,7 +46,7 @@ or a third party published. A before/after screenshot is not counted as one.
   hypothesize → test); size tests for skills.
 - **I. Avoid:** "1% rule" coercion, mandatory brainstorming, red-flag tables that
   argue with the model.
-- **J. GrokTitan alternative:** A proportional profile (ECO/BALANCED/APEX) chosen by
+- **J. TitanSkills alternative:** A proportional profile (ECO/BALANCED/APEX) chosen by
   task signals, with explicit stopping rules.
 - **K. License:** MIT. Attribution is required if text is copied (none copied).
 - **L. Grok:** Ships `hooks-cursor.json` (Agents Window format). It has no TUI-specific hooks.
@@ -194,13 +194,13 @@ or a third party published. A before/after screenshot is not counted as one.
   `allowed-tools`, `metadata` and `compatibility`; enforces name rules (≤64 chars,
   lowercase, no leading, trailing or consecutive hyphens, matches the directory); a
   description ≤1024 chars; compatibility ≤500.
-- **Adopt:** GrokTitan's validator re-implements these rules (original code, standard
+- **Adopt:** TitanSkills's validator re-implements these rules (original code, standard
   library only) so CI does not depend on third-party code.
 
 ## Additional landscape notes
 
 - **Grok-native built-ins:** Grok Build already ships `/review`, `/loop`,
-  `/create-skill`, `/autopilot`, `/deep-research` (a workflow) and `/learn`. GrokTitan should not
+  `/create-skill`, `/autopilot`, `/deep-research` (a workflow) and `/learn`. TitanSkills should not
   duplicate these. It should complement them, for example by pointing to `/deep-research`
   for broad research in APEX.
 - **Not done in this milestone:** systematic discovery of Grok-specific community skill
@@ -208,7 +208,7 @@ or a third party published. A before/after screenshot is not counted as one.
 
 ## Conclusions
 
-1. **The design space is crowded and Impeccable is strong.** GrokTitan's design
+1. **The design space is crowded and Impeccable is strong.** TitanSkills's design
    differentiation must be *brief-driven art direction plus honest objective checks*,
    not more rules.
 2. **Process frameworks over-trigger.** The opening is *proportionality*: a router

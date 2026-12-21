@@ -39,8 +39,8 @@ A Cloud Agent sees only the text you give it, not your Bot's saved skills or con
 
 ## What is unavailable here
 
-The deterministic helpers (contrast, repo map, patterns, registry, release tools), file-based memory, and any claim of automatic persistence or automatic transfer. How well a Bot selects a saved skill is undocumented. A Bot template link exposes the Bot's skills publicly (documented); GrokTitan never creates one.
+The deterministic helpers (contrast, repo map, patterns, registry, release tools), file-based memory, and any claim of automatic persistence or automatic transfer. How well a Bot selects a saved skill is undocumented. A Bot template link exposes the Bot's skills publicly (documented); TitanSkills never creates one.
 
 ## Remove
 
-Delete the saved skills in your Bot's skills library. GrokTitan has no access to them.
+Delete the saved skills in your Bot's skills library. TitanSkills has no access to them.

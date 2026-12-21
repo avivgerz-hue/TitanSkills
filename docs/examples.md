@@ -1,6 +1,6 @@
 # Usage examples
 
-Original examples of what to ask and what GrokTitan's guidance asks the agent to do. Each lists the check that would tell you whether it worked. Suggested profile is advice, not a setting.
+Original examples of what to ask and what TitanSkills's guidance asks the agent to do. Each lists the check that would tell you whether it worked. Suggested profile is advice, not a setting.
 
 Every example assumes the skills are installed ([getting started](getting-started.md)). Say the prompt in your Grok Build session.
 
@@ -13,7 +13,7 @@ Every example assumes the skills are installed ([getting started](getting-starte
 | Critique a dashboard | "Critique this dashboard screenshot; don't redesign it." | ECO or BALANCED | Evidence-typed critique that separates measurable defects from taste | Each finding cites what was seen |
 | Redesign but keep the brand | "Redesign the checkout. Keep our colours, type and tone." | BALANCED | Brand preserved as a constraint, density and states reviewed | Tokens unchanged (`design.py` token scan); interaction checks you write |
 
-Limits: GrokTitan cannot tell that a button is dead unless you write an expectation for the interaction probe.
+Limits: TitanSkills cannot tell that a button is dead unless you write an expectation for the interaction probe.
 
 ## Engineering (Titan Engineering, Titan Verify)
 

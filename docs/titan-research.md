@@ -9,7 +9,7 @@ options, and synthesising an answer the user will rely on.
 | `SKILL.md` (≈820 words): source hierarchy, verify-before-use, conflicts, uncertainty | Behavioural instruction | Implemented |
 | `references/sources.md`, `dependencies.md`, `records.md` | Reference knowledge | Implemented |
 | Research records | Validated by `titan-verify/scripts/artifacts.py research` | Implemented, tested |
-| Web access | Host capability | GrokTitan makes no network calls. External lookups use the host's own tools when the user's permissions allow them; without them the skill works from local sources and says so |
+| Web access | Host capability | TitanSkills makes no network calls. External lookups use the host's own tools when the user's permissions allow them; without them the skill works from local sources and says so |
 
 ## Modes
 

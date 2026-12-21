@@ -2,7 +2,7 @@
 
 The `platforms` section of `registry.json` declares each host capability per
 surface as `documented`, `observed`, `unverified`, `unknown` or `unavailable`.
-**Nothing is `observed` yet**: GrokTitan has not run on Grok at runtime. All
+**Nothing is `observed` yet**: TitanSkills has not run on Grok at runtime. All
 sources are official docs read on 2026-12-16 (cached excerpts are listed in
 `research/grok-ecosystem.md`).
 
@@ -18,7 +18,7 @@ sources are official docs read on 2026-12-16 (cached excerpts are listed in
 | skill_discovery | documented | documented | documented | unknown | Bot skills are created conversationally; no file format is documented |
 | scripts | documented | documented | documented | unknown | |
 | subagents | documented | documented | documented | unknown | |
-| hooks | documented | documented | documented (no `sessionStart`) | unavailable | GrokTitan never depends on hooks (ADR-003) |
+| hooks | documented | documented | documented (no `sessionStart`) | unavailable | TitanSkills never depends on hooks (ADR-003) |
 | mcp | documented | documented | documented | documented | |
 
 `generic` (any other Agent Skills client) declares everything `unknown`.
@@ -37,6 +37,6 @@ sources are official docs read on 2026-12-16 (cached excerpts are listed in
 
 ## No fake detection
 
-GrokTitan does not probe the environment, call network APIs or read host
+TitanSkills does not probe the environment, call network APIs or read host
 configuration to "detect" a platform. The agent knows its own tool list. The
 tools accept a declared `platform` and `host_capabilities`, and nothing more.

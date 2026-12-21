@@ -1,6 +1,6 @@
 # Evidence and methodology
 
-How the research findings turn into GrokTitan engineering decisions. Each entry
+How the research findings turn into TitanSkills engineering decisions. Each entry
 gives what the source supports, how strong it is, and the decision it drives.
 Sources were checked on 2026-12-16 through search-result abstracts and summaries.
 **Full papers were not read end to end in this milestone.** Effect sizes are
@@ -18,11 +18,11 @@ self-reports are labelled as such.
 
 **Decisions:**
 
-- **D-A1 (curation):** Every GrokTitan instruction is hand-curated and traced to an
+- **D-A1 (curation):** Every TitanSkills instruction is hand-curated and traced to an
   observed failure or a cited practice. No auto-generated skill content is
   shipped without human review and an eval.
 - **D-A2 (minimal always-on text):** The router body stays small (target ≤ ~2,000 words,
-  validator-enforced). GrokTitan does **not** ship a large `AGENTS.md` for user
+  validator-enforced). TitanSkills does **not** ship a large `AGENTS.md` for user
   projects.
 - **D-A3 (activation is unreliable):** The router description is written to trigger
   on broad build, design and debug work. Domain modules are loaded **by the router

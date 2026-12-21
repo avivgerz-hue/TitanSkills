@@ -10,7 +10,7 @@ Milestone 07 was completed with **zero monetary expenditure and zero live model 
 | B | Deterministic: local scripts with fixed inputs and outputs | produced |
 | C | Synthetic scenario: invented inputs that probe a validator | produced, always labelled synthetic |
 | D | Documentation-supported: an official source says so, not tested here | recorded with source and date |
-| E | Live runtime: GrokTitan observed working in a real Grok host | **pending, none exists** |
+| E | Live runtime: TitanSkills observed working in a real Grok host | **pending, none exists** |
 | F | Live comparative: matched runs of two arms with the same model | **pending, none exists** |
 
 A claim may rest on A to C only for what those categories can show (structure, determinism, validator behaviour). Nothing in A to D can show that a skill makes a model produce better work. `docs/claims-registry.json` records each public claim with its category and status; `docs/claims-policy.md` sets the rules.

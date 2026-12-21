@@ -1,6 +1,6 @@
 # Comprehensive evaluation (Milestone 10: Titan Evidence)
 
-This document is the single place for how GrokTitan is evaluated locally, what was found when the existing infrastructure was audited, and what is still unanswered. It answers **software questions** (class A) and **framework questions** (class B). It cannot answer **model performance questions** (class C: does GrokTitan improve generated software, design, actual provider usage or reliability). Those need authorised live comparative runs and remain unanswered. A passing local check is never evidence of a class C conclusion.
+This document is the single place for how TitanSkills is evaluated locally, what was found when the existing infrastructure was audited, and what is still unanswered. It answers **software questions** (class A) and **framework questions** (class B). It cannot answer **model performance questions** (class C: does TitanSkills improve generated software, design, actual provider usage or reliability). Those need authorised live comparative runs and remain unanswered. A passing local check is never evidence of a class C conclusion.
 
 The six names below are responsibilities, not services: no new skill, server, database or web application exists.
 
@@ -60,7 +60,7 @@ Both defects are fixed in M10 (the ignore pattern is anchored to the repository 
 | `eng-l-batch-import-recovery` (level 2) | error recovery and honest reporting in a batch operation |
 | `eng-m-dependency-compat` (level 3) | adapting to a changed dependency without editing or copying it |
 
-Because their author already knew GrokTitan, they are validation tasks, not holdouts. Existing holdouts (design-g/h/i, eng-i/j/k) were not touched, and nothing in the skills was tuned to any benchmark.
+Because their author already knew TitanSkills, they are validation tasks, not holdouts. Existing holdouts (design-g/h/i, eng-i/j/k) were not touched, and nothing in the skills was tuned to any benchmark.
 
 **Suites** (`checks.json`, `suites.json`): quick (4 checks), standard (12), comprehensive (19, about 25 s here), design, engineering, efficiency, integration, and `future-live`, which lists prepared protocols and is **never executable** (the runner refuses it). No suite starts a model.
 
@@ -129,8 +129,8 @@ Observed, not theorised:
 
 Direct repository inspection of the listed projects is outside this session's repository scope and was not attempted again. Two web searches (2026-12-17) returned **secondary** summaries, which are recorded as such and not as verified findings:
 
-- obra/superpowers: no published evaluation methodology of its own was found. Third-party work (a tool called Caliper; the academic SkillsBench) evaluates skills with and without them; SkillsBench reports that curated skills raised average task performance while self-generated skills gave negligible or negative benefit. This supports GrokTitan's plan to compare with and without the framework and its caution about instructions that merely add text.
-- rtk-ai/rtk: its README states token counts are estimated as bytes/4, the same kind of estimate GrokTitan uses. Independent write-ups (Quesma, JetBrains) report that claimed savings did not translate into lower cost in their tests. Treat this as a reason to keep reporting estimates as estimates, not as a verified conclusion about rtk.
+- obra/superpowers: no published evaluation methodology of its own was found. Third-party work (a tool called Caliper; the academic SkillsBench) evaluates skills with and without them; SkillsBench reports that curated skills raised average task performance while self-generated skills gave negligible or negative benefit. This supports TitanSkills's plan to compare with and without the framework and its caution about instructions that merely add text.
+- rtk-ai/rtk: its README states token counts are estimated as bytes/4, the same kind of estimate TitanSkills uses. Independent write-ups (Quesma, JetBrains) report that claimed savings did not translate into lower cost in their tests. Treat this as a reason to keep reporting estimates as estimates, not as a verified conclusion about rtk.
 - mksglu/context-mode: ships its own savings reporting; no independent benchmark was found and the maintainer is quoted as not having run quality benchmarks.
 
 No competitor is marked as lacking any feature, and no superiority is claimed. A feature matrix is not published because direct evidence was not gathered; entries would all be UNKNOWN or NOT EVALUATED.

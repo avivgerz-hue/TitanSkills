@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Build and check the GrokTitan public website (static, standard library only).
+"""Build and check the TitanSkills public website (static, standard library only).
 
     titan_site.py build [--out DIR]      write the static site (default: website/dist, which git ignores)
     titan_site.py check [--json]         build into a temporary folder and validate it (links, data, privacy, markup)

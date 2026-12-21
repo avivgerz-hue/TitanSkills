@@ -2,9 +2,9 @@
 
 > Draft. Replace `<website address>` only after a deployment exists; otherwise link the repository. Re-check every number on the day.
 
-## GrokTitan 0.12.0-preview.1: a technical preview of nine Agent Skills for Grok Build and Grok Bot
+## TitanSkills 0.12.0-preview.1: a technical preview of nine Agent Skills for Grok Build and Grok Bot
 
-GrokTitan is an independent, MIT-licensed set of nine Agent Skills: a Core router and eight specialists for design, engineering, verification, research, product, context, memory and workflow. It gives the agent you already use structured methods, deterministic local checks and an honest way to report what it verified. It does not change the model.
+TitanSkills is an independent, MIT-licensed set of nine Agent Skills: a Core router and eight specialists for design, engineering, verification, research, product, context, memory and workflow. It gives the agent you already use structured methods, deterministic local checks and an honest way to report what it verified. It does not change the model.
 
 **What is in the preview**
 
@@ -23,4 +23,4 @@ Read the getting-started guide in the repository, preview an install, and run th
 
 Independent community project. Not affiliated with, endorsed by or supported by xAI or SpaceXSI.
 
-Repository: https://github.com/avivgerz-hue/GrokTitan
+Repository: https://github.com/avivgerz-hue/TitanSkills

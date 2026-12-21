@@ -21,7 +21,7 @@ Version **0.12.0-preview.1**, a **technical preview**. This page says what is fi
 | Distribution formats | 5: plain skills, native plugin, portable agent plugin, marketplace layout, Bot kit |
 | Release artifacts, checksums, manifest | none existed |
 | Actually tested OS | Linux only |
-| Remote CI runs | 5 recorded, 0 results: every job ended without starting any step (annotation: account payment or spending limit). Not touched by GrokTitan |
+| Remote CI runs | 5 recorded, 0 results: every job ended without starting any step (annotation: account payment or spending limit). Not touched by TitanSkills |
 | Initial context, APEX routes (estimates) | 17,758 (premium website) and 18,710 (complete app) against advisory targets of 14,000: open as IR-03 |
 | Open security limits | no sandbox, no signing, race windows, heuristic secret scan, tag-pinned CI actions |
 
@@ -45,7 +45,7 @@ One canonical semver version; reproducible release zips with a manifest and chec
 | Working tree equals committed source | `release.py check` | checked |
 | Skills, registry, context audit, compatibility matrix, reference graph, claims, register, benchmark integrity, comprehensive evaluation, tests on 3.11 to 3.13, in a fresh clone | `python3 tools/clean_clone.py` | local reproduction of CI |
 | Release artifacts verify against the manifest | `release.py build` then `release.py verify` | checked |
-| Remote CI result | none | **not-run** (jobs do not start; not a GrokTitan defect and not changed by it) |
+| Remote CI result | none | **not-run** (jobs do not start; not a TitanSkills defect and not changed by it) |
 | Live Grok discovery and behaviour | `docs/runtime-validation.md` | **not-run** |
 | Signature | none | **not-run** (artifacts are unsigned) |
 

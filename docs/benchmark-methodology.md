@@ -5,7 +5,7 @@ Nothing in this repository claims a performance improvement.
 
 ## 1. Questions
 
-1. Does GrokTitan improve task **quality** (acceptance criteria met) against stock Grok?
+1. Does TitanSkills improve task **quality** (acceptance criteria met) against stock Grok?
 2. What does it **cost**: tokens, tool calls, wall time, tool-output bytes?
 3. Does ECO stay near stock cost on trivial tasks (the overhead question; see
    context-mode's negative result, A4)?
@@ -15,10 +15,10 @@ Nothing in this repository claims a performance improvement.
 
 | Arm | Description | Phase |
 |---|---|---|
-| A | Stock Grok Build (no GrokTitan files present) | Phase 1 |
-| B | Grok Build + GrokTitan installed in the project skill directory | Phase 1 |
+| A | Stock Grok Build (no TitanSkills files present) | Phase 1 |
+| B | Grok Build + TitanSkills installed in the project skill directory | Phase 1 |
 | C | Stock Grok Bot | Phase 2 (after the Bot skill format is verified) |
-| D | Grok Bot + GrokTitan (saved as a Bot skill) | Phase 2 |
+| D | Grok Bot + TitanSkills (saved as a Bot skill) | Phase 2 |
 
 Arms A and B run through the **Grok Build SDK** (`Agent.prompt` /
 `agent.send` with `local: { cwd }`), which gives `durationMs`, a typed tool-call
@@ -31,7 +31,7 @@ Phase 2 cost metrics will be marked unavailable except wall time.
 ## 3. Controls
 
 - The same task prompt text, byte for byte, in both arms. In arm B the prompt does **not**
-  mention GrokTitan, because we test natural activation. A secondary variant B′ invokes
+  mention TitanSkills, because we test natural activation. A secondary variant B′ invokes
   `/groktitan` explicitly, so activation failure can be separated from skill effect.
 - The same starting files (a fresh copy per run, with the git SHA recorded), the same tools,
   permission mode, sandbox profile and network policy.

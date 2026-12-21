@@ -1,8 +1,8 @@
 # Configuration
 
-GrokTitan has **no configuration file, no settings server and no hidden defaults**. Everything you can set is a command-line option of a local tool, one environment variable, or a plain sentence in your request. This page lists exactly those, with defaults, precedence and what happens on an invalid value. If a setting is not here, it does not exist.
+TitanSkills has **no configuration file, no settings server and no hidden defaults**. Everything you can set is a command-line option of a local tool, one environment variable, or a plain sentence in your request. This page lists exactly those, with defaults, precedence and what happens on an invalid value. If a setting is not here, it does not exist.
 
-GrokTitan never edits Grok's own configuration (`config.toml`, plugin settings, hooks, shell startup files or PATH).
+TitanSkills never edits Grok's own configuration (`config.toml`, plugin settings, hooks, shell startup files or PATH).
 
 ## Installation settings (`tools/install.py`)
 
@@ -72,4 +72,4 @@ Titan Memory is **opt-in**: nothing is saved unless you ask. A saved file is pla
 
 ## Environment variables
 
-`GROK_HOME` (above) is the only one GrokTitan's tools read for configuration. Evaluation tools pass a **reduced** environment to the processes they start, and never forward tokens. No tool reads credentials.
+`GROK_HOME` (above) is the only one TitanSkills's tools read for configuration. Evaluation tools pass a **reduced** environment to the processes they start, and never forward tokens. No tool reads credentials.

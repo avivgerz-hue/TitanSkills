@@ -518,7 +518,8 @@ class Installer(unittest.TestCase):
     def test_user_scopes_use_the_given_home_not_the_real_one(self):
         fake_home = self.base / "home"
         fake_home.mkdir()
-        for scope, expect in (("agents-user", ".agents/skills"), ("cursor-user", ".cursor/skills"), ("terminal-user", ".grok/skills")):
+        for scope, expect in (("agents-user", ".agents/skills"), ("cursor-user", ".cursor/skills"), ("terminal-user", ".grok/skills"),
+                              ("claude-user", ".claude/skills")):
             rc, out, _ = run_cli(install.main, ["plan", "--scope", scope, "--home", str(fake_home)])
             self.assertEqual(rc, 0)
             self.assertIn((fake_home / expect).as_posix(), out.replace("\\", "/"))

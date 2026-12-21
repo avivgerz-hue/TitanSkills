@@ -156,7 +156,7 @@ class BuiltSite(unittest.TestCase):
         win = page[page.index('id="os-win"'):]
         win = win[:win.index("</ol>")]
         for part in (unix, win):
-            self.assertIn("cd GrokTitan", part)
+            self.assertIn("cd TitanSkills", part)
             self.assertIn("grok</code>", part)
         self.assertIn("python3 tools/install.py plan --scope terminal-project --project ~/my-project", unix)
         self.assertIn('python tools/install.py plan --scope terminal-project --project "$HOME\\my-project"', win)

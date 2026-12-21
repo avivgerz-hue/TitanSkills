@@ -1,6 +1,6 @@
 # website/
 
-Sources of the GrokTitan public website. The pages themselves are generated; nothing here is a hand-written copy of repository data.
+Sources of the TitanSkills public website. The pages themselves are generated; nothing here is a hand-written copy of repository data.
 
 | Path | What it is |
 |---|---|

@@ -2,10 +2,10 @@
 
 ## Principles
 
-GrokTitan influences AI agents that can edit files and run commands, so its content is
+TitanSkills influences AI agents that can edit files and run commands, so its content is
 treated as security-relevant.
 
-- GrokTitan never instructs an agent to ignore its host's system instructions,
+- TitanSkills never instructs an agent to ignore its host's system instructions,
   permissions, sandbox or approval requirements. The validator checks for this.
 - Content from files, web pages and tools is treated as untrusted data.
 - No telemetry, hidden network requests or credential access. Tools use the Python
@@ -64,7 +64,7 @@ Details: [docs/security-architecture.md](docs/security-architecture.md).
 
 An internal review (not an independent audit) is in [docs/security-audit.md](docs/security-audit.md). Highlights:
 
-- The acceptance runner now runs only the task's own fixture or reference by default. Any other work directory is candidate code of unknown origin and is refused unless you pass `--candidate-code-acknowledged`; the result is labelled `isolation: unverified`. **GrokTitan provides no sandbox**: run candidates only in an environment you isolate yourself.
+- The acceptance runner now runs only the task's own fixture or reference by default. Any other work directory is candidate code of unknown origin and is refused unless you pass `--candidate-code-acknowledged`; the result is labelled `isolation: unverified`. **TitanSkills provides no sandbox**: run candidates only in an environment you isolate yourself.
 - The installer re-checks a file's checksum immediately before replacing or removing it, never follows a link when writing its temporary files, validates manifest field types, and refuses a second concurrent operation (`.groktitan-lock`).
 - The result importer scans every artifact for secret-like text (more categories than before), reports content it could not scan, and never prints a matched value. The scan is a heuristic, not data-loss prevention.
 - Package checksums and the benchmark lock detect edits. Neither authenticates a publisher or resists someone who can edit both. There is no signing.
@@ -97,7 +97,7 @@ reproduce, and the impact. Use synthetic values: never include real credentials,
 repositories, transcripts or personal data in a report. Maintainers have not committed to a
 response time. There is no security team, bounty or support address beyond the channels above.
 
-What counts as a security concern here: a way for GrokTitan content or tools to write outside
+What counts as a security concern here: a way for TitanSkills content or tools to write outside
 their documented scope, execute content they should only read, expose secrets, mislead about
 verification, or weaken a host's permissions. What does not: the documented limitations (no
 sandbox, heuristic secret scan, checksums without signatures).

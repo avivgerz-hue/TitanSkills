@@ -15,6 +15,10 @@ DEST is `--scope NAME` (with --project / --home) or `--dest PATH`:
     agents-user       <home>/.agents/skills        Terminal UI and Agents Window, all projects
     cursor-project    <project>/.cursor/skills     Agents Window / Cloud Agents, this repository
     cursor-user       <home>/.cursor/skills        Agents Window, this machine
+    claude-project    <project>/.claude/skills     Tools that scan .claude/skills, this repository
+    claude-user       <home>/.claude/skills        Tools that scan .claude/skills, all projects
+
+For any other agent that reads Agent Skills, use `--dest PATH` with the folder its documentation names.
 
 Nothing is written without --apply. The installer only ever creates, replaces or
 removes files that its own manifest (`.groktitan-manifest.json`) lists, checked
@@ -47,6 +51,8 @@ SCOPES = {
     "agents-user": ("home", ".agents/skills"),
     "cursor-project": ("project", ".cursor/skills"),
     "cursor-user": ("home", ".cursor/skills"),
+    "claude-project": ("project", ".claude/skills"),
+    "claude-user": ("home", ".claude/skills"),
 }
 MANIFEST_SCHEMA = "groktitan-install/1"
 JOURNAL_SCHEMA = "groktitan-journal/1"

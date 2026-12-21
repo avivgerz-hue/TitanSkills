@@ -139,7 +139,7 @@ loads none of it.
 
 Read 2026-12-17: the Agent Skills specification at `agentskills.io/specification`. It recommends about 100
 tokens of metadata loaded at startup, SKILL.md instructions under 5,000 tokens and under 500 lines, resources
-loaded only when required, and references one level deep. GrokTitan matches this (Core 2,013 tokens; all
+loaded only when required, and references one level deep. TitanSkills matches this (Core 2,013 tokens; all
 `SKILL.md` bodies are under 2,000 words; references one level deep, now checked by `ref_graph.py`). The
 GitHub repositories named in the brief were **not** read: this session's repository scope excludes them and
 earlier requests returned HTTP 403, so no findings about them are claimed. Nothing was copied.

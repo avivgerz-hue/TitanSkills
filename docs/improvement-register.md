@@ -403,7 +403,7 @@ Improvement register for Milestone 08 planning. Types are kept apart on purpose:
 ### IR-28 Remote CI has never produced a result (P1, open)
 
 - **Problem or need:** All GitHub Actions runs show jobs that did not start (account billing or spending-limit condition reported by GitHub). The workflow uses tag-pinned actions.
-- **Evidence:** gh api actions runs and job annotation, 2026-12-17. M12 observed a fifth recorded run (the push of the M11 commit): jobs again ended without starting any step. GrokTitan changed no billing setting. (`docs/security-audit.md`)
+- **Evidence:** gh api actions runs and job annotation, 2026-12-17. M12 observed a fifth recorded run (the push of the M11 commit): jobs again ended without starting any step. TitanSkills changed no billing setting. (`docs/security-audit.md`)
 - **Capability:** CI
 - **Proposal:** When remote CI can run: pin actions by digest and record one passing run.
 - **Expected benefit:** Remote evidence for local claims.

@@ -26,7 +26,7 @@ All pages fetched 2026-12-16 from official hosts. Saved copies were kept outside
 
 **Cloud Agents.** Committed project skills are always available; `~/.agents/skills` is not copied; sync covers only `~/.cursor/skills`. Hooks from `.cursor/hooks.json`, environment from `.cursor/environment.json`.
 
-**Agent Plugins spec.** `plugin.json` requires `$schema` and `name`; the schema is closed (`version`, `description`, `author`, `homepage`, `repository`, `license`, `keywords`, `extensions`). Name: 1–64 chars, lowercase letters/digits/hyphens/periods, no `--` or `..`. Skills only as immediate children of `skills/`. GrokTitan's manifest was cross-checked once against the downloaded schema; the schema is not vendored.
+**Agent Plugins spec.** `plugin.json` requires `$schema` and `name`; the schema is closed (`version`, `description`, `author`, `homepage`, `repository`, `license`, `keywords`, `extensions`). Name: 1–64 chars, lowercase letters/digits/hyphens/periods, no `--` or `..`. Skills only as immediate children of `skills/`. TitanSkills's manifest was cross-checked once against the downloaded schema; the schema is not vendored.
 
 **Grok Bot.** Skills are saved from written instructions or a completed task; private skills are shared across your Bots; publishable to a team. No `SKILL.md` import is documented. Bot templates are public links exposing identity, description, skills and routines (not computer, logins or history); teams can disable them. App building is delegated to Cloud Agents; skill inheritance is not documented. All Bots share one computer.
 

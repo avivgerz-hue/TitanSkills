@@ -232,17 +232,17 @@
       "titan": "no (evaluated, not shipped)",
       "terminal": {
         "status": "DOCUMENTED",
-        "note": "Host supports hooks; GrokTitan ships none",
+        "note": "Host supports hooks; TitanSkills ships none",
         "source": "tui-hooks"
       },
       "agents_window": {
         "status": "DOCUMENTED",
-        "note": "Host supports hooks; GrokTitan ships none",
+        "note": "Host supports hooks; TitanSkills ships none",
         "source": "aw-plugin-ref"
       },
       "cloud": {
         "status": "DOCUMENTED",
-        "note": "Host runs command hooks from the repository; GrokTitan ships none",
+        "note": "Host runs command hooks from the repository; TitanSkills ships none",
         "source": "cloud-faq"
       },
       "bot": {
@@ -257,17 +257,17 @@
       "titan": "no (evaluated, not shipped)",
       "terminal": {
         "status": "DOCUMENTED",
-        "note": "Host supports MCP servers; GrokTitan ships none",
+        "note": "Host supports MCP servers; TitanSkills ships none",
         "source": "tui-settings"
       },
       "agents_window": {
         "status": "DOCUMENTED",
-        "note": "Host supports MCP; GrokTitan ships none",
+        "note": "Host supports MCP; TitanSkills ships none",
         "source": "aw-plugins"
       },
       "cloud": {
         "status": "DOCUMENTED",
-        "note": "Host supports HTTP and stdio MCP; GrokTitan ships none",
+        "note": "Host supports HTTP and stdio MCP; TitanSkills ships none",
         "source": "cloud-caps"
       },
       "bot": {
@@ -297,7 +297,7 @@
       },
       "bot": {
         "status": "PARTIAL",
-        "note": "Handoff in the reply only; the Bot keeps its own memory, which GrokTitan does not touch",
+        "note": "Handoff in the reply only; the Bot keeps its own memory, which TitanSkills does not touch",
         "source": "bot-bots"
       }
     },
@@ -397,7 +397,7 @@
       },
       "bot": {
         "status": "DOCUMENTED",
-        "note": "A template shares identity, description, skills and routines through a public link; GrokTitan has published none",
+        "note": "A template shares identity, description, skills and routines through a public link; TitanSkills has published none",
         "source": "bot-bots"
       }
     },
@@ -476,6 +476,14 @@
     "cursor-user": {
       "surfaces": "Grok Build Agents Window",
       "source": "https://docs.grok.com/build/agents-window/skills"
+    },
+    "claude-project": {
+      "surfaces": "Agent Skills tools that scan .claude/skills (see the tool's own documentation)",
+      "source": "https://agentskills.io/client-implementation/adding-skills-support"
+    },
+    "claude-user": {
+      "surfaces": "Agent Skills tools that scan ~/.claude/skills (see the tool's own documentation)",
+      "source": "https://agentskills.io/client-implementation/adding-skills-support"
     }
   }
 }

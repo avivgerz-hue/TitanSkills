@@ -1,6 +1,6 @@
 # Technical opportunities
 
-Original opportunities for GrokTitan, ranked by expected value per unit of
+Original opportunities for TitanSkills, ranked by expected value per unit of
 effort, given the evidence in `evidence-and-methodology.md` and the gaps found in
 `competitive-analysis.md`. "Status" tells *planned* apart from *implemented*.
 
@@ -14,7 +14,7 @@ effort, given the evidence in `evidence-and-methodology.md` and the gaps found i
 | O6 | **Objective UI checks script** (contrast, horizontal overflow, missing labels, focus visibility, broken anchors) using Playwright when available | Deterministic checks are reliable external feedback (C1) | Small, standard-library-first, *no aesthetic scores*; subjective critique labelled separately | P0 | Not started |
 | O7 | **Bounded-output conventions** (failures in full, passes summarized, `head`/`grep` first) as *advice* plus small scripts | Ideas from RTK and context-mode without silent rewriting or a binary dependency | Advisory and transparent; never hides errors | P0 | In the router (advice) |
 | O8 | **Paired micro-benchmark** using the Grok Build SDK `TokenUsage` with negative rows kept | context-mode shows the method; nobody publishes with/without on Grok | Small (≤6 tasks × 2 arms × 3 seeds), cost-aware | P0 | Methodology done |
-| O9 | **Skill validator** with spec rules, Grok compatibility warnings, size budget and safety lint | Spec rules are known; nothing checks *coercive or unsafe phrasing* | Original standard-library validator; enforces GrokTitan's own budgets | P0 | **Implemented** (`tools/validate_skills.py`) |
+| O9 | **Skill validator** with spec rules, Grok compatibility warnings, size budget and safety lint | Spec rules are known; nothing checks *coercive or unsafe phrasing* | Original standard-library validator; enforces TitanSkills's own budgets | P0 | **Implemented** (`tools/validate_skills.py`) |
 | O10 | Grok Bot content adaptation (a "teachable" skill text the Bot can save) | Bot skill format is undocumented; conversational save is documented | Bot-specific path, not a file installer | P1 | Not started |
 | O11 | Titan Memory as a reviewable `docs/decisions` convention, not hidden state | Bot has native memory; Build has `AGENTS.md`; secrets must not persist | Local, plain Markdown, user-reviewed | P1 | Not started |
 | O12 | Optional Agents Window `postToolUse` hook to run the objective UI checks | Hooks exist but differ per surface; not at Cloud session start | Strictly opt-in; P2 after O6 proves value | P2 | Not started |

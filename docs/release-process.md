@@ -36,4 +36,4 @@ No network, account or paid service is needed: `python3 -m unittest discover -s 
 
 ## Remote CI
 
-`.github/workflows/ci.yml` is kept as written. It has not produced a result (the jobs do not start), so it is documented as pending, not as passing. GrokTitan does not change billing, create accounts or re-trigger it.
+`.github/workflows/ci.yml` is kept as written. It has not produced a result (the jobs do not start), so it is documented as pending, not as passing. TitanSkills does not change billing, create accounts or re-trigger it.

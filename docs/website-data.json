@@ -196,7 +196,7 @@
       "environment": "Grok Build Terminal UI, Agents Window and Cloud Agents (project skills only for Cloud Agents).",
       "includes": "Nine skill folders (SKILL.md, references, data, helper scripts), LICENSE, THIRD_PARTY_NOTICES.md.",
       "install": "python3 tools/install.py install --scope <scope> --apply (the installer builds this layout from the source tree), or copy the folders by hand.",
-      "scopes": "terminal-project, terminal-user, agents-project, agents-user, cursor-project, cursor-user",
+      "scopes": "terminal-project, terminal-user, agents-project, agents-user, cursor-project, cursor-user, claude-project, claude-user",
       "activation": "The host discovers skills in its skills folders; invoke by name (for example /groktitan) or let the host select.",
       "dependencies": "None to load the skills. Python 3.11+ only for the optional helper scripts; Node and Playwright only for the optional layout and interaction probes.",
       "validation": "Statically validated and tested on synthetic folders.",

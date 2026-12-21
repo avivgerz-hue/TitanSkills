@@ -1,4 +1,4 @@
-"""HTML pages for the GrokTitan website (used by tools/titan_site.py; standard library only).
+"""HTML pages for the TitanSkills website (used by tools/titan_site.py; standard library only).
 
 All text that comes from data is escaped here. Interactive parts are progressive: every page is complete
 without JavaScript (all panels visible), and website/src/app.js turns them into tabs, filters and selectors.
@@ -32,7 +32,7 @@ DOC_GROUPS = [
     ("Installation", [("install-terminal", "docs/installation/grok-build-terminal.md"),
                       ("install-agents-window", "docs/installation/grok-build-agents-window.md"),
                       ("install-cloud", "docs/installation/grok-build-cloud.md"),
-                      ("install-bot", "docs/installation/grok-bot.md"), ("install-manual", "docs/installation/manual.md"),
+                      ("install-bot", "docs/installation/grok-bot.md"), ("install-other", "docs/installation/other-agents.md"), ("install-manual", "docs/installation/manual.md"),
                       ("troubleshooting", "docs/installation/troubleshooting.md"), ("titan-connect", "docs/titan-connect.md")]),
     ("Core concepts", [("architecture", "docs/architecture.md"), ("execution-profiles", "docs/execution-profiles.md"),
                        ("context-policy", "docs/context-policy.md"), ("quality-governor", "docs/quality-governor.md"),
@@ -148,7 +148,7 @@ def layout(d: dict, path: str, title: str, description: str, body: str, active: 
     rev = src.get("revision") or "unknown"
     state = "clean source" if src.get("state") == "clean" else "uncommitted changes"
     js = "".join(f'<script src="{rel}assets/{s}" defer></script>' for s in (*scripts, "app.js"))
-    full_title = f"{title} · GrokTitan" if title != "GrokTitan" else "GrokTitan: Same model. Greater power."
+    full_title = f"{title} · TitanSkills" if title != "TitanSkills" else "TitanSkills: Same model. Greater power."
     return f"""<!doctype html>
 <html lang="en" class="no-js">
 <head>
@@ -164,7 +164,7 @@ def layout(d: dict, path: str, title: str, description: str, body: str, active: 
 <meta property="og:title" content="{e(full_title)}">
 <meta property="og:description" content="{e(description)}">
 <meta property="og:image" content="{e(og_img)}">
-<meta property="og:image:alt" content="GrokTitan: Same model. Greater power. An independent open-source skill framework, technical preview.">
+<meta property="og:image:alt" content="TitanSkills: Same model. Greater power. An independent open-source skill framework, technical preview.">
 <meta name="twitter:card" content="summary_large_image">
 {og_url}{canon}
 <link rel="icon" href="{rel}assets/brand/favicon.svg" type="image/svg+xml">
@@ -175,7 +175,7 @@ def layout(d: dict, path: str, title: str, description: str, body: str, active: 
 <a class="skip" href="#main">Skip to content</a>
 <header class="masthead">
   <div class="wrap masthead-bar">
-    <a class="brand" href="{rel}index.html" aria-label="GrokTitan home">{mark_svg()}<span class="brand-name">GrokTitan</span></a>
+    <a class="brand" href="{rel}index.html" aria-label="TitanSkills home">{mark_svg()}<span class="brand-name">TitanSkills</span></a>
     <a class="build-tag" href="{rel}releases.html"><span class="build-version">{e(p['version'])}</span> <span class="build-maturity">technical preview</span></a>
     <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
     <nav id="site-nav" class="site-nav" aria-label="Primary"><ul>{nav}</ul></nav>
@@ -187,7 +187,7 @@ def layout(d: dict, path: str, title: str, description: str, body: str, active: 
 <footer class="colophon">
   <div class="wrap colophon-grid">
     <div class="colophon-brand">
-      <p class="brand brand-static">{mark_svg()}<span class="brand-name">GrokTitan</span></p>
+      <p class="brand brand-static">{mark_svg()}<span class="brand-name">TitanSkills</span></p>
       <p class="colophon-line">Same model. Greater power. A brand line, not a measurement.</p>
       <p class="independence">{e(p['independence'])} Grok is a trademark of its owner and is named here only to describe compatibility.</p>
     </div>
@@ -289,7 +289,7 @@ def terminal(d: dict, ids: tuple[str, ...] = ("plan", "install", "uninstall"), l
         blocks.append(f'<div class="term-block" data-term-step="{n}"><p class="term-cmd"><span class="term-prompt" aria-hidden="true">$</span> '
                       f'<code class="term-typed">{e(s["command"])}</code></p><pre class="term-out">{lines}</pre></div>')
     return (f'<figure class="terminal" data-terminal><div class="term-bar"><span class="term-dots" aria-hidden="true"><i></i><i></i><i></i></span>'
-            f'<span class="term-title">GrokTitan checkout · bash</span><button type="button" class="term-replay" data-term-replay hidden>Replay</button></div>'
+            f'<span class="term-title">TitanSkills checkout · bash</span><button type="button" class="term-replay" data-term-replay hidden>Replay</button></div>'
             f'<ol class="term-chips" aria-hidden="true">{chips}</ol>'
             f'<div class="term-screen" tabindex="0" role="region" aria-label="{e(label)}">{"".join(blocks)}</div>'
             '<figcaption>Real output of <code>tools/install.py</code>, captured when this site was built, '
@@ -397,9 +397,9 @@ def page_home(d: dict) -> str:
   <div class="hero-bg" aria-hidden="true"><span class="hero-grid-lines"></span><span class="glow-orb orb-1"></span><span class="glow-orb orb-2"></span></div>
   <div class="wrap hero-grid">
     <div class="hero-copy">
-      <p class="kicker"><span class="kicker-dot" aria-hidden="true"></span>Open-source Agent Skills for Grok Build and Grok Bot</p>
+      <p class="kicker"><span class="kicker-dot" aria-hidden="true"></span>Open-source Agent Skills for every AI agent</p>
       <h1 id="hero-title" class="hero-title"><span class="line"><span class="w">Same</span> <span class="w">model.</span></span> <span class="line hero-accent"><span class="w">Greater</span> <span class="w">power.</span></span></h1>
-      <p class="hero-lede">GrokTitan is an independent framework of nine Agent Skills: a Core router and eight specialists for
+      <p class="hero-lede">TitanSkills is an independent framework of nine Agent Skills: a Core router and eight specialists for
       design, engineering, verification, research, product, context, memory and workflow. It gives the agent you already
       use structured methods, deterministic checks and an honest way to report what it verified.</p>
       <div class="actions"><a class="button button-primary shine" href="usage.html">Start in 60 seconds</a>
@@ -437,7 +437,7 @@ def page_home(d: dict) -> str:
 
 <section class="band band-anatomy" aria-labelledby="anatomy">
   <div class="wrap">
-    {section_head('01', 'Watch a request move through GrokTitan', 'anatomy', 'Pick a task. Core turns its metadata into a profile, loads only the skills it needs, and names the checks that must pass before the work can be called verified.')}
+    {section_head('01', 'Watch a request move through TitanSkills', 'anatomy', 'Pick a task. Core turns its metadata into a profile, loads only the skills it needs, and names the checks that must pass before the work can be called verified.')}
     {anatomy(d)}
   </div>
 </section>
@@ -505,12 +505,12 @@ def page_home(d: dict) -> str:
     <p class="index-label"><span>07</span></p>
     <h2 id="contribute-h" class="finale-title">Give the agent you already use a method.</h2>
     <p class="lede">Install it in a minute, remove it in one command. Then help shape what comes next.</p>
-    <div class="actions"><a class="button button-primary shine" href="usage.html">How to use GrokTitan</a><a class="button" href="contribute.html">How to contribute</a><a class="button button-ghost" href="security.html">Security and trust</a></div>
+    <div class="actions"><a class="button button-primary shine" href="usage.html">How to use TitanSkills</a><a class="button" href="contribute.html">How to contribute</a><a class="button button-ghost" href="security.html">Security and trust</a></div>
   </div>
 </section>
 """
-    return layout(d, "index.html", "GrokTitan",
-                  "GrokTitan: an independent open-source framework of nine Agent Skills for Grok Build and Grok Bot. "
+    return layout(d, "index.html", "TitanSkills",
+                  "TitanSkills: an independent open-source framework of nine Agent Skills for Grok Build, Grok Bot and any agent that reads Agent Skills. "
                   "Technical preview with deterministic tools, honest evidence and preview-first installation.",
                   body, "", data_blocks=json_block("hero-routes", hero_data))
 
@@ -529,15 +529,15 @@ def quickstart(d: dict, repo: str) -> str:
         tabs.append(f'<button type="button" role="tab" id="os-tab-{key}" aria-controls="os-{key}" aria-selected="{sel}" class="wt-tab">{e(name)}</button>')
         scope = f"--scope terminal-project --project {proj}"
         steps = [
-            ("Get the source", cmd(f"git clone {repo}" + chr(10) + "cd GrokTitan", lang),
-             "<strong>Writes:</strong> a new <code>GrokTitan</code> folder where you run it. Run the next two steps from inside it."),
+            ("Get the source", cmd(f"git clone {repo}" + chr(10) + "cd TitanSkills", lang),
+             "<strong>Writes:</strong> a new <code>TitanSkills</code> folder where you run it. Run the next two steps from inside it."),
             ("Preview", cmd(f"{py} tools/install.py plan {scope}", lang),
              "<strong>Writes nothing.</strong> Read the destination and the list of files it would create."),
             ("Apply and check", cmd(f"{py} tools/install.py install {scope} --apply" + chr(10) + f"{py} tools/doctor.py check {scope}", lang),
              f"<strong>Writes:</strong> <code>.grok/skills/</code> inside your project{files}. The doctor only reads."),
             ("Open your project and start Grok", cmd(f"cd {proj}" + chr(10) + "grok", lang),
              "Grok Build loads project skills from <code>.grok/skills/</code> in the folder you start it from, so start it inside your project. "
-             "<code>grok</code> is Grok Build&rsquo;s terminal command; GrokTitan does not install it."),
+             "<code>grok</code> is Grok Build&rsquo;s terminal command; TitanSkills does not install it."),
             ("Ask Grok", '<p class="say"><q>List your skills.</q></p>',
              "Or invoke <code>/groktitan</code>. Then ask for real work in your own words."),
         ]
@@ -547,7 +547,7 @@ def quickstart(d: dict, repo: str) -> str:
     note = ('<div class="notice placeholder-note"><p><strong>Replace the project path.</strong> <code>~/my-project</code> (macOS, Linux) and '
             '<code>"$HOME\\my-project"</code> (Windows) stand for <em>your</em> project: the folder of the code you want Grok to work on, '
             'for example <code>~/code/shop</code> or <code>"C:\\Users\\you\\code\\shop"</code>. Use the same path in every command. '
-            'The <code>GrokTitan</code> folder is only where you run the installer from; the skills are copied into your project.</p></div>')
+            'The <code>TitanSkills</code> folder is only where you run the installer from; the skills are copied into your project.</p></div>')
     return (f'{note}<div class="os-tabs" data-tabs data-nohash><div class="wt-tabs" role="tablist" aria-label="Your system">{"".join(tabs)}</div>'
             f'{"".join(panels)}</div>')
 
@@ -597,24 +597,24 @@ def page_usage(d: dict) -> str:
 <section class="page-intro page-intro-usage"><div class="wrap usage-intro">
   <div><p class="kicker">How to use</p>
   <h1>Install it, ask for work, read the report.</h1>
-  <p class="lede">GrokTitan is a set of skills your Grok Build agent reads. You do not run it like an app: you put the skills where Grok
-  looks for them, then ask for work as usual. This page takes you from nothing to a checked install, then shows what to ask for.</p>
+  <p class="lede">TitanSkills is a set of skills your AI agent reads. You do not run it like an app: you put the skills where your agent
+  looks for them (the examples use Grok Build; other agents are covered in the install centre), then ask for work as usual. This page takes you from nothing to a checked install, then shows what to ask for.</p>
 </div>
   <nav class="usage-toc" aria-label="On this page"><ol>{toc_html}</ol></nav>
 </div></section>
 
 <section class="band" aria-labelledby="u-minute"><div class="wrap">
-  {section_head('01', 'In one minute', 'u-minute', 'Five steps. Cloning downloads GrokTitan into a new folder; the preview writes nothing; only <code>--apply</code> writes into your project.')}
+  {section_head('01', 'In one minute', 'u-minute', 'Five steps. Cloning downloads TitanSkills into a new folder; the preview writes nothing; only <code>--apply</code> writes into your project.')}
   {quickstart(d, repo)}
 </div></section>
 
 <section class="band band-tint" aria-labelledby="u-before"><div class="wrap split">
   {section_head('02', 'Before you start', 'u-before')}
   <ul class="ticks reveal">
-    <li><strong>To use the skills:</strong> a Grok Build surface that reads skills folders. Nothing else.</li>
+    <li><strong>To use the skills:</strong> an AI agent that reads Agent Skills folders. Nothing else.</li>
     <li><strong>For the installer and helpers:</strong> Python 3.11 or newer (<code>python3 --version</code>). Standard library only; nothing is downloaded.</li>
     <li><strong>Optional:</strong> Node and a Playwright you already have, for the local layout probes. Skills load without them.</li>
-    <li><strong>No API key, account or payment.</strong> GrokTitan never talks to the network.</li>
+    <li><strong>No API key, account or payment.</strong> TitanSkills never talks to the network.</li>
   </ul>
 </div></section>
 
@@ -671,7 +671,7 @@ def page_usage(d: dict) -> str:
   </ul>
 </div></section>
 """
-    return layout(d, "usage.html", "How to use", "How to use GrokTitan: install the skills safely, check the result, ask Grok for work, "
+    return layout(d, "usage.html", "How to use", "How to use TitanSkills: install the skills safely, check the result, ask Grok for work, "
                   "choose a profile and remove it again. With real installer output.", body, "usage")
 
 
@@ -796,11 +796,11 @@ def page_capabilities(d: dict) -> str:
 <section class="band" aria-labelledby="advanced"><div class="wrap">
   {section_head('03', 'Advanced mechanisms', 'advanced', 'Added in milestones 08 and 09. Local, deterministic and bounded. None has been measured on a live agent, so none is claimed to make the model smarter.')}
   <div class="mechs">{adv_html}</div>
-  <p class="fineprint">Commands are run from a GrokTitan checkout. Words in capitals (ROOT, PATH, DIR, FILE) are placeholders. Details: <a href="docs/advanced-intelligence.html">Advanced intelligence</a>.</p>
+  <p class="fineprint">Commands are run from a TitanSkills checkout. Words in capitals (ROOT, PATH, DIR, FILE) are placeholders. Details: <a href="docs/advanced-intelligence.html">Advanced intelligence</a>.</p>
 </div></section>
 """
     return layout(d, "capabilities.html", "Capabilities",
-                  "Explore GrokTitan's nine Agent Skills, the architecture that routes a task to them, and the deterministic mechanisms behind them.",
+                  "Explore TitanSkills's nine Agent Skills, the architecture that routes a task to them, and the deterministic mechanisms behind them.",
                   body, "capabilities", data_blocks=json_block("arch-nodes", {nid: {"name": n, "text": t, "src": s} for nid, n, _k, t, s in ARCH_NODES}))
 
 
@@ -883,7 +883,7 @@ def page_playground(d: dict) -> str:
     blocks = (json_block("route-grid", d["routes"]) + json_block("pattern-data", {"selections": pd["selections"]})
               + json_block("contrast-parity", d["contrast"]))
     return layout(d, "playground.html", "Playground",
-                  "Operate GrokTitan's deterministic mechanisms in the browser: routing, a WCAG contrast calculator and the engineering pattern explorer. No model or network.",
+                  "Operate TitanSkills's deterministic mechanisms in the browser: routing, a WCAG contrast calculator and the engineering pattern explorer. No model or network.",
                   body, "playground", scripts=("contrast.js",), data_blocks=blocks)
 
 
@@ -962,7 +962,7 @@ def page_context(d: dict) -> str:
 </div></section>
 """
     return layout(d, "context.html", "Context lab",
-                  "Planned instruction footprints for GrokTitan's documented routes, by capability and phase, against advisory targets. Estimates, not provider usage.",
+                  "Planned instruction footprints for TitanSkills's documented routes, by capability and phase, against advisory targets. Estimates, not provider usage.",
                   body, "context")
 
 
@@ -1023,14 +1023,14 @@ def page_install(d: dict) -> str:
   <p class="kicker">Install</p>
   <h1>Install with a preview, verify, remove cleanly</h1>
   <p class="lede">Every command here is taken from the installation guides or built from options the installer defines.
-  Nothing on this page runs anything: you copy a command, read it and run it yourself from a GrokTitan checkout.</p>
-  <aside class="notice" aria-label="Before you install"><p><strong>Before you install:</strong> GrokTitan is a technical preview.
+  Nothing on this page runs anything: you copy a command, read it and run it yourself from a TitanSkills checkout.</p>
+  <aside class="notice" aria-label="Before you install"><p><strong>Before you install:</strong> TitanSkills is a technical preview.
   The skill layouts follow Grok's published documentation. <a href="usage.html">New here? Start with the how-to guide</a>.</p></aside>
 </div></section>
 
 <section class="band" aria-labelledby="choose"><div class="wrap">
   {section_head('01', 'Choose your environment', 'choose')}
-  <fieldset class="env-picker" data-env-picker><legend>Where will you use GrokTitan?</legend>{radios}</fieldset>
+  <fieldset class="env-picker" data-env-picker><legend>Where will you use TitanSkills?</legend>{radios}</fieldset>
   <div class="env-panels">{''.join(guide_rows)}</div>
 </div></section>
 
@@ -1041,7 +1041,7 @@ def page_install(d: dict) -> str:
       <label for="b-os">Your system</label><select id="b-os"><option value="unix" selected>macOS / Linux (bash, zsh)</option><option value="win">Windows PowerShell</option></select>
       <label for="b-scope">Scope</label><select id="b-scope">{scope_opts}</select>
       <label for="b-project">Project folder</label><input id="b-project" type="text" value="~/my-project" spellcheck="false" autocomplete="off" aria-describedby="b-project-hint">
-      <p id="b-project-hint" class="hint">The folder of <em>your</em> project (replace the example). Used by <code>*-project</code> scopes; user scopes install under your home folder instead. Run the commands from the <code>GrokTitan</code> folder.</p>
+      <p id="b-project-hint" class="hint">The folder of <em>your</em> project (replace the example). Used by <code>*-project</code> scopes; user scopes install under your home folder instead. Run the commands from the <code>TitanSkills</code> folder.</p>
       <label for="b-set">Skills</label><select id="b-set">{set_opts}</select>
     </form>
     <div class="lab-output" data-builder-out>
@@ -1070,7 +1070,7 @@ def page_install(d: dict) -> str:
 </div></section>
 """
     return layout(d, "install.html", "Install",
-                  "Install GrokTitan safely: choose an environment, preview every file, apply on purpose, check with a read-only doctor, remove cleanly. Includes the Grok Bot text kit.",
+                  "Install TitanSkills safely: choose an environment, preview every file, apply on purpose, check with a read-only doctor, remove cleanly. Includes the Grok Bot text kit.",
                   body, "install")
 
 
@@ -1142,7 +1142,7 @@ def page_evidence(d: dict) -> str:
     <article class="dash-card"><h3>Distribution integrity</h3><p class="big">{len(rel['artifacts'])} formats</p>
       <p>Byte-reproducible zips with SHA-256 checksums, rebuilt and verified when this site was built.</p></article>
     <article class="dash-card"><h3>Live Grok</h3><p class="big">Unverified</p>
-      <p>No Grok host has been observed loading GrokTitan. Model-level effects are unmeasured.</p></article>
+      <p>No Grok host has been observed loading TitanSkills. Model-level effects are unmeasured.</p></article>
   </div>
 </div></section>
 
@@ -1153,7 +1153,7 @@ def page_evidence(d: dict) -> str:
     <li class="have"><span class="ecat">B</span><h3>Deterministic</h3><p>Local scripts with fixed inputs and outputs.</p><p class="state">Produced</p></li>
     <li class="have"><span class="ecat">C</span><h3>Synthetic scenario</h3><p>Invented inputs that probe a validator; always labelled synthetic.</p><p class="state">Produced</p></li>
     <li class="have"><span class="ecat">D</span><h3>Documentation-supported</h3><p>An official source says so; not tested here.</p><p class="state">Recorded with source and date</p></li>
-    <li class="missing"><span class="ecat">E</span><h3>Live runtime</h3><p>GrokTitan observed working in a real Grok host.</p><p class="state">None exists</p></li>
+    <li class="missing"><span class="ecat">E</span><h3>Live runtime</h3><p>TitanSkills observed working in a real Grok host.</p><p class="state">None exists</p></li>
     <li class="missing"><span class="ecat">F</span><h3>Live comparative</h3><p>Matched runs of two arms with the same model.</p><p class="state">None exists</p></li>
   </ol>
 </div></section>
@@ -1186,7 +1186,7 @@ def page_evidence(d: dict) -> str:
 </div></section>
 """
     return layout(d, "evidence.html", "Evidence",
-                  "GrokTitan's evidence: technical validation, evidence categories, every claim with its status and limits, compatibility, the benchmark catalog and open questions.",
+                  "TitanSkills's evidence: technical validation, evidence categories, every claim with its status and limits, compatibility, the benchmark catalog and open questions.",
                   body, "evidence")
 
 
@@ -1243,7 +1243,7 @@ def page_releases(d: dict) -> str:
 </div></section>
 """
     return layout(d, "releases.html", "Releases",
-                  f"GrokTitan {rel['version']} (technical preview): unpublished, unsigned artifacts with sizes and SHA-256 checksums, and how to rebuild and verify them.",
+                  f"TitanSkills {rel['version']} (technical preview): unpublished, unsigned artifacts with sizes and SHA-256 checksums, and how to rebuild and verify them.",
                   body, "releases")
 
 
@@ -1257,12 +1257,12 @@ def _first_release_section(md: str) -> str:
 def page_security(d: dict) -> str:
     items = [
         ("Preview-first installation", "install.py writes nothing without --apply and shows every file it would create, replace or keep."),
-        ("Managed-file ownership", "An install manifest lists what GrokTitan wrote, with checksums. Update and uninstall touch only listed, unchanged files; files you edited are kept and named."),
+        ("Managed-file ownership", "An install manifest lists what TitanSkills wrote, with checksums. Update and uninstall touch only listed, unchanged files; files you edited are kept and named."),
         ("Checksum verification", "Packages carry an inventory; release files carry SHA-256 checksums. Checksums detect change; they do not authenticate a publisher."),
         ("Read-only diagnostics", "doctor.py reads the folder you name and changes nothing. It never searches your home folder or prints environment variables."),
         ("Bounded repository inspection", "Repository helpers read files with size and count limits and never execute project code."),
         ("Local deterministic utilities", "Standard-library Python with no network calls, telemetry or credential access. Only two files in the repository start processes, with fixed argument lists."),
-        ("Candidate execution is not sandboxed", "When acceptance tests run candidate code, it runs as you with your files and network. Use a disposable environment you control; GrokTitan does not provide isolation."),
+        ("Candidate execution is not sandboxed", "When acceptance tests run candidate code, it runs as you with your files and network. Use a disposable environment you control; TitanSkills does not provide isolation."),
         ("Heuristic secret detection", "The importer's secret scan is a screen: encoded, split or novel secrets can pass, and ordinary text can be flagged."),
         ("Unsigned artifacts", "No signatures or build attestations exist."),
         ("Remaining race windows", "Between re-hashing and writing a file, a concurrent change is still possible; the standard library offers no portable race-free operations."),
@@ -1273,7 +1273,7 @@ def page_security(d: dict) -> str:
 <section class="page-intro"><div class="wrap">
   <p class="kicker">Security and trust</p>
   <h1>Trust boundaries, stated plainly</h1>
-  <p class="lede">GrokTitan's skills are instructions for an agent that already has your permissions. They must never tell it to
+  <p class="lede">TitanSkills's skills are instructions for an agent that already has your permissions. They must never tell it to
   override host instructions, permissions or approvals. Its tools are local and read before they write. Here is what that
   protects, and what it does not.</p>
 </div></section>
@@ -1292,7 +1292,7 @@ def page_security(d: dict) -> str:
 </div></section>
 """
     return layout(d, "security.html", "Security",
-                  "GrokTitan's security model: preview-first installs, managed files, read-only diagnostics and local tools, with the limits that remain (no sandbox, no signing, internal audit only).",
+                  "TitanSkills's security model: preview-first installs, managed files, read-only diagnostics and local tools, with the limits that remain (no sandbox, no signing, internal audit only).",
                   body, "")
 
 
@@ -1310,7 +1310,7 @@ def page_contribute(d: dict) -> str:
     body = f"""
 <section class="page-intro"><div class="wrap">
   <p class="kicker">Contribute</p>
-  <h1>Make GrokTitan measurable</h1>
+  <h1>Make TitanSkills measurable</h1>
   <p class="lede">No subscription or API credits are needed to contribute code, documentation or checks. Live evaluations need
   access you already have and are allowed to use. There is no large community yet; every careful contribution matters.</p>
 </div></section>
@@ -1326,14 +1326,14 @@ def page_contribute(d: dict) -> str:
   {section_head('03', 'House rules', 'rules')}
   <div class="prose"><ul>
   <li>No unsupported claims: numbers and "works on" statements need a result file or a dated official source.</li>
-  <li>Never weaken a test or a benchmark to make GrokTitan look better.</li>
+  <li>Never weaken a test or a benchmark to make TitanSkills look better.</li>
   <li>No network calls, telemetry, credential access or auto-executing scripts.</li>
   <li>Do not copy third-party text or code; record approved reuse first.</li></ul>
   <p>Full guide: <a href="docs/contributing.html">CONTRIBUTING</a>. Source: <a href="{e(d['wd']['project']['repository'])}" rel="noopener">GitHub repository</a>.</p></div>
 </div></section>
 """
     return layout(d, "contribute.html", "Contribute",
-                  "How to contribute to GrokTitan: runtime evidence, compatibility reports, deterministic tools, specialist knowledge, documentation and security.",
+                  "How to contribute to TitanSkills: runtime evidence, compatibility reports, deterministic tools, specialist knowledge, documentation and security.",
                   body, "")
 
 
@@ -1426,7 +1426,7 @@ def page_docs(d: dict) -> dict[str, str]:
   <div class="doc-groups">{groups_html}</div>
 </div></section>"""
     out["docs/index.html"] = layout(d, "docs/index.html", "Documentation",
-                                    "GrokTitan documentation: getting started, installation, concepts, the nine skills, evaluation, security, contributing and releases.",
+                                    "TitanSkills documentation: getting started, installation, concepts, the nine skills, evaluation, security, contributing and releases.",
                                     body, "docs", scripts=("search-index.js",))
     return out
 
@@ -1434,7 +1434,7 @@ def page_docs(d: dict) -> dict[str, str]:
 def page_404(d: dict) -> str:
     body = """<section class="page-intro"><div class="wrap"><p class="kicker">Not found</p><h1>This page does not exist</h1>
 <p class="lede">It may have moved. Try the <a href="index.html">home page</a> or the <a href="docs/index.html">documentation</a>.</p></div></section>"""
-    return layout(d, "404.html", "Not found", "The requested GrokTitan page does not exist.", body, "")
+    return layout(d, "404.html", "Not found", "The requested TitanSkills page does not exist.", body, "")
 
 
 def render_all(d: dict) -> dict[str, str | bytes]:

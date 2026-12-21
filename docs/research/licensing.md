@@ -4,11 +4,11 @@ Checked on 2026-12-16 by reading the license files at the inspected commits (see
 `competitive-analysis.md`). **This is not legal advice.** If anything is ever
 reused, re-check the license at the exact commit being copied.
 
-**Current status: GrokTitan contains no third-party code or text.** All files
+**Current status: TitanSkills contains no third-party code or text.** All files
 are original. Ideas, methods and facts learned from other projects are cited, not
 copied.
 
-| Project | License found | Notes | Reuse policy for GrokTitan |
+| Project | License found | Notes | Reuse policy for TitanSkills |
 |---|---|---|---|
 | obra/superpowers | MIT (root `LICENSE`, © 2025 Jesse Vincent) | — | Allowed with copyright and license notice. Currently not reused. |
 | mattpocock/skills | MIT (© 2026 Matt Pocock) | — | Allowed with notice. Not reused. |

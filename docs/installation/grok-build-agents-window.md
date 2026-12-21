@@ -4,7 +4,7 @@
 |---|---|
 | **Environment** | Grok Build Agents Window |
 | **Distribution** | Plain skills (default), or the native plugin if you want the four commands. Not both |
-| **Prerequisites** | The GrokTitan source on disk; Python 3.11+ for the installer and helpers |
+| **Prerequisites** | The TitanSkills source on disk; Python 3.11+ for the installer and helpers |
 | **Documented** | `/build/agents-window/skills`, `/plugins`, `/reference/plugins`, inspected 2026-12-16: project `.agents/skills/` and `.cursor/skills/`, user `~/.agents/skills/` and `~/.cursor/skills/`; manual invocation with `/`; `name` must match the folder name |
 | **Locally validated** | Installer and package checks (Linux, synthetic folders) |
 
@@ -24,7 +24,7 @@ python3 tools/package.py build native-plugin --out ./groktitan-plugin
 python3 tools/package.py validate ./groktitan-plugin
 ```
 
-Then add the folder through the host's documented plugin flow (a local folder or a marketplace you control). It contains `.cursor-plugin/plugin.json`, `skills/` and four commands: `titan-eco`, `titan-balanced`, `titan-apex`, `titan-handoff`. The installer does not install plugins or touch plugin settings. A marketplace layout (`package.py build marketplace`) is a layout, not a listing; GrokTitan submits nothing.
+Then add the folder through the host's documented plugin flow (a local folder or a marketplace you control). It contains `.cursor-plugin/plugin.json`, `skills/` and four commands: `titan-eco`, `titan-balanced`, `titan-apex`, `titan-handoff`. The installer does not install plugins or touch plugin settings. A marketplace layout (`package.py build marketplace`) is a layout, not a listing; TitanSkills submits nothing.
 
 ## Verify and activate
 

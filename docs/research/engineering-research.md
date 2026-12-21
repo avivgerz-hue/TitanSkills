@@ -30,7 +30,7 @@ recorded in [licensing.md](licensing.md); word counts are approximate.
 | anthropics/skills (Apache-2.0 per skill folder) | webapp-testing (≈480 words, Playwright), mcp-builder | Practical tool use | Narrow scope |
 | vercel-labs/agent-skills (README says MIT; no root LICENSE) | React best practices: 70 rules, impact-prioritised | Prioritisation by impact | Rule lists grow without bound; framework-specific |
 
-## What GrokTitan does differently
+## What TitanSkills does differently
 
 - **Proportionality instead of universal rituals.** The workflow table sizes the
   process (a small fix has no plan, no record and loads no reference). Test-first

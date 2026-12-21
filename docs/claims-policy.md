@@ -1,6 +1,6 @@
 # Claims policy
 
-Every public statement about what GrokTitan does or achieves is listed in `docs/claims-registry.json` with an evidence category (A to F, see `docs/evaluation-framework.md`) and a status.
+Every public statement about what TitanSkills does or achieves is listed in `docs/claims-registry.json` with an evidence category (A to F, see `docs/evaluation-framework.md`) and a status.
 
 | Status | Rule |
 |---|---|

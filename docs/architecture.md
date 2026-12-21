@@ -1,4 +1,4 @@
-# GrokTitan architecture
+# TitanSkills architecture
 
 Status: **Milestone 02, Titan Core implemented.** This document separates what is
 *implemented* from what is *planned*. The decisions behind it are in
@@ -7,7 +7,7 @@ Status: **Milestone 02, Titan Core implemented.** This document separates what i
 
 ## 1. Identity
 
-GrokTitan is an **execution discipline layer** for Grok Build and Grok Bot. It adds
+TitanSkills is an **execution discipline layer** for Grok Build and Grok Bot. It adds
 no model capability. It shapes *how* the agent spends effort:
 
 1. **Proportionality:** the least process that still gives a correct result
@@ -85,7 +85,7 @@ no catalogues loaded wholesale.
 
 ## 5. Quality versus efficiency trade-offs
 
-| Lever | Quality effect | Efficiency effect | GrokTitan position |
+| Lever | Quality effect | Efficiency effect | TitanSkills position |
 |---|---|---|---|
 | More instructions | Can help if curated (A1); hurts with overload (B1, A2) | More input tokens on every activation | Minimal body; packs on demand |
 | Planning | Helps multi-step work | Costly for trivial work | Profile-gated |
@@ -105,7 +105,7 @@ records every metric separately.
 | Grok Build TUI | `.grok/skills/groktitan/` (project) or `~/.grok/skills/` / `~/.agents/skills/` (user) | Copy or link the skill folder | Manual now; installer P1 |
 | Grok Build Agents Window | `.agents/skills/` or `.cursor/skills/` (project); `~/.agents/skills/` (user) | Same folder | Manual now |
 | Cloud Agents | Repository `.cursor/skills/groktitan/` | Committed to the target repo | Documented |
-| Grok Bot | Ask the Bot to save GrokTitan's instructions as a skill (adapted text) | Conversational | P1 |
+| Grok Bot | Ask the Bot to save TitanSkills's instructions as a skill (adapted text) | Conversational | P1 |
 
 Hooks are **optional add-ons only** (ADR-003): formats differ per surface, and
 Cloud Agents do not run `sessionStart`.

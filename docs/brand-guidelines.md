@@ -1,6 +1,6 @@
 # Brand guidelines
 
-GrokTitan is an independent community project. Its identity must never suggest an xAI product, endorsement or partnership. Grok is a trademark of its owner and is named only to describe compatibility. The assets live in `website/src/brand/`; tokens live at the top of `website/src/styles.css`.
+TitanSkills is an independent community project. Its identity must never suggest an xAI product, endorsement or partnership. Grok is a trademark of its owner and is named only to describe compatibility. The assets live in `website/src/brand/`; tokens live at the top of `website/src/styles.css`.
 
 ## Idea: "Titan Instrument"
 
@@ -9,7 +9,7 @@ A precise, quiet instrument panel, not a sci-fi poster. Warm graphite, bone-colo
 ## Mark and wordmark
 
 * **Mark:** a lintel over a column of three modules, read as a "T". The bottom module is ember: the one signal in an otherwise neutral structure. Files: `mark.svg` (colour), `mark-mono.svg` (single colour, uses `currentColor`), `favicon.svg`.
-* **Wordmark:** `wordmark.svg`, the mark followed by "GrokTitan" in one word, capital G and T.
+* **Wordmark:** `wordmark.svg`, the mark followed by "TitanSkills" in one word, capital G and T.
 * Keep clear space of at least the lintel's height around the mark. Do not rotate, outline, add effects or recolour the modules individually. Do not combine the mark with any xAI or Grok logo.
 * **Social preview:** `social-preview.svg` is the source; `social-preview.png` (1200 × 630) was rendered from it with a local Chromium and committed. Re-render it after changing the SVG. Fonts in the PNG are those installed where it was rendered.
 

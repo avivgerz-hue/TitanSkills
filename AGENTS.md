@@ -1,10 +1,10 @@
-# AGENTS.md: instructions for coding agents working on GrokTitan
+# AGENTS.md: instructions for coding agents working on TitanSkills
 
 Keep this file short. Grok Build loads it in full into every session in this repo.
 
 ## Project
 
-GrokTitan ships Agent Skills (Markdown + small scripts) for Grok Build and Grok Bot.
+TitanSkills ships Agent Skills (Markdown + small scripts) for Grok Build and Grok Bot.
 The source of truth for design decisions is `docs/architecture.md` and
 `docs/architecture-decisions.md`. Read the relevant ADR before changing structure.
 

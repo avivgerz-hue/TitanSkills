@@ -8,7 +8,7 @@ From `https://grok.com/builders`, without signing in: the programme is "for deve
 
 ## Draft answers
 
-**Project:** GrokTitan, https://github.com/avivgerz-hue/GrokTitan (MIT).
+**Project:** TitanSkills, https://github.com/avivgerz-hue/TitanSkills (MIT).
 
 **What it is (short):** An independent set of nine Agent Skills for Grok Build and Grok Bot, plus local standard-library tools that route tasks, plan context, check contrast, validate artifacts and install or remove skills reversibly. Technical preview 0.12.0-preview.1.
 

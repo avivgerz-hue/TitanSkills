@@ -1,6 +1,6 @@
 # Deploying the website (not done)
 
-The website is published with GitHub Pages from the `gh-pages` branch: https://avivgerz-hue.github.io/GrokTitan/. This page also lists other zero-cost options.
+The website is published with GitHub Pages from the `gh-pages` branch: https://avivgerz-hue.github.io/TitanSkills/. This page also lists other zero-cost options.
 
 ## What you deploy
 

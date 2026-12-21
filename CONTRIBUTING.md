@@ -1,6 +1,6 @@
-# Contributing to GrokTitan
+# Contributing to TitanSkills
 
-Thank you for helping. GrokTitan values a few well-engineered capabilities over many mediocre ones, so the bar is deliberately high. **You need no paid tool, account or model access** to contribute to the deterministic framework: everything below runs offline with Python 3.11+.
+Thank you for helping. TitanSkills values a few well-engineered capabilities over many mediocre ones, so the bar is deliberately high. **You need no paid tool, account or model access** to contribute to the deterministic framework: everything below runs offline with Python 3.11+.
 
 ## Orientation
 

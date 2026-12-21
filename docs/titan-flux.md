@@ -25,7 +25,7 @@ Five levels, decided in ADR-020:
 | Level | What | When it is read |
 |---|---|---|
 | L0 Discovery | Name and description of every installed skill | By the host, on every request (documented host behaviour) |
-| L1 Essentials | Core `SKILL.md` | When GrokTitan activates |
+| L1 Essentials | Core `SKILL.md` | When TitanSkills activates |
 | L2 Specialist | The routed entry points and their mode `core` files (+ facets at BALANCED and APEX) | Up front for the route |
 | L3 On demand | Mode `deep` files, Core's situational references (routing, profiles, recovery, platforms, quality governor, completion report), entry points the route offers on demand | When the decision they cover comes up |
 | L4 Evidence and tools | Scripts, logs, records, diffs | Run or read for a specific check; only bounded output enters context |

@@ -13,7 +13,7 @@ copied. Clones were kept outside the source tree (`.gitignore`).
 
 ## Published findings
 
-| Source | Date | Finding | Effect on GrokTitan |
+| Source | Date | Finding | Effect on TitanSkills |
 |---|---|---|---|
 | Chroma, "Context Rot" — https://trychroma.com/research/context-rot, code https://github.com/chroma-core/context-rot | July 2025 | Across 18 models, performance degrades as input length grows, even on simple tasks | Supports loading less up front; does not measure Grok or skills |
 | arXiv 2505.00019 — https://arxiv.org/html/2505.00019v1 | 2025 | Prompt compression can increase hallucination; information loss is the main cause | Flux never rewrites or summarises evidence; it only drops lines it can classify as noise and keeps the rest |

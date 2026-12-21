@@ -3,7 +3,7 @@
 This extends [benchmark-methodology.md](benchmark-methodology.md) (arms, controls,
 metrics, reporting rules) with the engineering suite built in M04. **No agent,
 stock or enhanced, has been run on these tasks.** There are no results, and this
-document makes no claim about GrokTitan's effect.
+document makes no claim about TitanSkills's effect.
 
 ## Tasks
 
@@ -21,7 +21,7 @@ document makes no claim about GrokTitan's effect.
 Each task has:
 
 - `task.md`: the prompt, identical for every arm. It contains no reference to
-  GrokTitan, skills, acceptance files or evidence records (a test enforces this).
+  TitanSkills, skills, acceptance files or evidence records (a test enforces this).
 - `fixture/`: the starting code, Python standard library only. The defects are
   labelled in `README.md`, which the agent never sees.
 - `acceptance/`: frozen `unittest` suites that read the candidate from `$TASK_DIR`.

@@ -1,14 +1,14 @@
-<p align="center"><img src="website/src/brand/readme-banner.png" alt="GrokTitan: Same model. Greater power. An independent community project for Grok Build and Grok Bot." width="100%"></p>
+<p align="center"><img src="website/src/brand/readme-banner.png" alt="TitanSkills: Same model. Greater power. One skill pack. Every AI agent." width="100%"></p>
 
-# GrokTitan
+# TitanSkills
 
 **Same model. Greater power.**
 
-GrokTitan is an independent, open-source enhancement framework for **Grok Build** and **Grok Bot**. It changes *how the agent works*, not the model: nine Agent Skills (Markdown plus small local Python tools) for design, engineering, verification, research, product thinking, context efficiency, project memory and workflows.
+TitanSkills is an independent, open-source skill pack for AI agents: **Grok Build**, **Grok Bot** and any other agent that reads [Agent Skills](https://agentskills.io/specification) (Claude Code, Cursor and more; see [use with any agent](docs/installation/other-agents.md)). It changes *how the agent works*, not the model: nine Agent Skills (Markdown plus small local Python tools) for design, engineering, verification, research, product thinking, context efficiency, project memory and workflows.
 
 > **Status: technical preview, version 0.12.0-preview.1 (unreleased, unsigned).**
 >
-> GrokTitan is a community project. It is not affiliated with, endorsed by or supported by xAI / SpaceXSI.
+> TitanSkills is a community project. It is not affiliated with, endorsed by or supported by xAI / SpaceXSI.
 
 ## What you get
 
@@ -28,7 +28,7 @@ Each specialist works alone. Details and statuses: [docs/components.md](docs/com
 
 ## Install
 
-Start with **[docs/getting-started.md](docs/getting-started.md)**: pick a distribution, check prerequisites, preview, apply, check. The short version for Grok Build (run from a checkout of this repository; `~/my-project` is your project):
+Start with **[docs/getting-started.md](docs/getting-started.md)**: pick a distribution, check prerequisites, preview, apply, check. The short version (run from a checkout of this repository; `~/my-project` is your project):
 
 ```bash
 python3 tools/install.py plan --scope agents-project --project ~/my-project

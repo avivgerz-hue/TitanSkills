@@ -1,4 +1,4 @@
-# GrokTitan 0.12.0-preview.1: release notes (DRAFT, unpublished)
+# TitanSkills 0.12.0-preview.1: release notes (DRAFT, unpublished)
 
 **Same model. Greater power.** An independent, community, open-source project for Grok Build and Grok Bot. Not affiliated with, endorsed by or supported by xAI or SpaceXSI. This is a **technical preview**. It has not been published, tagged or signed, and these notes are a local draft.
 

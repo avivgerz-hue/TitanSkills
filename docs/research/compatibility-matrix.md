@@ -31,7 +31,7 @@ runtime yet.**
 | Delegation | n/a | n/a | receives from Bot | ✅ to Cloud Agents (influence via skill ❓) |
 | Browser / screenshots (added M02) | ❓ (`webfetch` permission tool only) | ✅ browser tool with screenshots (`/build/agents-window/agent/tools/browser.md`) | ✅ computer use, browser, screenshots (`/build/agents-window/cloud-agent/capabilities.md`) | ✅ browser on the Bot computer; screenshots ❓ |
 
-## Implications for GrokTitan (decisions recorded in ADR-002 and ADR-003)
+## Implications for TitanSkills (decisions recorded in ADR-002 and ADR-003)
 
 1. **One canonical source tree** (`skills/<name>/SKILL.md`) restricted to spec
    fields, so a single artifact validates everywhere.

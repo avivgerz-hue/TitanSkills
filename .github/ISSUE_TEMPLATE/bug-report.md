@@ -10,6 +10,6 @@ labels: bug
 
 **What did you expect?**
 
-**Environment:** OS, Python version (`python3 --version`), GrokTitan version (`distribution/connect.json`).
+**Environment:** OS, Python version (`python3 --version`), TitanSkills version (`distribution/connect.json`).
 
 Please do not include credentials, private repositories, transcripts or account details. Security problems: see SECURITY.md instead.

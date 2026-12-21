@@ -42,7 +42,7 @@ Measured by the repository's own estimator (characters / 4, not a Grok tokenizer
 
 ## Decisions
 
-- **Profiles** (ECO, BALANCED, APEX) are a workflow policy, not a model setting. They are selected by saying so in the request, or with the native commands. There is no GrokTitan config file because no documented host mechanism would read it (ADR-025).
+- **Profiles** (ECO, BALANCED, APEX) are a workflow policy, not a model setting. They are selected by saying so in the request, or with the native commands. There is no TitanSkills config file because no documented host mechanism would read it (ADR-025).
 - **Hooks, MCP servers and subagents: evaluated, not shipped.** Hooks are per-surface and differ in format, need trust steps, and nothing in Titan needs them. No shipped file can request more permission. A future hook would be off by default with a no-hooks mode.
 - **SDK harness: deferred.** The SDK needs an API key and bills runs. See [runtime-validation.md](runtime-validation.md).
 - **Doctor never infers live evidence.** `HOST_DISCOVERED` and `LIVE_VERIFIED` appear only if you supply an evidence file, and even then are shown as "claimed, not independently checked".

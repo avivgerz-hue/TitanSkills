@@ -5,6 +5,7 @@ Format: grouped by Added, Changed, Fixed, Security, Compatibility and Known limi
 ## [0.12.0-preview.1] - unreleased (local technical preview)
 
 ### Added
+- Renamed the project to TitanSkills and repositioned it for any AI agent that reads Agent Skills. New install scopes `claude-project` and `claude-user`, `--dest` for any other folder, and `docs/installation/other-agents.md`. Internal identifiers (`groktitan` core skill, manifest schemas) are unchanged.
 - `tools/release.py`: `plan`, `check`, `build`, `verify`, `rehearse`. Deterministic zips for all five distributions, `SHA256SUMS` and `release-manifest.json` (source revision, sizes, checksums, "unsigned", platform and validation status).
 - Start-here guide, configuration reference, FAQ, usage examples, release process, release readiness, provenance and skill-authoring docs; rewritten quickstarts for each Grok surface.
 - `distribution/guide.json` (one source for distribution choice and profile text) and `tools/website_data.py`, which generates `docs/website-data.json` for the website.
