@@ -5,7 +5,7 @@
   "maturity": "technical-preview",
   "description": "Independent community enhancement skills for Grok Build and Grok Bot: adaptive task routing, design, engineering, verification, research, product, context efficiency, memory and workflows.",
   "license": "MIT",
-  "repository": "https://github.com/avivgerz-hue/GrokTitan",
+  "repository": "https://github.com/avivgerz-hue/TitanSkills",
   "author": {"name": "GrokTitan contributors"},
   "keywords": ["skills", "agent-skills", "verification", "design", "engineering", "context"],
   "marketplace": {"name": "groktitan-community", "owner": {"name": "GrokTitan contributors"}},
