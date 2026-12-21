@@ -1,4 +1,4 @@
 {
-  "_note": "Site settings for tools/site.py. base_url stays empty until a real deployment location exists: an empty value means no canonical URL, no absolute Open Graph URLs and no sitemap. Do not point it at a domain you do not control.",
-  "base_url": ""
+  "_note": "Site settings for tools/titan_site.py. base_url is the GitHub Pages address of this site. It turns on canonical URLs, absolute Open Graph URLs and the sitemap. Change it only if the site moves; an empty value switches those off. Do not point it at a domain you do not control.",
+  "base_url": "https://avivgerz-hue.github.io/TitanSkills"
 }

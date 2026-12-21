@@ -451,6 +451,7 @@ def check_site(out: Path) -> list[str]:
     htmls = sorted(out.rglob("*.html"))
     all_files = {p.relative_to(out).as_posix() for p in out.rglob("*") if p.is_file()}
     repo = website_data.build()["project"]["repository"]
+    base = load_config().get("base_url", "").rstrip("/")
     for page in htmls:
         rel = page.relative_to(out).as_posix()
         text = page.read_text(encoding="utf-8")
@@ -486,7 +487,7 @@ def check_site(out: Path) -> list[str]:
                 problems.append(f"{rel}: insecure or protocol-relative link {link}")
                 continue
             if link.startswith("https://"):
-                if not link.startswith(repo):
+                if not link.startswith(repo) and not (base and link.startswith(base + "/")):
                     problems.append(f"{rel}: external link outside the repository: {link}")
                 continue
             if link.startswith(("javascript:", "data:")):

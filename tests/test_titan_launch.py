@@ -215,15 +215,17 @@ class BuiltSite(unittest.TestCase):
                         "verified on macos", "download now"):
                 self.assertNotIn(bad, low, (p, bad))
 
-    def test_sitemap_and_canonical_only_with_base_url(self):
-        self.assertFalse((self.out / "sitemap.xml").exists())
-        self.assertNotIn('rel="canonical"', self.html["index.html"])
-        self.assertNotIn("Sitemap:", (self.out / "robots.txt").read_text(encoding="utf-8"))
+    def test_sitemap_and_canonical_follow_base_url(self):
+        base = json.loads((ROOT / "website" / "site.json").read_text(encoding="utf-8"))["base_url"]
+        self.assertTrue(base.startswith("https://"))
+        self.assertTrue((self.out / "sitemap.xml").exists())
+        self.assertIn(f'rel="canonical" href="{base}/', self.html["index.html"])
+        self.assertIn(f"Sitemap: {base}/sitemap.xml", (self.out / "robots.txt").read_text(encoding="utf-8"))
         data = titan_site.collect()
-        data["config"] = {"base_url": "https://example.invalid/site"}
+        data["config"] = {"base_url": ""}
         files = site_pages.render_all(data)
-        self.assertIn("sitemap.xml", files)
-        self.assertIn('rel="canonical"', files["index.html"])
+        self.assertNotIn("sitemap.xml", files)
+        self.assertNotIn('rel="canonical"', files["index.html"])
 
     def test_brand_assets_present(self):
         for f in ("favicon.svg", "mark.svg", "wordmark.svg", "social-preview.svg", "social-preview.png"):
