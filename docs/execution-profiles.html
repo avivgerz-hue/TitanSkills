@@ -37,7 +37,7 @@
   <article class="doc">
     <nav aria-label="Breadcrumb" class="crumbs"><ol><li><a href="index.html">Docs</a></li><li>Core concepts</li><li aria-current="page">Execution profiles</li></ol></nav>
     <h1>Execution profiles</h1>
-    <p class="doc-source">Source: <a href="https://github.com/avivgerz-hue/GrokTitan/blob/main/docs/execution-profiles.md" rel="noopener">docs/execution-profiles.md</a></p>
+    <p class="doc-source">Source: <a href="https://github.com/avivgerz-hue/TitanSkills/blob/main/docs/execution-profiles.md" rel="noopener">docs/execution-profiles.md</a></p>
     <details class="doc-toc" open><summary>On this page</summary><ol><li class="toc-h2"><a href="#selection-algorithm">Selection algorithm</a></li><li class="toc-h2"><a href="#why-refinement-is-budgeted-not-looped">Why refinement is budgeted, not looped</a></li><li class="toc-h2"><a href="#evidence-status">Evidence status</a></li></ol></details>
     <div class="prose"><p>ECO, BALANCED (the default) and APEX are <strong>behavioural policies for the agent</strong>. They do not select a model, a reasoning mode or a provider setting, and they never bypass usage limits (ADR-007).</p>
 <div class="table-wrap" tabindex="0" role="region" aria-label="Table"><table><thead><tr><th scope="col"></th><th scope="col">ECO</th><th scope="col">BALANCED</th><th scope="col">APEX</th></tr></thead><tbody><tr><td>Planning</td><td>none</td><td>short ordered plan when there are several steps</td><td>written plan and acceptance criteria before editing</td></tr><tr><td>Context</td><td>files the change touches</td><td>search, then relevant files</td><td>map the affected area; official docs for uncertain APIs</td></tr><tr><td>Checks</td><td>required only (recommended → optional)</td><td>required + recommended</td><td>required + recommended + edge cases</td></tr><tr><td>Quality refinement passes</td><td>0</td><td>1 focused</td><td>up to 2; +1 only for a concrete blocking issue</td></tr><tr><td>Failure fixing</td><td>recovery policy (all profiles)</td><td>same</td><td>same</td></tr><tr><td>References loaded upfront</td><td>none beyond <code>SKILL.md</code></td><td>Verify (<code>quality-governor.md</code>, <code>completion-report.md</code>)</td><td>same as BALANCED</td></tr><tr><td>Execution record</td><td>not needed</td><td>compact, in the report</td><td>compact, in the report</td></tr></tbody></table></div>
@@ -69,11 +69,11 @@
       <li><a href="../usage.html">How to use</a></li></ul></nav>
     <nav aria-label="Project" class="colophon-col"><h2>Project</h2><ul>
       <li><a href="../install.html">Install</a></li><li><a href="../contribute.html">Contribute</a></li>
-      <li><a href="https://github.com/avivgerz-hue/GrokTitan" rel="noopener">Source on GitHub</a></li>
+      <li><a href="https://github.com/avivgerz-hue/TitanSkills" rel="noopener">Source on GitHub</a></li>
       <li><a href="../docs/changelog.html">Changelog</a></li></ul></nav>
   </div>
   <div class="wrap colophon-meta">
-    <p>MIT licence. Built by <code>tools/titan_site.py</code> from <code>59f89be2eef9</code> (clean source). No analytics, cookies or third-party requests.</p>
+    <p>MIT licence. Built by <code>tools/titan_site.py</code> from <code>d844527a0cf4</code> (clean source). No analytics, cookies or third-party requests.</p>
   </div>
 </footer>
 

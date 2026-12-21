@@ -37,7 +37,7 @@
   <article class="doc">
     <nav aria-label="Breadcrumb" class="crumbs"><ol><li><a href="index.html">Docs</a></li><li>Intelligence skills</li><li aria-current="page">Titan Research</li></ol></nav>
     <h1>Titan Research</h1>
-    <p class="doc-source">Source: <a href="https://github.com/avivgerz-hue/GrokTitan/blob/main/docs/titan-research.md" rel="noopener">docs/titan-research.md</a></p>
+    <p class="doc-source">Source: <a href="https://github.com/avivgerz-hue/TitanSkills/blob/main/docs/titan-research.md" rel="noopener">docs/titan-research.md</a></p>
     <details class="doc-toc" open><summary>On this page</summary><ol><li class="toc-h2"><a href="#modes">Modes</a></li><li class="toc-h2"><a href="#source-hierarchy">Source hierarchy</a></li><li class="toc-h2"><a href="#api-and-dependency-verification">API and dependency verification</a></li><li class="toc-h2"><a href="#records">Records</a></li></ol></details>
     <div class="prose"><p><code>skills/titan-research/</code> is for targeted technical research: verifying an API or CLI against the installed version, choosing or upgrading a dependency, comparing options, and synthesising an answer the user will rely on.</p>
 <div class="table-wrap" tabindex="0" role="region" aria-label="Table"><table><thead><tr><th scope="col">Part</th><th scope="col">Kind</th><th scope="col">Status</th></tr></thead><tbody><tr><td><code>SKILL.md</code> (≈820 words): source hierarchy, verify-before-use, conflicts, uncertainty</td><td>Behavioural instruction</td><td>Implemented</td></tr><tr><td><code>references/sources.md</code>, <code>dependencies.md</code>, <code>records.md</code></td><td>Reference knowledge</td><td>Implemented</td></tr><tr><td>Research records</td><td>Validated by <code>titan-verify/scripts/artifacts.py research</code></td><td>Implemented, tested</td></tr><tr><td>Web access</td><td>Host capability</td><td>TitanSkills makes no network calls. External lookups use the host's own tools when the user's permissions allow them; without them the skill works from local sources and says so</td></tr></tbody></table></div>
@@ -46,7 +46,7 @@
 <h2 id="source-hierarchy"><a class="anchor" href="#source-hierarchy" aria-hidden="true" tabindex="-1">§</a>Source hierarchy</h2>
 <p>Installed source and type definitions outrank documentation for what is actually installed. Official docs, official repositories and release notes are primary. Maintainer statements are strong but dated. Standards and established references are strong for concepts. Community posts are leads, not proof.</p>
 <h2 id="api-and-dependency-verification"><a class="anchor" href="#api-and-dependency-verification" aria-hidden="true" tabindex="-1">§</a>API and dependency verification</h2>
-<p>Before relying on an unfamiliar API: pin the version in use, read the primary source for that version, confirm the exact name and signature (in installed code where possible), and record what was checked and when. Before adding a package, confirm that it exists under that exact name in the official registry, that it is maintained, and that its licence fits. This defends against hallucinated package names, an observed failure mode of code-generating models (see <a href="https://github.com/avivgerz-hue/GrokTitan/blob/main/docs/research/engineering-research.md" rel="noopener">engineering-research.md</a>).</p>
+<p>Before relying on an unfamiliar API: pin the version in use, read the primary source for that version, confirm the exact name and signature (in installed code where possible), and record what was checked and when. Before adding a package, confirm that it exists under that exact name in the official registry, that it is maintained, and that its licence fits. This defends against hallucinated package names, an observed failure mode of code-generating models (see <a href="https://github.com/avivgerz-hue/TitanSkills/blob/main/docs/research/engineering-research.md" rel="noopener">engineering-research.md</a>).</p>
 <h2 id="records"><a class="anchor" href="#records" aria-hidden="true" tabindex="-1">§</a>Records</h2>
 <p>A research record lists claims, each with a source, a source type, the version it applies to, the date it was checked and a confidence level. The validator rejects high confidence without a primary source and a version, high confidence from community sources, and assumptions presented as anything but low confidence.</p></div>
     <nav class="prevnext" aria-label="Previous and next"><a class="pn prev" href="titan-verify.html"><span>Previous</span>Titan Verify</a><a class="pn next" href="titan-product.html"><span>Next</span>Titan Product</a></nav>
@@ -68,11 +68,11 @@
       <li><a href="../usage.html">How to use</a></li></ul></nav>
     <nav aria-label="Project" class="colophon-col"><h2>Project</h2><ul>
       <li><a href="../install.html">Install</a></li><li><a href="../contribute.html">Contribute</a></li>
-      <li><a href="https://github.com/avivgerz-hue/GrokTitan" rel="noopener">Source on GitHub</a></li>
+      <li><a href="https://github.com/avivgerz-hue/TitanSkills" rel="noopener">Source on GitHub</a></li>
       <li><a href="../docs/changelog.html">Changelog</a></li></ul></nav>
   </div>
   <div class="wrap colophon-meta">
-    <p>MIT licence. Built by <code>tools/titan_site.py</code> from <code>59f89be2eef9</code> (clean source). No analytics, cookies or third-party requests.</p>
+    <p>MIT licence. Built by <code>tools/titan_site.py</code> from <code>d844527a0cf4</code> (clean source). No analytics, cookies or third-party requests.</p>
   </div>
 </footer>
 

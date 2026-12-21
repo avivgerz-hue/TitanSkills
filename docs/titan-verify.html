@@ -37,7 +37,7 @@
   <article class="doc">
     <nav aria-label="Breadcrumb" class="crumbs"><ol><li><a href="index.html">Docs</a></li><li>Intelligence skills</li><li aria-current="page">Titan Verify</li></ol></nav>
     <h1>Titan Verify</h1>
-    <p class="doc-source">Source: <a href="https://github.com/avivgerz-hue/GrokTitan/blob/main/docs/titan-verify.md" rel="noopener">docs/titan-verify.md</a></p>
+    <p class="doc-source">Source: <a href="https://github.com/avivgerz-hue/TitanSkills/blob/main/docs/titan-verify.md" rel="noopener">docs/titan-verify.md</a></p>
     <details class="doc-toc" open><summary>On this page</summary><ol><li class="toc-h2"><a href="#modes">Modes</a></li><li class="toc-h2"><a href="#acceptance-contract">Acceptance contract</a></li><li class="toc-h2"><a href="#evidence-and-gates">Evidence and gates</a></li><li class="toc-h2"><a href="#false-completion-patterns">False-completion patterns</a></li></ol></details>
     <div class="prose"><p><code>skills/titan-verify/</code> supplies verification <em>methods</em>. Titan Core keeps the quality governor (required checks per category, completion statuses, stopping rules) in <code>skills/groktitan/references/quality-governor.md</code>. The registry's <code>verify</code> capability loads both: Core's governor through qualified references (<code>groktitan:references/...</code>, ADR-017) and the Verify skill's entry point. There is one governor, not two.</p>
 <p>The router puts the Verify entry point in <code>load</code> only at APEX (<code>reference_profiles</code> in the registry). At BALANCED it is offered on demand, and the agent reads it when it writes an acceptance contract or an evidence record. Since M05 the governor and completion report are <code>on_demand</code> at every profile (ADR-020): Core's <code>SKILL.md</code> carries the blocking list, statuses and report template, and the agent opens the governor when a check fails or can't run.</p>
@@ -48,7 +48,7 @@
 <h2 id="acceptance-contract"><a class="anchor" href="#acceptance-contract" aria-hidden="true" tabindex="-1">§</a>Acceptance contract</h2>
 <p>Criteria are written as Given/When/Then with an observable outcome, a level (<code>required</code> or <code>recommended</code>), a gate and a method. Once agreed, the contract is stable. Removing a criterion, lowering it from required, dropping <code>live_required</code> or changing its expected outcome must be logged in <code>changes</code> with a reason; removing or weakening also needs <code>approved_by</code>. <code>artifacts.py acceptance FILE --baseline OLD</code> detects silent changes.</p>
 <h2 id="evidence-and-gates"><a class="anchor" href="#evidence-and-gates" aria-hidden="true" tabindex="-1">§</a>Evidence and gates</h2>
-<p>See <a href="https://github.com/avivgerz-hue/GrokTitan/blob/main/docs/verification-evidence.md" rel="noopener">verification-evidence.md</a> for the full contract. The gates are functional, regression, build, type, design, accessibility, security, integration, data and performance. Each gate accepts only certain evidence types, so, for example, a judgment can't pass a regression gate and a mock can't pass a criterion that requires a live service.</p>
+<p>See <a href="https://github.com/avivgerz-hue/TitanSkills/blob/main/docs/verification-evidence.md" rel="noopener">verification-evidence.md</a> for the full contract. The gates are functional, regression, build, type, design, accessibility, security, integration, data and performance. Each gate accepts only certain evidence types, so, for example, a judgment can't pass a regression gate and a mock can't pass a criterion that requires a live service.</p>
 <h2 id="false-completion-patterns"><a class="anchor" href="#false-completion-patterns" aria-hidden="true" tabindex="-1">§</a>False-completion patterns</h2>
 <p><code>references/false-completion.md</code> lists claims that don't match their evidence: "tests pass" after running a subset, "works" from a mock, "production-ready" without the production checks, "fixed" without reproducing the failure, unchanged-looking output after a refactor without a comparison, and similar. The completion-audit mode checks a report against them.</p></div>
     <nav class="prevnext" aria-label="Previous and next"><a class="pn prev" href="titan-engineering.html"><span>Previous</span>Titan Engineering</a><a class="pn next" href="titan-research.html"><span>Next</span>Titan Research</a></nav>
@@ -70,11 +70,11 @@
       <li><a href="../usage.html">How to use</a></li></ul></nav>
     <nav aria-label="Project" class="colophon-col"><h2>Project</h2><ul>
       <li><a href="../install.html">Install</a></li><li><a href="../contribute.html">Contribute</a></li>
-      <li><a href="https://github.com/avivgerz-hue/GrokTitan" rel="noopener">Source on GitHub</a></li>
+      <li><a href="https://github.com/avivgerz-hue/TitanSkills" rel="noopener">Source on GitHub</a></li>
       <li><a href="../docs/changelog.html">Changelog</a></li></ul></nav>
   </div>
   <div class="wrap colophon-meta">
-    <p>MIT licence. Built by <code>tools/titan_site.py</code> from <code>59f89be2eef9</code> (clean source). No analytics, cookies or third-party requests.</p>
+    <p>MIT licence. Built by <code>tools/titan_site.py</code> from <code>d844527a0cf4</code> (clean source). No analytics, cookies or third-party requests.</p>
   </div>
 </footer>
 

@@ -37,10 +37,10 @@
   <article class="doc">
     <nav aria-label="Breadcrumb" class="crumbs"><ol><li><a href="index.html">Docs</a></li><li>Installation</li><li aria-current="page">Titan Connect</li></ol></nav>
     <h1>Titan Connect</h1>
-    <p class="doc-source">Source: <a href="https://github.com/avivgerz-hue/GrokTitan/blob/main/docs/titan-connect.md" rel="noopener">docs/titan-connect.md</a></p>
+    <p class="doc-source">Source: <a href="https://github.com/avivgerz-hue/TitanSkills/blob/main/docs/titan-connect.md" rel="noopener">docs/titan-connect.md</a></p>
     <details class="doc-toc" open><summary>On this page</summary><ol><li class="toc-h2"><a href="#architecture">Architecture</a></li><li class="toc-h2"><a href="#which-package-to-use">Which package to use</a></li><li class="toc-h2"><a href="#context-overhead">Context overhead</a></li><li class="toc-h2"><a href="#decisions">Decisions</a></li><li class="toc-h2"><a href="#commands">Commands</a></li><li class="toc-h2"><a href="#limits">Limits</a></li><li class="toc-h2"><a href="#release-tooling-m12">Release tooling (M12)</a></li></ol></details>
     <div class="prose"><p>Titan Connect turns the canonical <code>skills/</code> folder into things you can install, and checks the result. It does not change what the skills say.</p>
-<p><strong>Status (M06, 2026-12-16):</strong> implemented and tested on synthetic folders. Every compatibility statement is either documented by an official page (cited) or checked statically by this repository's tests. See <a href="https://github.com/avivgerz-hue/GrokTitan/blob/main/docs/compatibility-matrix.md" rel="noopener">compatibility-matrix.md</a>.</p>
+<p><strong>Status (M06, 2026-12-16):</strong> implemented and tested on synthetic folders. Every compatibility statement is either documented by an official page (cited) or checked statically by this repository's tests. See <a href="https://github.com/avivgerz-hue/TitanSkills/blob/main/docs/compatibility-matrix.md" rel="noopener">compatibility-matrix.md</a>.</p>
 <h2 id="architecture"><a class="anchor" href="#architecture" aria-hidden="true" tabindex="-1">§</a>Architecture</h2>
 <div class="code"><pre tabindex="0"><code>skills/                 canonical source, the only place skills are edited
 adapters/grok-build/    4 command files for the native plugin
@@ -58,7 +58,7 @@ tools/connect_lib.py    shared, standard-library helpers</code></pre></div>
 <p>Measured by the repository's own estimator (characters / 4, not a Grok tokenizer):</p>
 <ul><li>Packaged <code>agent-plugin</code> gives the <strong>same</strong> initial and expanded estimates as the source tree on all 8 benchmark routes (test <code>test_packaged_context_equals_source_context</code>).</li><li>Native additions: 4 command files, 318 words in total, and a 581-byte manifest.</li><li>Package sizes (uncompressed): agent-plugin 82 files / ~716 KB, native-plugin 86 / ~740 KB, skills 80 / ~708 KB, marketplace 88 / ~756 KB, bot-kit 11 / ~52 KB. Size on disk is not context cost; only descriptions load up front.</li></ul>
 <h2 id="decisions"><a class="anchor" href="#decisions" aria-hidden="true" tabindex="-1">§</a>Decisions</h2>
-<ul><li><strong>Profiles</strong> (ECO, BALANCED, APEX) are a workflow policy, not a model setting. They are selected by saying so in the request, or with the native commands. There is no TitanSkills config file because no documented host mechanism would read it (ADR-025).</li><li><strong>Hooks, MCP servers and subagents: evaluated, not shipped.</strong> Hooks are per-surface and differ in format, need trust steps, and nothing in Titan needs them. No shipped file can request more permission. A future hook would be off by default with a no-hooks mode.</li><li><strong>SDK harness: deferred.</strong> The SDK needs an API key and bills runs. See <a href="https://github.com/avivgerz-hue/GrokTitan/blob/main/docs/runtime-validation.md" rel="noopener">runtime-validation.md</a>.</li><li><strong>Doctor never infers live evidence.</strong> <code>HOST_DISCOVERED</code> and <code>LIVE_VERIFIED</code> appear only if you supply an evidence file, and even then are shown as "claimed, not independently checked".</li></ul>
+<ul><li><strong>Profiles</strong> (ECO, BALANCED, APEX) are a workflow policy, not a model setting. They are selected by saying so in the request, or with the native commands. There is no TitanSkills config file because no documented host mechanism would read it (ADR-025).</li><li><strong>Hooks, MCP servers and subagents: evaluated, not shipped.</strong> Hooks are per-surface and differ in format, need trust steps, and nothing in Titan needs them. No shipped file can request more permission. A future hook would be off by default with a no-hooks mode.</li><li><strong>SDK harness: deferred.</strong> The SDK needs an API key and bills runs. See <a href="https://github.com/avivgerz-hue/TitanSkills/blob/main/docs/runtime-validation.md" rel="noopener">runtime-validation.md</a>.</li><li><strong>Doctor never infers live evidence.</strong> <code>HOST_DISCOVERED</code> and <code>LIVE_VERIFIED</code> appear only if you supply an evidence file, and even then are shown as "claimed, not independently checked".</li></ul>
 <h2 id="commands"><a class="anchor" href="#commands" aria-hidden="true" tabindex="-1">§</a>Commands</h2>
 <div class="code" data-lang="bash"><pre tabindex="0"><code>python3 tools/package.py list
 python3 tools/package.py build skills --out /tmp/titan-skills
@@ -90,11 +90,11 @@ python3 tools/doctor.py check --scope agents-project --project ./myapp</code></p
       <li><a href="../usage.html">How to use</a></li></ul></nav>
     <nav aria-label="Project" class="colophon-col"><h2>Project</h2><ul>
       <li><a href="../install.html">Install</a></li><li><a href="../contribute.html">Contribute</a></li>
-      <li><a href="https://github.com/avivgerz-hue/GrokTitan" rel="noopener">Source on GitHub</a></li>
+      <li><a href="https://github.com/avivgerz-hue/TitanSkills" rel="noopener">Source on GitHub</a></li>
       <li><a href="../docs/changelog.html">Changelog</a></li></ul></nav>
   </div>
   <div class="wrap colophon-meta">
-    <p>MIT licence. Built by <code>tools/titan_site.py</code> from <code>59f89be2eef9</code> (clean source). No analytics, cookies or third-party requests.</p>
+    <p>MIT licence. Built by <code>tools/titan_site.py</code> from <code>d844527a0cf4</code> (clean source). No analytics, cookies or third-party requests.</p>
   </div>
 </footer>
 

@@ -37,7 +37,7 @@
   <article class="doc">
     <nav aria-label="Breadcrumb" class="crumbs"><ol><li><a href="index.html">Docs</a></li><li>Intelligence skills</li><li aria-current="page">Titan Flux</li></ol></nav>
     <h1>Titan Flux</h1>
-    <p class="doc-source">Source: <a href="https://github.com/avivgerz-hue/GrokTitan/blob/main/docs/titan-flux.md" rel="noopener">docs/titan-flux.md</a></p>
+    <p class="doc-source">Source: <a href="https://github.com/avivgerz-hue/TitanSkills/blob/main/docs/titan-flux.md" rel="noopener">docs/titan-flux.md</a></p>
     <details class="doc-toc" open><summary>On this page</summary><ol><li class="toc-h2"><a href="#modes">Modes</a></li><li class="toc-h2"><a href="#progressive-disclosure-20">Progressive Disclosure 2.0</a></li><li class="toc-h2"><a href="#context-planner">Context planner</a></li><li class="toc-h2"><a href="#output-compaction">Output compaction</a></li><li class="toc-h2"><a href="#limits">Limits</a></li></ol></details>
     <div class="prose"><p><code>skills/titan-flux/</code> covers resource-aware execution: what to read, what to run and what to keep, so that less work is wasted while every piece of evidence survives. It does not control the provider's inference budget, rate limits or subscription usage, and it never tries to work around them.</p>
 <div class="table-wrap" tabindex="0" role="region" aria-label="Table"><table><thead><tr><th scope="col">Part</th><th scope="col">Kind</th><th scope="col">Status</th></tr></thead><tbody><tr><td><code>SKILL.md</code> (≈670 words): read in levels, honest output, no repeated work, scripts for rule-following, verification timing, reporting</td><td>Behavioural instruction</td><td>Implemented (M05)</td></tr><tr><td><code>references/context.md</code>, <code>output.md</code>, <code>reuse.md</code></td><td>Reference knowledge</td><td>Implemented</td></tr><tr><td><code>scripts/compact_output.py</code></td><td>Deterministic tool</td><td>Implemented, tested (F2)</td></tr><tr><td><code>tools/context_plan.py</code> (repository tool, not shipped in the skill)</td><td>Deterministic planner</td><td>Implemented, tested (F1)</td></tr><tr><td>Automatic interception of host commands, a replacement shell, provider usage measurement</td><td>—</td><td>Not implemented, by design (ADR-021)</td></tr></tbody></table></div>
@@ -74,11 +74,11 @@
       <li><a href="../usage.html">How to use</a></li></ul></nav>
     <nav aria-label="Project" class="colophon-col"><h2>Project</h2><ul>
       <li><a href="../install.html">Install</a></li><li><a href="../contribute.html">Contribute</a></li>
-      <li><a href="https://github.com/avivgerz-hue/GrokTitan" rel="noopener">Source on GitHub</a></li>
+      <li><a href="https://github.com/avivgerz-hue/TitanSkills" rel="noopener">Source on GitHub</a></li>
       <li><a href="../docs/changelog.html">Changelog</a></li></ul></nav>
   </div>
   <div class="wrap colophon-meta">
-    <p>MIT licence. Built by <code>tools/titan_site.py</code> from <code>59f89be2eef9</code> (clean source). No analytics, cookies or third-party requests.</p>
+    <p>MIT licence. Built by <code>tools/titan_site.py</code> from <code>d844527a0cf4</code> (clean source). No analytics, cookies or third-party requests.</p>
   </div>
 </footer>
 

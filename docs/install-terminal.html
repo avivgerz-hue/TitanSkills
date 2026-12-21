@@ -37,7 +37,7 @@
   <article class="doc">
     <nav aria-label="Breadcrumb" class="crumbs"><ol><li><a href="index.html">Docs</a></li><li>Installation</li><li aria-current="page">Grok Build Terminal UI</li></ol></nav>
     <h1>Grok Build Terminal UI</h1>
-    <p class="doc-source">Source: <a href="https://github.com/avivgerz-hue/GrokTitan/blob/main/docs/installation/grok-build-terminal.md" rel="noopener">docs/installation/grok-build-terminal.md</a></p>
+    <p class="doc-source">Source: <a href="https://github.com/avivgerz-hue/TitanSkills/blob/main/docs/installation/grok-build-terminal.md" rel="noopener">docs/installation/grok-build-terminal.md</a></p>
     <details class="doc-toc" open><summary>On this page</summary><ol><li class="toc-h2"><a href="#install">Install</a></li><li class="toc-h2"><a href="#activate-and-verify">Activate and verify</a></li><li class="toc-h2"><a href="#limits">Limits</a></li><li class="toc-h2"><a href="#remove">Remove</a></li></ol></details>
     <div class="prose"><div class="table-wrap" tabindex="0" role="region" aria-label="Table"><table><thead><tr><th scope="col"></th><th scope="col"></th></tr></thead><tbody><tr><td><strong>Environment</strong></td><td>Grok Build Terminal UI</td></tr><tr><td><strong>Distribution</strong></td><td>Plain skills (default). The native plugin is experimental here: the docs page does not describe the plugin manifest or <code>commands/</code> for the Terminal UI</td></tr><tr><td><strong>Prerequisites</strong></td><td>The TitanSkills source on disk; Python 3.11+ for the installer and helpers</td></tr><tr><td><strong>Documented</strong></td><td><code>/build/features/skills-plugins-marketplaces</code>, inspected 2026-12-16: skills load from <code>./.grok/skills/</code> (walking up to the repo root), <code>~/.grok/skills/</code>, enabled plugins' <code>skills/</code>, <code>[skills] paths</code> in <code>~/.grok/config.toml</code>, and <code>~/.agents/skills/</code></td></tr><tr><td><strong>Locally validated</strong></td><td>The installer on synthetic folders (Linux)</td></tr></tbody></table></div>
 <h2 id="install"><a class="anchor" href="#install" aria-hidden="true" tabindex="-1">§</a>Install</h2>
@@ -48,7 +48,7 @@ python3 tools/install.py install --scope terminal-project --project ~/my-project
 <p>Fewer skills: add <code>--skills groktitan,titan-design --with-uses</code>, or disable some with the host's documented <code>[skills] disabled</code> setting. TitanSkills does not edit <code>config.toml</code>.</p>
 <h2 id="activate-and-verify"><a class="anchor" href="#activate-and-verify" aria-hidden="true" tabindex="-1">§</a>Activate and verify</h2>
 <div class="code" data-lang="bash"><pre tabindex="0"><code>python3 tools/doctor.py check --scope terminal-project --project ~/my-project</code></pre></div>
-<p>That checks files only. To see whether the host discovered the skills, ask it to list them (the docs mention <code>grok inspect</code> for config sources) and invoke <code>/groktitan</code>. If you record what you saw, save an evidence file (<a href="https://github.com/avivgerz-hue/GrokTitan/blob/main/docs/runtime-validation.md" rel="noopener">runtime validation</a>); doctor reports it as <strong>claimed</strong>, never as verified.</p>
+<p>That checks files only. To see whether the host discovered the skills, ask it to list them (the docs mention <code>grok inspect</code> for config sources) and invoke <code>/groktitan</code>. If you record what you saw, save an evidence file (<a href="https://github.com/avivgerz-hue/TitanSkills/blob/main/docs/runtime-validation.md" rel="noopener">runtime validation</a>); doctor reports it as <strong>claimed</strong>, never as verified.</p>
 <h2 id="limits"><a class="anchor" href="#limits" aria-hidden="true" tabindex="-1">§</a>Limits</h2>
 <p>Project hooks need <code>/hooks-trust</code> per the docs; TitanSkills ships no hooks.</p>
 <h2 id="remove"><a class="anchor" href="#remove" aria-hidden="true" tabindex="-1">§</a>Remove</h2>
@@ -74,11 +74,11 @@ python3 tools/install.py uninstall --scope terminal-project --project ~/my-proje
       <li><a href="../usage.html">How to use</a></li></ul></nav>
     <nav aria-label="Project" class="colophon-col"><h2>Project</h2><ul>
       <li><a href="../install.html">Install</a></li><li><a href="../contribute.html">Contribute</a></li>
-      <li><a href="https://github.com/avivgerz-hue/GrokTitan" rel="noopener">Source on GitHub</a></li>
+      <li><a href="https://github.com/avivgerz-hue/TitanSkills" rel="noopener">Source on GitHub</a></li>
       <li><a href="../docs/changelog.html">Changelog</a></li></ul></nav>
   </div>
   <div class="wrap colophon-meta">
-    <p>MIT licence. Built by <code>tools/titan_site.py</code> from <code>59f89be2eef9</code> (clean source). No analytics, cookies or third-party requests.</p>
+    <p>MIT licence. Built by <code>tools/titan_site.py</code> from <code>d844527a0cf4</code> (clean source). No analytics, cookies or third-party requests.</p>
   </div>
 </footer>
 

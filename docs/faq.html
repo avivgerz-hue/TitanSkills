@@ -37,7 +37,7 @@
   <article class="doc">
     <nav aria-label="Breadcrumb" class="crumbs"><ol><li><a href="index.html">Docs</a></li><li>Get started</li><li aria-current="page">FAQ</li></ol></nav>
     <h1>FAQ</h1>
-    <p class="doc-source">Source: <a href="https://github.com/avivgerz-hue/GrokTitan/blob/main/docs/faq.md" rel="noopener">docs/faq.md</a></p>
+    <p class="doc-source">Source: <a href="https://github.com/avivgerz-hue/TitanSkills/blob/main/docs/faq.md" rel="noopener">docs/faq.md</a></p>
     
     <div class="prose"><p>Answers use what this repository actually shows.</p>
 <p><strong>Is TitanSkills a new AI model?</strong> No. It is Markdown instructions (Agent Skills) and small local Python tools. The model is whatever Grok runs.</p>
@@ -50,8 +50,8 @@
 <p><strong>Does it install automatically?</strong> No. The installer previews by default and writes only with <code>--apply</code>. It never edits Grok's configuration.</p>
 <p><strong>Can I use only Titan Design?</strong> Yes: <code>--skills titan-design</code>. Each specialist skill works alone (<a href="getting-started.html">getting started</a>).</p>
 <p><strong>Does it collect telemetry or make network requests?</strong> No. The tools use the Python standard library and make no network calls. The test suite checks this for the tools. Optional browser probes open only local pages.</p>
-<p><strong>Does it execute untrusted code safely?</strong> No sandbox exists. The framework does not run candidate code unless you pass <code>--candidate-code-acknowledged</code>, and that flag is an acknowledgement, not isolation. A reduced environment, a timeout and an output bound are not security boundaries. Prefer non-executing checks for anything you did not write (<a href="https://github.com/avivgerz-hue/GrokTitan/blob/main/docs/security-audit.md" rel="noopener">security audit</a>).</p>
-<p><strong>Is it independently security audited?</strong> No. <a href="https://github.com/avivgerz-hue/GrokTitan/blob/main/docs/security-audit.md" rel="noopener">docs/security-audit.md</a> is an internal review by the project's own development process. Secret detection is heuristic and the installer is not a filesystem transaction.</p>
+<p><strong>Does it execute untrusted code safely?</strong> No sandbox exists. The framework does not run candidate code unless you pass <code>--candidate-code-acknowledged</code>, and that flag is an acknowledgement, not isolation. A reduced environment, a timeout and an output bound are not security boundaries. Prefer non-executing checks for anything you did not write (<a href="https://github.com/avivgerz-hue/TitanSkills/blob/main/docs/security-audit.md" rel="noopener">security audit</a>).</p>
+<p><strong>Is it independently security audited?</strong> No. <a href="https://github.com/avivgerz-hue/TitanSkills/blob/main/docs/security-audit.md" rel="noopener">docs/security-audit.md</a> is an internal review by the project's own development process. Secret detection is heuristic and the installer is not a filesystem transaction.</p>
 <p><strong>Are the downloads signed?</strong> No. Release files are unsigned and carry checksums only. A checksum shows the bytes match a value you trust; it does not show who made them (<a href="provenance.html">provenance</a>).</p>
 <p><strong>Does it support Windows and macOS?</strong> The installer prints commands for your platform: <code>python</code> on Windows, <code>python3</code> elsewhere.</p>
 <p><strong>Is there a CI badge?</strong> No. The GitHub Actions workflow exists, but no remote run has produced a result (the jobs did not start). Local equivalents (<code>python3 tools/clean_clone.py</code>) are not a remote CI result.</p>
@@ -75,11 +75,11 @@
       <li><a href="../usage.html">How to use</a></li></ul></nav>
     <nav aria-label="Project" class="colophon-col"><h2>Project</h2><ul>
       <li><a href="../install.html">Install</a></li><li><a href="../contribute.html">Contribute</a></li>
-      <li><a href="https://github.com/avivgerz-hue/GrokTitan" rel="noopener">Source on GitHub</a></li>
+      <li><a href="https://github.com/avivgerz-hue/TitanSkills" rel="noopener">Source on GitHub</a></li>
       <li><a href="../docs/changelog.html">Changelog</a></li></ul></nav>
   </div>
   <div class="wrap colophon-meta">
-    <p>MIT licence. Built by <code>tools/titan_site.py</code> from <code>59f89be2eef9</code> (clean source). No analytics, cookies or third-party requests.</p>
+    <p>MIT licence. Built by <code>tools/titan_site.py</code> from <code>d844527a0cf4</code> (clean source). No analytics, cookies or third-party requests.</p>
   </div>
 </footer>
 

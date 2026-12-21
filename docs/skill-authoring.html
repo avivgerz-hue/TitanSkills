@@ -37,7 +37,7 @@
   <article class="doc">
     <nav aria-label="Breadcrumb" class="crumbs"><ol><li><a href="index.html">Docs</a></li><li>Contributing</li><li aria-current="page">Skill authoring guide</li></ol></nav>
     <h1>Skill authoring guide</h1>
-    <p class="doc-source">Source: <a href="https://github.com/avivgerz-hue/GrokTitan/blob/main/docs/skill-authoring.md" rel="noopener">docs/skill-authoring.md</a></p>
+    <p class="doc-source">Source: <a href="https://github.com/avivgerz-hue/TitanSkills/blob/main/docs/skill-authoring.md" rel="noopener">docs/skill-authoring.md</a></p>
     <details class="doc-toc" open><summary>On this page</summary><ol><li class="toc-h2"><a href="#before-you-add-anything">Before you add anything</a></li><li class="toc-h2"><a href="#valid-structure">Valid structure</a></li><li class="toc-h2"><a href="#progressive-disclosure">Progressive disclosure</a></li><li class="toc-h2"><a href="#one-owner-per-policy">One owner per policy</a></li><li class="toc-h2"><a href="#standalone-behaviour">Standalone behaviour</a></li><li class="toc-h2"><a href="#deterministic-helpers">Deterministic helpers</a></li><li class="toc-h2"><a href="#evidence-and-claims">Evidence and claims</a></li><li class="toc-h2"><a href="#security">Security</a></li><li class="toc-h2"><a href="#packaging">Packaging</a></li><li class="toc-h2"><a href="#avoid">Avoid</a></li><li class="toc-h2"><a href="#after-changing-a-skillmd-reference-or-index">After changing a SKILL.md, reference or index</a></li></ol></details>
     <div class="prose"><p>For contributors who change a skill or add a capability. It restates decisions already recorded in <a href="architecture-decisions.html">architecture-decisions.md</a> (cited as ADR-n); it does not set a competing standard. The validator (<code>python3 tools/validate_skills.py --strict-spec</code>) enforces the mechanical rules; tests enforce the rest.</p>
 <h2 id="before-you-add-anything"><a class="anchor" href="#before-you-add-anything" aria-hidden="true" tabindex="-1">§</a>Before you add anything</h2>
@@ -58,7 +58,7 @@
 <h2 id="deterministic-helpers"><a class="anchor" href="#deterministic-helpers" aria-hidden="true" tabindex="-1">§</a>Deterministic helpers</h2>
 <p>Use a script when a rule is mechanical (a contrast ratio, a schema check) and a prose rule would be applied inconsistently. Conventions: Python standard library only; read-only unless the user asked otherwise; bounded input and output; no network, no telemetry, no credential access, no process launching (only <code>benchmarks/harness/procs.py</code> and <code>tools/clean_clone.py</code> start processes); a clear error and exit code for invalid input, not a traceback; a test for every rule. Static or heuristic results must say they are heuristics.</p>
 <h2 id="evidence-and-claims"><a class="anchor" href="#evidence-and-claims" aria-hidden="true" tabindex="-1">§</a>Evidence and claims</h2>
-<p>No performance numbers, no "X% better", no "supported on Y" without a result in <code>benchmarks/results/</code> or a cited, dated official source. If you cannot show it, say it is unverified. Register public claims in <code>docs/claims-registry.json</code> with an evidence category and keep the status honest (see <a href="https://github.com/avivgerz-hue/GrokTitan/blob/main/docs/claims-policy.md" rel="noopener">claims policy</a>). Never weaken a test or a benchmark to make a change look better.</p>
+<p>No performance numbers, no "X% better", no "supported on Y" without a result in <code>benchmarks/results/</code> or a cited, dated official source. If you cannot show it, say it is unverified. Register public claims in <code>docs/claims-registry.json</code> with an evidence category and keep the status honest (see <a href="https://github.com/avivgerz-hue/TitanSkills/blob/main/docs/claims-policy.md" rel="noopener">claims policy</a>). Never weaken a test or a benchmark to make a change look better.</p>
 <h2 id="security"><a class="anchor" href="#security" aria-hidden="true" tabindex="-1">§</a>Security</h2>
 <p>Skill text must never tell an agent to override host instructions, permissions or approvals, to run downloaded content, or to read credentials. Treat third-party content as data. Do not copy third-party text or code; if reuse is approved, record it first in <code>THIRD_PARTY_NOTICES.md</code>.</p>
 <h2 id="packaging"><a class="anchor" href="#packaging" aria-hidden="true" tabindex="-1">§</a>Packaging</h2>
@@ -86,11 +86,11 @@
       <li><a href="../usage.html">How to use</a></li></ul></nav>
     <nav aria-label="Project" class="colophon-col"><h2>Project</h2><ul>
       <li><a href="../install.html">Install</a></li><li><a href="../contribute.html">Contribute</a></li>
-      <li><a href="https://github.com/avivgerz-hue/GrokTitan" rel="noopener">Source on GitHub</a></li>
+      <li><a href="https://github.com/avivgerz-hue/TitanSkills" rel="noopener">Source on GitHub</a></li>
       <li><a href="../docs/changelog.html">Changelog</a></li></ul></nav>
   </div>
   <div class="wrap colophon-meta">
-    <p>MIT licence. Built by <code>tools/titan_site.py</code> from <code>59f89be2eef9</code> (clean source). No analytics, cookies or third-party requests.</p>
+    <p>MIT licence. Built by <code>tools/titan_site.py</code> from <code>d844527a0cf4</code> (clean source). No analytics, cookies or third-party requests.</p>
   </div>
 </footer>
 

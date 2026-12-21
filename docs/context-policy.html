@@ -37,11 +37,11 @@
   <article class="doc">
     <nav aria-label="Breadcrumb" class="crumbs"><ol><li><a href="index.html">Docs</a></li><li>Core concepts</li><li aria-current="page">Context policy</li></ol></nav>
     <h1>Context policy</h1>
-    <p class="doc-source">Source: <a href="https://github.com/avivgerz-hue/GrokTitan/blob/main/docs/context-policy.md" rel="noopener">docs/context-policy.md</a></p>
+    <p class="doc-source">Source: <a href="https://github.com/avivgerz-hue/TitanSkills/blob/main/docs/context-policy.md" rel="noopener">docs/context-policy.md</a></p>
     <details class="doc-toc" open><summary>On this page</summary><ol><li class="toc-h2"><a href="#rules">Rules</a></li><li class="toc-h2"><a href="#context-audit">Context audit</a></li></ol></details>
     <div class="prose"><p>Additional instructions are not free. Curated, focused skills help, but self-generated or bloated ones don't, and required-reading files raise cost (SkillsBench arXiv:2602.12670; the AGENTS.md evaluation arXiv:2602.11988; instruction-following decay in IFScale arXiv:2507.11538; see <code>research/evidence-and-methodology.md</code>). Titan Core therefore loads in levels.</p>
 <div class="table-wrap" tabindex="0" role="region" aria-label="Table"><table><thead><tr><th scope="col">Level</th><th scope="col">Content</th><th scope="col">Loaded</th><th scope="col">Budget</th></tr></thead><tbody><tr><td>L0</td><td><code>description</code> frontmatter</td><td>Always, by the host's skill list</td><td>≤1024 chars (spec)</td></tr><tr><td>L1</td><td><code>SKILL.md</code> body</td><td>On activation</td><td>soft 1,500 words (audit warning), hard 2,000 (validator)</td></tr><tr><td>L2</td><td>Routed entry points and mode <code>core</code> files (+ facets above ECO)</td><td>At routing time</td><td>≤ about 1,200 words each (audit warning)</td></tr><tr><td>L3</td><td>On demand: mode <code>deep</code> files, Core's situational references (routing, profiles, recovery, platforms, quality governor, completion report)</td><td>Only when the step needs them</td><td>same</td></tr><tr><td>L4</td><td>Scripts, logs, records</td><td>Executed, not read; only bounded output enters context</td><td>Output keeps errors in full</td></tr></tbody></table></div>
-<p>Progressive Disclosure 2.0 (ADR-020) moved depth out of preloading: <code>deep</code> files and <code>on_demand</code> references are listed but never loaded up front, at any profile. <code>tools/context_plan.py</code> measures the planned initial and expanded load per route; <a href="https://github.com/avivgerz-hue/GrokTitan/blob/main/docs/context-efficiency-report.md" rel="noopener">context-efficiency-report.md</a> has the M04 → M05 audit.</p>
+<p>Progressive Disclosure 2.0 (ADR-020) moved depth out of preloading: <code>deep</code> files and <code>on_demand</code> references are listed but never loaded up front, at any profile. <code>tools/context_plan.py</code> measures the planned initial and expanded load per route; <a href="https://github.com/avivgerz-hue/TitanSkills/blob/main/docs/context-efficiency-report.md" rel="noopener">context-efficiency-report.md</a> has the M04 → M05 audit.</p>
 <h2 id="rules"><a class="anchor" href="#rules" aria-hidden="true" tabindex="-1">§</a>Rules</h2>
 <ul><li>One level deep: every reference sits directly under <code>references/</code>, and <code>SKILL.md</code> links each one. References may <em>name</em> a sibling (for example, the completion report names the quality governor), but no task requires following a chain of files.</li><li>No duplicate prose: the audit flags lines of 8+ words repeated across files. Tables are exempt, because the routing tables are intentionally mirrored and covered by tests.</li><li>No links to planned modules: the audit fails on a link into a <code>planned_references</code> path.</li><li>No orphans: every file is either routed in the registry or linked from another file.</li><li>Efficiency never removes errors, warnings, failures or security-relevant information.</li></ul>
 <h2 id="context-audit"><a class="anchor" href="#context-audit" aria-hidden="true" tabindex="-1">§</a>Context audit</h2>
@@ -70,11 +70,11 @@
       <li><a href="../usage.html">How to use</a></li></ul></nav>
     <nav aria-label="Project" class="colophon-col"><h2>Project</h2><ul>
       <li><a href="../install.html">Install</a></li><li><a href="../contribute.html">Contribute</a></li>
-      <li><a href="https://github.com/avivgerz-hue/GrokTitan" rel="noopener">Source on GitHub</a></li>
+      <li><a href="https://github.com/avivgerz-hue/TitanSkills" rel="noopener">Source on GitHub</a></li>
       <li><a href="../docs/changelog.html">Changelog</a></li></ul></nav>
   </div>
   <div class="wrap colophon-meta">
-    <p>MIT licence. Built by <code>tools/titan_site.py</code> from <code>59f89be2eef9</code> (clean source). No analytics, cookies or third-party requests.</p>
+    <p>MIT licence. Built by <code>tools/titan_site.py</code> from <code>d844527a0cf4</code> (clean source). No analytics, cookies or third-party requests.</p>
   </div>
 </footer>
 
