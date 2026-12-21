@@ -46,7 +46,7 @@ python tools/install.py install --scope agents-project --project "$HOME\my-proje
 
 Use `--scope claude-project`, `cursor-project` or `terminal-project` instead of `agents-project` if your agent reads that folder, or `--dest "<folder>"` for any other.
 
-<p align="center"><img src="website/src/brand/install-demo.gif" alt="Terminal recording: preview the install, apply it, then run the doctor. Lines are an excerpt of the real installer output." width="100%"></p>
+<p align="center"><img src="website/src/brand/install-demo.gif" alt="Terminal recording: preview the install, apply it, run the doctor, then uninstall with no files remaining. Lines are an excerpt of the real installer output." width="100%"></p>
 
 Nothing is written without `--apply`; your own files are never overwritten silently; `uninstall` removes only what the installer put there and you did not edit.
 
